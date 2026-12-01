@@ -19,7 +19,7 @@ https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700
 #EXTINF:-1 tvg-id="aspor-tr-sd" tvg-name="A Spor SD" tvg-logo="/logos/aspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",A Spor SD [1080p]
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="a-sports" tvg-name="A Sports HD" tvg-logo="/logos/a-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",A Sports HD [1080p]
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 tvg-id="acc-digital-network" tvg-name="ACC Digital Network" tvg-logo="/logos/acc-digital-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ACC Digital Network [1080p]
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="antenasport" tvg-name="AntenaSport" tvg-logo="/logos/antenasport.svg" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",AntenaSport [1080p]
@@ -261,7 +261,7 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
-https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd-1/index.m3u8
 #EXTINF:-1 tvg-id="trtspor-tr-sd" tvg-name="TRT Spor" tvg-logo="/logos/trtspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor [720p]
 https://corestream.siteyaptim.live/trt-spor/index.m3u8
 #EXTINF:-1 tvg-id="trtsporyildiz-tr-sd" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="/logos/trtsporyildiz-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor Yildiz (1440p) [Geo-blocked] [720p]

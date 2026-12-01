@@ -21,10 +21,10 @@ https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e
 #EXTINF:-1 tvg-id="willow-tv" tvg-name="Willow Cricket" tvg-logo="/logos/willow-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Cricket [720p]
 https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
 #EXTINF:-1 tvg-id="a-sports" tvg-name="A Sports HD" tvg-logo="/logos/a-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",A Sports HD [1080p]
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 tvg-id="m-sports" tvg-name="M Sports" tvg-logo="/logos/m-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",M Sports [1080p]
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
-https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd-1/index.m3u8
 #EXTINF:-1 tvg-id="willow-extra" tvg-name="Willow Extra" tvg-logo="/logos/willow-extra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Extra [720p]
 http://27.124.71.27/Willow_Extra/index.m3u8
