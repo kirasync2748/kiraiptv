@@ -1,0 +1,13 @@
+# Netlify configuration. Only Netlify reads this file.
+
+[build]
+  command = "bun run build"
+  # The Next.js runtime on Netlify (@netlify/plugin-nextjs) is detected
+  # automatically and reads the build output from .next.
+  publish = ".next"
+
+[build.environment]
+  # NEXT_PUBLIC_* variables are inlined into the HTML/JS by Next.js on purpose,
+  # so they are public by design. Without this, Netlify's secrets scanner finds
+  # the site URL in the prerendered pages and fails the deploy.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SITE_URL"

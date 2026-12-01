@@ -1,0 +1,76 @@
+name: IPTV CC
+
+on:
+  schedule:
+    # Runs daily at 03:00 UTC (09:00 AM BST)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-channel-collector
+  cancel-in-progress: false
+
+jobs:
+  update-channels:
+    name: Collect Channels & Verify Stream Links
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Python 3.15.2
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.15.2"
+
+      - name: Run collector unit tests
+        run: |
+          python3 -m unittest discover -s channels -p "test_*.py" -v
+
+      - name: Refresh mirrors & capture artwork
+        run: |
+          python3 channels/collect_channels.py
+
+      - name: Check broken links & reorder working mirrors
+        run: |
+          python3 channels/check_links.py --workers 8 --timeout 7.0 --attempts 2
+
+      - name: Validate JSON index, artwork & content policy
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from channels.collect_channels import is_excluded_channel
+
+          data = json.loads(Path("channels/channels_index.json").read_text(encoding="utf-8"))
+          seed = json.loads(Path("channels/seed_sources.json").read_text(encoding="utf-8"))
+          assert data["totalChannels"] > 0, "Channel catalog must not be empty"
+          outside_seed = {ch["id"] for ch in data["channels"]} - {ch["id"] for ch in seed}
+          assert not outside_seed, f"Channels outside the seed: {sorted(outside_seed)[:10]}"
+          missing_artwork = []
+          for ch in data["channels"]:
+              assert not is_excluded_channel(ch["name"], ch.get("category", "")), f"Excluded channel found: {ch['name']}"
+              assert len(ch.get("streams", [])) >= 1, f"Channel missing streams: {ch['name']}"
+              logo = ch.get("logo", "")
+              if logo.startswith("/logos/") and not (Path("public") / logo.lstrip("/")).exists():
+                  missing_artwork.append(f"{ch['id']} -> {logo}")
+          assert not missing_artwork, f"Missing artwork files: {missing_artwork[:10]}"
+          print(f"Verified {data['totalChannels']} channels and {data['totalStreams']} stream links.")
+          PY
+
+      - name: Commit and push refreshed catalogue
+        run: |
+          git config user.name "kiraiptv-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add channels/ public/logos
+          if git diff --staged --quiet; then
+            echo "No channel updates detected."
+          else
+            git commit -m "chore(channels): refresh playlists, mirrors & channel artwork"
+            git push
+          fi

@@ -1,0 +1,232 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  // The pinned stage collapses its description while scrolling; browser scroll
+  // anchoring would otherwise shift the page back and fight that collapse.
+  overflow-anchor: none;
+}
+
+.main {
+  flex: 1;
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+
+  @include respond-max($bp-mobile) {
+    padding-top: 12px;
+    gap: 22px;
+  }
+}
+
+// The stage keeps its own size and pins itself under the header, so the
+// directory scrolls beneath it instead of the player shrinking into a dock.
+.theaterStage {
+  position: sticky;
+  top: var(--header-offset, #{$header-height-desktop});
+  z-index: 20;
+  width: 100%;
+  display: block;
+}
+
+.theaterStageStuck {
+  // Full-bleed scrim: channel cards slide underneath the pinned stage.
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px calc(50% - 50vw);
+    z-index: -1;
+    background-color: $bg-canvas;
+    box-shadow: 0 20px 32px -26px rgba(0, 0, 0, 0.95);
+  }
+}
+
+// Mirrors the player stage: a 16:9 box capped by a height budget, centred.
+.stageSkeleton {
+  width: min(100%, calc(70vh * 16 / 9));
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: $radius-lg;
+  border: 1px solid $border-subtle;
+  background:
+    radial-gradient(60% 60% at 50% 40%, rgba(255, 77, 141, 0.14), transparent 70%), $bg-surface;
+
+  @include respond-max($bp-mobile) {
+    border-radius: $radius-md;
+  }
+}
+
+.directorySection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: riseIn 600ms 80ms $ease-settle both;
+
+  @include respond-max($bp-mobile) {
+    gap: 12px;
+  }
+}
+
+.directoryHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+
+  @include respond-max($bp-mobile) {
+    align-items: stretch;
+    gap: 10px;
+  }
+}
+
+.headingGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.directoryHint {
+  max-width: 48ch;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: $text-muted;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.72rem;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $text-muted;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.62rem;
+  }
+}
+
+.eyebrowDot {
+  @include live-dot($signal-live);
+}
+
+.headingRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sectionHeading {
+  font-family: $font-display;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: $text-primary;
+  background: $text-sheen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.15;
+  text-wrap: balance;
+
+  @include respond-max($bp-mobile) {
+    font-size: 1.16rem;
+  }
+}
+
+.channelCount {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.04);
+  font-size: 0.75rem;
+  color: $text-secondary;
+  @include tabular-metrics;
+
+  @include respond-max($bp-mobile) {
+    height: 22px;
+    padding: 0 8px;
+    font-size: 0.7rem;
+  }
+}
+
+.resetOrder {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  color: $text-muted;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  transition:
+    color $transition-fast,
+    border-color $transition-fast,
+    background-color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    color: $text-primary;
+    border-color: $border-subtle;
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  @include respond-max($bp-mobile) {
+    height: 22px;
+    font-size: 0.68rem;
+  }
+}
+
+.gridDragging {
+  user-select: none;
+  cursor: grabbing;
+
+  article {
+    cursor: grabbing;
+  }
+}
+
+// Eight-up on big screens; progressively fewer columns preserve readable channel names elsewhere.
+.channelGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+
+  @media (min-width: 1280px) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  @include respond-max($bp-tablet) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  @include respond-max($bp-mobile) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+
+    @media (min-width: 400px) {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+}

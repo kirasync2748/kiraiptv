@@ -1,0 +1,124 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 48px;
+
+  @include respond-max($bp-mobile) {
+    padding-block: 22px;
+  }
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  padding: 38px 34px;
+  border-radius: $radius-xl;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.028);
+  background-image: linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, transparent 58%);
+  box-shadow: $shadow-lifted;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow: hidden;
+  animation: riseIn 540ms $ease-settle both;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -70%;
+    right: -30%;
+    width: 90%;
+    height: 120%;
+    background: radial-gradient(50% 50% at 50% 50%, rgba(255, 77, 141, 0.18), transparent 70%);
+    pointer-events: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 24px 19px;
+    gap: 14px;
+    border-radius: $radius-lg;
+  }
+}
+
+.badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: $radius-pill;
+  border: 1px solid $accent-border;
+  background-color: $accent-soft;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ffdbe4;
+}
+
+.title {
+  position: relative;
+  font-family: $font-display;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.14;
+  color: $text-primary;
+  text-wrap: balance;
+}
+
+.body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 0.975rem;
+  line-height: 1.68;
+  color: $text-secondary;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.9rem;
+  }
+}
+
+.actions {
+  position: relative;
+  margin-top: 8px;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: $radius-pill;
+  background: $accent-gradient;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 12px 26px -14px $accent-glow;
+  transition: transform $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}

@@ -1,0 +1,13 @@
+node_modules
+.next
+*.py
+coverage
+bun.lock
+package-lock.json
+public/logos
+public/images
+channels/categories
+channels/countries
+channels/master.m3u
+channels/channels_index.json
+channels/seed_sources.json

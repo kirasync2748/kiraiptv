@@ -1,0 +1,810 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  padding-block: 38px 12px;
+
+  @include respond-max($bp-mobile) {
+    padding-block: 20px 6px;
+  }
+}
+
+// ── Hero ────────────────────────────────────────────────────────────────────
+.hero {
+  position: relative;
+  max-width: 900px;
+  padding: 14px 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  animation: riseIn 560ms $ease-settle both;
+
+  // Ambient light behind the title, kept off the text for contrast.
+  &::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    left: -10%;
+    width: 70%;
+    height: 320px;
+    z-index: -1;
+    border-radius: 50%;
+    background:
+      radial-gradient(50% 50% at 30% 40%, rgba(255, 77, 141, 0.22), transparent 70%),
+      radial-gradient(40% 40% at 70% 30%, rgba(255, 138, 61, 0.12), transparent 70%);
+    pointer-events: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 4px 0 26px;
+    gap: 12px;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  height: 30px;
+  padding: 0 13px;
+  border-radius: $radius-pill;
+  border: 1px solid $accent-border;
+  background-color: $accent-soft;
+  color: #ffdbe4;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  font-family: $font-display;
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  color: $text-primary;
+  text-wrap: balance;
+}
+
+.heroLead {
+  max-width: 62ch;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: $text-secondary;
+
+  @include respond-max($bp-mobile) {
+    font-size: 1rem;
+  }
+}
+
+.heroChips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.chip {
+  @include pill-chip;
+  height: 30px;
+  padding: 0 12px;
+  gap: 7px;
+  font-size: 0.78rem;
+
+  svg {
+    color: $accent-hover;
+  }
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.primaryBtn,
+.ghostBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: $radius-pill;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    transform $transition-fast,
+    background-color $transition-fast,
+    border-color $transition-fast,
+    box-shadow $transition-fast;
+  @include focus-ring;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.primaryBtn {
+  background: $accent-gradient;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 14px 30px -16px $accent-glow;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.32),
+      0 18px 36px -14px rgba(255, 77, 141, 0.6);
+  }
+}
+
+.ghostBtn {
+  border: 1px solid $border-subtle;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: $text-primary;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: $border-strong;
+  }
+}
+
+// ── Layout & table of contents ──────────────────────────────────────────────
+.layout {
+  display: grid;
+  grid-template-columns: 226px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+
+  @include respond-max($bp-tablet) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
+.toc {
+  position: sticky;
+  top: calc(#{$header-height-desktop} + 24px);
+  padding: 16px 14px;
+  border-radius: $radius-lg;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+  background-image: linear-gradient(165deg, rgba(255, 255, 255, 0.04) 0%, transparent 62%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  @include respond-max($bp-tablet) {
+    position: static;
+    padding: 12px;
+  }
+}
+
+.tocLabel {
+  padding: 0 8px 9px;
+  font-family: $font-mono;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $text-muted;
+
+  @include respond-max($bp-tablet) {
+    padding-bottom: 7px;
+  }
+}
+
+.tocNav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  @include respond-max($bp-tablet) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+
+.tocLink {
+  position: relative;
+  display: block;
+  padding: 7px 9px;
+  border-radius: $radius-sm;
+  font-size: 0.855rem;
+  color: $text-secondary;
+  transition:
+    color $transition-fast,
+    background-color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    color: $text-primary;
+    background-color: rgba(255, 255, 255, 0.06);
+  }
+
+  @include respond-max($bp-tablet) {
+    padding: 6px 10px;
+    border: 1px solid $border-hairline;
+    border-radius: $radius-pill;
+    font-size: 0.8rem;
+  }
+}
+
+// ── Content sections ────────────────────────────────────────────────────────
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 880px;
+  min-width: 0;
+}
+
+.section {
+  padding: 28px 30px;
+  border-radius: $radius-xl;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.022);
+  background-image: linear-gradient(165deg, rgba(255, 255, 255, 0.04) 0%, transparent 55%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  scroll-margin-top: calc(#{$header-height-desktop} + 24px);
+
+  @include respond-max($bp-mobile) {
+    padding: 20px 16px;
+    border-radius: $radius-lg;
+    scroll-margin-top: calc(#{$header-height-mobile} + 16px);
+  }
+}
+
+.sectionHead {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 18px;
+
+  h2 {
+    font-family: $font-display;
+    font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.16;
+    color: $text-primary;
+    text-wrap: balance;
+  }
+
+  p {
+    margin-top: 5px;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: $text-secondary;
+  }
+
+  @include respond-max($bp-mobile) {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+}
+
+.sectionIndex {
+  flex-shrink: 0;
+  padding-top: 3px;
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: $accent-hover;
+  @include tabular-metrics;
+}
+
+.paragraph {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: $text-secondary;
+
+  & + & {
+    margin-top: 12px;
+  }
+
+  strong {
+    color: $text-primary;
+    font-weight: 600;
+  }
+
+  a {
+    color: $accent-hover;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    @include focus-ring;
+
+    &:hover {
+      color: #b3afff;
+    }
+  }
+
+  @include respond-max($bp-mobile) {
+    font-size: 1rem;
+  }
+}
+
+// ── Steps ───────────────────────────────────────────────────────────────────
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+
+  h3 {
+    font-family: $font-display;
+    font-size: 0.98rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 4px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+    font-weight: 600;
+  }
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: $radius-pill;
+  border: 1px solid $accent-border;
+  background-color: $accent-soft;
+  color: #ffdbe4;
+  font-family: $font-mono;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+// ── Control list ────────────────────────────────────────────────────────────
+.controlList {
+  display: flex;
+  flex-direction: column;
+}
+
+.controlRow {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 1.8fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 2px;
+  border-top: 1px solid $border-hairline;
+
+  &:first-child {
+    border-top: 0;
+  }
+
+  @include respond-max($bp-mobile) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 4px 10px;
+    padding: 12px 0;
+  }
+}
+
+.controlName {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.925rem;
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.controlIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: $radius-sm;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: $accent-hover;
+}
+
+.controlDetail {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: $text-secondary;
+
+  @include respond-max($bp-mobile) {
+    grid-column: 1 / -1;
+    padding-left: 37px;
+  }
+}
+
+.controlKeys {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  min-width: 44px;
+}
+
+.controlKeysEmpty {
+  color: $text-muted;
+  font-size: 0.85rem;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 138, 61, 0.06);
+  color: $text-secondary;
+  font-size: 0.9rem;
+  line-height: 1.55;
+
+  svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: $accent-hover;
+  }
+}
+
+// ── Shortcuts ───────────────────────────────────────────────────────────────
+.shortcutGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.shortcutCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+}
+
+.shortcutKeys {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.shortcutLabel {
+  font-size: 0.88rem;
+  color: $text-secondary;
+}
+
+// ── Info cards & failover flow ──────────────────────────────────────────────
+.twoCol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.infoCard {
+  padding: 15px 16px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: $font-display;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: $text-primary;
+
+    svg {
+      color: $accent-hover;
+    }
+  }
+
+  p {
+    margin-top: 7px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+    font-weight: 600;
+  }
+
+  em {
+    color: $signal-warning;
+    font-style: normal;
+    font-weight: 500;
+  }
+}
+
+.subHeading {
+  margin: 20px 0 10px;
+  font-family: $font-display;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: $text-primary;
+}
+
+.flowList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: $radius-md;
+    border: 1px solid $border-hairline;
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+
+  strong {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 2px;
+    font-size: 0.89rem;
+    line-height: 1.5;
+    color: $text-secondary;
+  }
+}
+
+.flowBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: $radius-pill;
+  background-color: rgba(255, 255, 255, 0.06);
+  color: $text-secondary;
+  font-family: $font-mono;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+// ── Tips ────────────────────────────────────────────────────────────────────
+.tipList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+
+  h3 {
+    font-family: $font-display;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 4px;
+    font-size: 0.91rem;
+    line-height: 1.58;
+    color: $text-secondary;
+  }
+
+  strong {
+    color: $text-primary;
+    font-weight: 600;
+  }
+}
+
+.tipIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: $radius-sm;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: $accent-hover;
+}
+
+// ── Verify statuses ─────────────────────────────────────────────────────────
+.verifyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.verifyCard {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px 14px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.025);
+
+  svg {
+    color: $accent-hover;
+  }
+
+  strong {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: $text-secondary;
+  }
+
+  &:nth-child(1) svg {
+    color: $signal-online;
+  }
+
+  &:nth-child(2) svg {
+    color: $signal-proxy;
+  }
+
+  &:nth-child(3) svg {
+    color: $signal-error;
+  }
+}
+
+// ── FAQ ─────────────────────────────────────────────────────────────────────
+.faq {
+  display: flex;
+  flex-direction: column;
+
+  details {
+    border-top: 1px solid $border-hairline;
+
+    &:first-child {
+      border-top: 0;
+    }
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 2px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: $text-primary;
+    cursor: pointer;
+    list-style: none;
+    transition: color $transition-fast;
+    @include focus-ring;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid $text-muted;
+      border-bottom: 2px solid $text-muted;
+      transform: rotate(45deg) translateY(-2px);
+      transition: transform $transition-fast;
+    }
+
+    &:hover {
+      color: $accent-hover;
+    }
+  }
+
+  details[open] summary::after {
+    transform: rotate(225deg) translateY(-2px);
+  }
+
+  details p {
+    padding: 0 2px 14px;
+    max-width: 74ch;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: $text-secondary;
+
+    strong {
+      color: $text-primary;
+      font-weight: 600;
+    }
+  }
+}
+
+// ── Closing call to action ──────────────────────────────────────────────────
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 24px 28px;
+  border-radius: $radius-xl;
+  border: 1px solid $accent-border;
+  background: $accent-gradient-soft;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  h2 {
+    font-family: $font-display;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: $text-primary;
+  }
+
+  p {
+    margin-top: 4px;
+    font-size: 0.93rem;
+    color: $text-secondary;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 20px 18px;
+    border-radius: $radius-lg;
+  }
+}

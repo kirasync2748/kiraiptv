@@ -1,0 +1,50 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="jamuna-tv" tvg-name="Jamuna TV" tvg-logo="/logos/jamuna-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Jamuna TV [1080p]
+https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8?e=1784102531&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d17e86aa2e6745043e84e0547d4fb69a
+#EXTINF:-1 tvg-id="ekhon-tv" tvg-name="Ekhon TV" tvg-logo="/logos/ekhon-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Ekhon TV [1080p]
+https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b5e80a73380863be907284374bdb2bda
+#EXTINF:-1 tvg-id="dbc-news" tvg-name="DBC News" tvg-logo="/logos/dbc-news.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",DBC News [1080p]
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8?e=1784102535&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d1848b7fd84cef719a89b61f0f5704ee
+#EXTINF:-1 tvg-id="news24-bd" tvg-name="News24 Bangladesh" tvg-logo="/logos/news24-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",News24 Bangladesh [1080p]
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ff40b53535a0e90b724ac25ff41c590c
+#EXTINF:-1 tvg-id="ekattor-tv" tvg-name="Ekattor TV" tvg-logo="/logos/ekattor-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Ekattor TV [1080p]
+https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8?e=1784102532&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3b9afdda2bd5332e8f49ed7dfa321a06
+#EXTINF:-1 tvg-id="independent-tv" tvg-name="Independent TV" tvg-logo="/logos/independent-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Independent TV [1080p]
+https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8?e=1784102536&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=faa76e200f238010e464d45a3135f138
+#EXTINF:-1 tvg-id="atn-news" tvg-name="ATN News" tvg-logo="/logos/atn-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",ATN News [720p]
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+#EXTINF:-1 tvg-id="news21-bangla" tvg-name="News 21 Bangla TV" tvg-logo="/logos/news21-bangla.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",News 21 Bangla TV [1080p]
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="probashi-tv-news" tvg-name="Probashi TV News" tvg-logo="/logos/probashi-tv-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Probashi TV News [1080p]
+http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:-1 tvg-id="nan-tv-bd" tvg-name="NAN TV" tvg-logo="/logos/nan-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",NAN TV [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="republictv-in-sd" tvg-name="Republic TV" tvg-logo="/logos/republictv-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - News",Republic TV [1080p]
+https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:-1 tvg-id="al-jazeera-english" tvg-name="Al Jazeera English" tvg-logo="/logos/al-jazeera-english.png" tvg-country="International" tvg-language="English" group-title="International - News",Al Jazeera English [1080p]
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News Live" tvg-logo="/logos/abc-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",ABC News Live [1080p]
+https://stream.ottlive.co.in/abcnews/index.m3u8
+#EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="/logos/bloomberg-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Bloomberg TV [1080p]
+https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099
+#EXTINF:-1 tvg-id="cbs-news" tvg-name="CBS News" tvg-logo="/logos/cbs-news.png" tvg-country="International" tvg-language="English" group-title="International - News",CBS News [1080p]
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv" tvg-name="CNBC TV" tvg-logo="/logos/cnbc-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",CNBC TV [1080p]
+https://tvsen6.aynaott.com/cnbc/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=79af8268c0330df2560ca626432a0d66
+#EXTINF:-1 tvg-id="cnn-international" tvg-name="CNN International" tvg-logo="/logos/cnn-international.png" tvg-country="International" tvg-language="English" group-title="International - News",CNN International [1080p]
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="/logos/dw-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",DW News [1080p]
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="france-24-en" tvg-name="France 24 English" tvg-logo="/logos/france-24-en.png" tvg-country="International" tvg-language="English" group-title="International - News",France 24 English [1080p]
+https://freem3u.xyz/api/live/play.m3u8?vid=96
+#EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [1080p]
+https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
+#EXTINF:-1 tvg-id="trt-world" tvg-name="TRT World" tvg-logo="/logos/trt-world.jpg" tvg-country="International" tvg-language="English" group-title="International - News",TRT World [1080p]
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="wion-news" tvg-name="WION" tvg-logo="/logos/wion-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",WION [1080p]
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8

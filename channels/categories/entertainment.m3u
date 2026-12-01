@@ -1,0 +1,4 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="colors-tv" tvg-name="Colors TV" tvg-logo="/logos/colors-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors TV [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8

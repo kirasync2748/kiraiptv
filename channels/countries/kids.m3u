@@ -1,0 +1,42 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="duronto-tv" tvg-name="Duronto TV" tvg-logo="/logos/duronto-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Duronto TV [720p]
+https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+#EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay!" tvg-logo="/logos/sony-yay.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Yay! [1080p]
+https://r2.amml.in/sony-yay/live.m3u8
+#EXTINF:-1 tvg-id="one-piece" tvg-name="One Piece" tvg-logo="/logos/one-piece.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",One Piece [1080p]
+https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8
+#EXTINF:-1 tvg-id="anime-x-hidive" tvg-name="Anime x HIDIVE" tvg-logo="/logos/anime-x-hidive.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Anime x HIDIVE [1080p]
+https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
+#EXTINF:-1 tvg-id="naruto-shippuden" tvg-name="Naruto Shippuden" tvg-logo="/logos/naruto-shippuden.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Naruto Shippuden [1080p]
+https://jmp2.uk/plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 tvg-id="crunchyroll" tvg-name="Crunchyroll" tvg-logo="/logos/crunchyroll.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Crunchyroll [1080p]
+https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
+#EXTINF:-1 tvg-id="cartoon-network-asia" tvg-name="Cartoon Network Asia" tvg-logo="/logos/cartoon-network-asia.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Cartoon Network Asia [1080p]
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-id="boomerang-hd" tvg-name="Boomerang HD" tvg-logo="/logos/boomerang-hd.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Boomerang HD [1080p]
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="Baby Shark TV" tvg-logo="/logos/baby-shark-tv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Baby Shark TV [1080p]
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="babyfirst" tvg-name="BabyFirst" tvg-logo="/logos/babyfirst.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",BabyFirst [1080p]
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="max-anime" tvg-name="MAX Anime" tvg-logo="/logos/max-anime.jpg" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",MAX Anime [1080p]
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="moonbug-kids" tvg-name="Moonbug Kids" tvg-logo="/logos/moonbug-kids.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Moonbug Kids [1080p]
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="nick-jr-club" tvg-name="Nick Jr. Club" tvg-logo="/logos/nick-jr-club.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Nick Jr. Club [1080p]
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-anime" tvg-name="Pluto TV Anime" tvg-logo="/logos/pluto-tv-anime.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Pluto TV Anime [1080p]
+https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-anime-movies" tvg-name="Pluto TV Anime Movies" tvg-logo="/logos/pluto-tv-anime-movies.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Pluto TV Anime Movies [1080p]
+https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
+#EXTINF:-1 tvg-id="retrocrush" tvg-name="RetroCrush" tvg-logo="/logos/retrocrush.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",RetroCrush [1080p]
+https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="yu-gi-oh" tvg-name="Yu-Gi-Oh!" tvg-logo="/logos/yu-gi-oh.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Yu-Gi-Oh! [1080p]
+https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="ducktv-plus" tvg-name="ducktv PLUS" tvg-logo="/logos/ducktv-plus.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv PLUS [1080p]
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+#EXTINF:-1 tvg-id="disney-xd" tvg-name="Disney XD" tvg-logo="/logos/disney-xd.svg" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Disney XD [720p]
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="ducktv" tvg-name="ducktv" tvg-logo="/logos/ducktv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv [720p]
+https://jmp2.uk/stvp-ESBC4700001GR

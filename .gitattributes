@@ -1,0 +1,7 @@
+# Normalize line endings for every text file in the repo.
+* text=auto eol=lf
+
+# GitHub language breakdown: playlist manifests are real M3U source for this
+# project, so count them next to the TypeScript, Python and SCSS code.
+*.m3u  linguist-language=M3U linguist-detectable=true
+*.m3u8 linguist-language=M3U linguist-detectable=true

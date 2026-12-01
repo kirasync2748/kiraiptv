@@ -1,0 +1,20 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="sony-tv-hd" tvg-name="Sony Entertainment Television HD" tvg-logo="/logos/sony-tv-hd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Entertainment Television HD [1080p]
+http://38.96.178.205/SONYHD/index.m3u8
+#EXTINF:-1 tvg-id="sony-aath" tvg-name="Sony Aath" tvg-logo="/logos/sony-aath.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Sony Aath [1080p]
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [1080p]
+https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-1" tvg-name="Sony Sports Ten 1" tvg-logo="/logos/sony-sports-ten-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 1 [1080p]
+http://116.90.120.149:8000/play/a11t/index.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-2" tvg-name="Sony Sports Ten 2" tvg-logo="/logos/sony-sports-ten-2.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 2 [1080p]
+http://103.16.24.4:8083/6.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-3" tvg-name="Sony Sports Ten 3 Hindi" tvg-logo="/logos/sony-sports-ten-3.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sports",Sony Sports Ten 3 Hindi [1080p]
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
+#EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay!" tvg-logo="/logos/sony-yay.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Yay! [1080p]
+https://r2.amml.in/sony-yay/live.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-5" tvg-name="Sony Sports Ten 5" tvg-logo="/logos/sony-sports-ten-5.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 5 [720p]
+http://116.90.120.149:8000/play/a117/index.m3u8
+#EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
+http://116.90.120.149:8000/play/a138/index.m3u8

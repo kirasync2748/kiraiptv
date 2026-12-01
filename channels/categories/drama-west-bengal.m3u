@@ -1,0 +1,14 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="star-jalsha" tvg-name="Star Jalsha" tvg-logo="/logos/star-jalsha.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Star Jalsha [720p]
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="zee-bangla" tvg-name="Zee Bangla" tvg-logo="/logos/zee-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Zee Bangla [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="enterr10-bangla" tvg-name="Enterr10 Bangla" tvg-logo="/logos/enterr10-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Enterr10 Bangla [720p]
+https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="sony-aath" tvg-name="Sony Aath" tvg-logo="/logos/sony-aath.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Sony Aath [1080p]
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1 tvg-id="khushboo-bangla" tvg-name="Khushboo Bangla" tvg-logo="/logos/khushboo-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Khushboo Bangla [720p]
+https://cdn.pishow.tv/ott/live/1473/master.m3u8
+#EXTINF:-1 tvg-id="sangeet-bangla" tvg-name="Sangeet Bangla" tvg-logo="/logos/sangeet-bangla.jpg" tvg-country="India" tvg-language="Bengali" group-title="India - Music",Sangeet Bangla [720p]
+https://cdn.pishow.tv/ott/live/1143/master.m3u8

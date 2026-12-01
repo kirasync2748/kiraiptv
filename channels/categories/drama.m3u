@@ -1,0 +1,88 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="ntv-bd" tvg-name="NTV Bangladesh" tvg-logo="/logos/ntv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",NTV Bangladesh [1080p]
+https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8?e=1784102559&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d26add1c49d848c9199b708427134979
+#EXTINF:-1 tvg-id="deepto-tv" tvg-name="Deepto TV" tvg-logo="/logos/deepto-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Deepto TV [1080p]
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
+#EXTINF:-1 tvg-id="maasranga-tv" tvg-name="Maasranga TV" tvg-logo="/logos/maasranga-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Maasranga TV [720p]
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="rtv-bd" tvg-name="RTV" tvg-logo="/logos/rtv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",RTV [720p]
+https://tvsen5.aynaott.com/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="channel-i" tvg-name="Channel i" tvg-logo="/logos/channel-i.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel i [1080p]
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+#EXTINF:-1 tvg-id="greentv-bd-sd" tvg-name="Green TV" tvg-logo="/logos/greentv-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Green TV [1080p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="rajdhani-tv" tvg-name="Rajdhani TV" tvg-logo="/logos/rajdhani-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rajdhani TV [1080p]
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-id="atnbangla-bd-sd" tvg-name="ATN Bangla" tvg-logo="/logos/atnbangla-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",ATN Bangla [720p]
+http://tvsen5.aynascope.net/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="aamar-bangla" tvg-name="Aamar Bangla" tvg-logo="/logos/aamar-bangla.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Aamar Bangla [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ananda-tv" tvg-name="Ananda TV" tvg-logo="/logos/ananda-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Ananda TV [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="asian-tv-bd" tvg-name="Asian TV" tvg-logo="/logos/asian-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Asian TV [720p]
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e4293f68c5bc8aa8e6ac3e088ca754f4
+#EXTINF:-1 tvg-id="btv-ctg" tvg-name="BTV Chattogram" tvg-logo="/logos/btv-ctg.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",BTV Chattogram [720p]
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8?e=1784102576&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=901c0ca2f1ba54041a543dce43641c12
+#EXTINF:-1 tvg-id="bangla-tv-bd" tvg-name="Bangla TV" tvg-logo="/logos/bangla-tv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Bangla TV [720p]
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8?e=1784102569&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fb1f6e0c49c7406611ea2bbd605ed275
+#EXTINF:-1 tvg-id="banglavision" tvg-name="Banglavision" tvg-logo="/logos/banglavision.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Banglavision [720p]
+https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-id="bijoy-tv" tvg-name="Bijoy TV" tvg-logo="/logos/bijoy-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Bijoy TV [720p]
+https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8?e=1784102572&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e11a2b199c36c7359982e55ec018196d
+#EXTINF:-1 tvg-id="boishakhi-tv" tvg-name="Boishakhi TV" tvg-logo="/logos/boishakhi-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Boishakhi TV [720p]
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+#EXTINF:-1 tvg-id="channel-s-bd" tvg-name="Channel S" tvg-logo="/logos/channel-s-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="channels-uk-sd" tvg-name="Channel S (United Kingdom)" tvg-logo="/logos/channels-uk-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S (United Kingdom) [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="desh-tv" tvg-name="Desh TV" tvg-logo="/logos/desh-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Desh TV [720p]
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+#EXTINF:-1 tvg-id="deshi-tv" tvg-name="Deshi TV" tvg-logo="/logos/deshi-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Deshi TV [720p]
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="drama24-bangla" tvg-name="Drama 24 Bangla" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Drama 24 Bangla [720p]
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
+#EXTINF:-1 tvg-id="duronto-tv" tvg-name="Duronto TV" tvg-logo="/logos/duronto-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Duronto TV [720p]
+https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+#EXTINF:-1 tvg-id="ekushey-tv" tvg-name="Ekushey TV" tvg-logo="/logos/ekushey-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Ekushey TV [720p]
+https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
+#EXTINF:-1 tvg-id="global-tv-bd" tvg-name="Global TV Bangladesh" tvg-logo="/logos/global-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Global TV Bangladesh [720p]
+https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8?e=1784102573&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3b36e6e9d0ee3e8ec8ddd9a8c61acf71
+#EXTINF:-1 tvg-id="matribhumi-tv" tvg-name="Matribhumi TV" tvg-logo="/logos/matribhumi-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Matribhumi TV [720p]
+http://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-id="mohona-tv" tvg-name="Mohona TV" tvg-logo="/logos/mohona-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Mohona TV [720p]
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8?e=1784102571&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8b1f5c5cb085762a45bd961bb900f98a
+#EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="/logos/movie-bangla.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Movie Bangla [720p]
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [720p]
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+#EXTINF:-1 tvg-id="nexus-tv" tvg-name="Nexus TV" tvg-logo="/logos/nexus-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Nexus TV [720p]
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-id="rupashibanglatv-bd-sd" tvg-name="Rupashi Bangla TV" tvg-logo="/logos/rupashibanglatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rupashi Bangla TV [720p]
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="satv-bd" tvg-name="SA TV" tvg-logo="/logos/satv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",SA TV [720p]
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+#EXTINF:-1 tvg-id="voktatv-bd-sd" tvg-name="Vokta TV" tvg-logo="/logos/voktatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Vokta TV [720p]
+https://vokta.raytahost.com/live/voktatv/index.m3u8
+#EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="/logos/zee-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Zee Channels",Zee TV [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
+#EXTINF:-1 tvg-id="ary-digital" tvg-name="ARY Digital" tvg-logo="/logos/ary-digital.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Digital [1080p]
+http://116.90.120.149:8000/play/a0t1/index.m3u8
+#EXTINF:-1 tvg-id="hum-tv" tvg-name="Hum TV" tvg-logo="/logos/hum-tv.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",Hum TV [720p]
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="arymusik-pk-sd" tvg-name="ARY Musik" tvg-logo="/logos/arymusik-pk-sd.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Musik [1080p]
+https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+#EXTINF:-1 tvg-id="arynews-pk-sd" tvg-name="ARY News" tvg-logo="/logos/arynews-pk-sd.jpg" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY News [720p]
+https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 tvg-id="trt-1" tvg-name="TRT 1" tvg-logo="/logos/trt-1.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",TRT 1 [1080p]
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="kanal-d" tvg-name="Kanal D" tvg-logo="/logos/kanal-d.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Kanal D [1080p]
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="atv-turkey" tvg-name="ATV Turkey" tvg-logo="/logos/atv-turkey.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",ATV Turkey [1080p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="kanal7-tr-sd" tvg-name="Kanal 7" tvg-logo="/logos/kanal7-tr-sd.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Kanal 7 [720p]
+https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
+#EXTINF:-1 tvg-id="now-tr-sd" tvg-name="NOW" tvg-logo="/logos/now-tr-sd.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",NOW [720p]
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 tvg-id="star-tv-tr" tvg-name="Star TV Turkey" tvg-logo="/logos/star-tv-tr.jpg" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Star TV Turkey [720p]
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5

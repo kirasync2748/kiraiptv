@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kiraiptv",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [
+    // Required by the Next.js server runtime.
+    "nodejs_compat",
+    // Public fetches (channel manifests) must not be routed through the worker itself.
+    "global_fetch_strictly_public",
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "kiraiptv",
+    },
+  ],
+  "images": {
+    // On-the-fly image optimisation for next/image. Requires Cloudflare Images
+    // on the account; remove this block if the plan does not include it.
+    "binding": "IMAGES",
+  },
+  "observability": {
+    "enabled": true,
+  },
+}

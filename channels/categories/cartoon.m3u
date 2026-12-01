@@ -1,0 +1,42 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="duronto-tv" tvg-name="Duronto TV" tvg-logo="/logos/duronto-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Duronto TV [720p]
+https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+#EXTINF:-1 tvg-id="epickids-in-digital" tvg-name="Epic Kids Digital" tvg-logo="/logos/epickids-in-digital.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Epic Kids Digital [1080p]
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="greengoldtv-in-india" tvg-name="Green Gold TV" tvg-logo="/logos/greengoldtv-in-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Green Gold TV [1080p]
+https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
+#EXTINF:-1 tvg-id="mrbeananimated-uk-english" tvg-name="Mr Bean Animated" tvg-logo="/logos/mrbeananimated-uk-english.webp" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Mr Bean Animated [1080p]
+https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay!" tvg-logo="/logos/sony-yay.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Yay! [1080p]
+https://r2.amml.in/sony-yay/live.m3u8
+#EXTINF:-1 tvg-id="thejunglebook-in-sd" tvg-name="The Jungle Book" tvg-logo="/logos/thejunglebook-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",The Jungle Book [1080p]
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-id="zbcartoon-in-hd" tvg-name="ZB Cartoon" tvg-logo="/logos/zbcartoon-in-hd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",ZB Cartoon [1080p]
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="doraemon-us-sd" tvg-name="Doraemon" tvg-logo="/logos/doraemon-us-sd.svg" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Doraemon [720p]
+https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="shinchan-us-sd" tvg-name="Shin-chan" tvg-logo="/logos/shinchan-us-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Shin-chan [720p]
+https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
+#EXTINF:-1 tvg-id="uniquetv-in-sd" tvg-name="Unique TV" tvg-logo="/logos/uniquetv-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Unique TV [720p]
+http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
+#EXTINF:-1 tvg-id="wowkidz-in-hindi" tvg-name="WOW Kidz" tvg-logo="/logos/wowkidz-in-hindi.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",WOW Kidz [720p]
+https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="cartoon-network-asia" tvg-name="Cartoon Network Asia" tvg-logo="/logos/cartoon-network-asia.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Cartoon Network Asia [1080p]
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-id="boomerang-hd" tvg-name="Boomerang HD" tvg-logo="/logos/boomerang-hd.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Boomerang HD [1080p]
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="Baby Shark TV" tvg-logo="/logos/baby-shark-tv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Baby Shark TV [1080p]
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="babyfirst" tvg-name="BabyFirst" tvg-logo="/logos/babyfirst.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",BabyFirst [1080p]
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="moonbug-kids" tvg-name="Moonbug Kids" tvg-logo="/logos/moonbug-kids.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Moonbug Kids [1080p]
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="nick-jr-club" tvg-name="Nick Jr. Club" tvg-logo="/logos/nick-jr-club.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Nick Jr. Club [1080p]
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
+#EXTINF:-1 tvg-id="ducktv-plus" tvg-name="ducktv PLUS" tvg-logo="/logos/ducktv-plus.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv PLUS [1080p]
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+#EXTINF:-1 tvg-id="disney-xd" tvg-name="Disney XD" tvg-logo="/logos/disney-xd.svg" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Disney XD [720p]
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="ducktv" tvg-name="ducktv" tvg-logo="/logos/ducktv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv [720p]
+https://jmp2.uk/stvp-ESBC4700001GR

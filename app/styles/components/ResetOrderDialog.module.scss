@@ -1,0 +1,140 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.dialog {
+  width: min(calc(100vw - 28px), 420px);
+  max-height: calc(100dvh - 28px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  color: $text-primary;
+  background: $bg-surface;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-xl;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72);
+  animation: resetDialogEnter 180ms $ease-settle both;
+
+  &::backdrop {
+    background: rgba(7, 4, 5, 0.78);
+    backdrop-filter: blur(7px);
+  }
+
+  @include respond-max($bp-mobile) {
+    border-radius: $radius-lg;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+
+  @include respond-max($bp-mobile) {
+    padding: 20px;
+  }
+}
+
+.iconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  border: 1px solid $accent-border;
+  border-radius: $radius-md;
+  color: $accent-hover;
+  background: $accent-soft;
+}
+
+.title {
+  font-family: $font-display;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.description {
+  margin-top: 8px;
+  color: $text-secondary;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  width: 100%;
+  margin-top: 24px;
+
+  button {
+    min-width: 132px;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: $radius-pill;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition:
+      background-color $transition-fast,
+      border-color $transition-fast,
+      color $transition-fast,
+      transform $transition-fast;
+    @include focus-ring;
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+
+  @include respond-max($bp-mobile) {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 20px;
+
+    button {
+      width: 100%;
+    }
+  }
+}
+
+.cancelButton {
+  color: $text-secondary;
+  border: 1px solid $border-subtle;
+  background: $bg-surface-elevated;
+
+  &:hover {
+    color: $text-primary;
+    border-color: $border-strong;
+    background: $bg-surface-hover;
+  }
+}
+
+.confirmButton {
+  color: #ffffff;
+  background: $accent-gradient;
+  box-shadow: 0 10px 24px -16px $accent-glow;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+
+@keyframes resetDialogEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog {
+    animation: none;
+  }
+}

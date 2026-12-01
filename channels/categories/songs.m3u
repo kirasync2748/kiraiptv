@@ -1,0 +1,16 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="deluxe-music" tvg-name="Deluxe Music" tvg-logo="/logos/deluxe-music.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Deluxe Music [1080p]
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="mtv-biggest-pop" tvg-name="MTV Biggest Pop" tvg-logo="/logos/mtv-biggest-pop.png" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Biggest Pop [1080p]
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="mtv-live-hd" tvg-name="MTV Live HD" tvg-logo="/logos/mtv-live-hd.jpg" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Live HD [1080p]
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="music-tv-eu" tvg-name="Music TV" tvg-logo="/logos/music-tv-eu.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Music TV [1080p]
+http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="now-80s" tvg-name="Now 80s" tvg-logo="/logos/now-80s.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Now 80s [1080p]
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="/logos/trace-urban.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Trace Urban [1080p]
+https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
+#EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8

@@ -1,0 +1,18 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="/logos/movie-bangla.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Movie Bangla [720p]
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="action-hollywood" tvg-name="Action Hollywood Movies" tvg-logo="/logos/action-hollywood.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Action Hollywood Movies [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="amc-thrillers" tvg-name="AMC Thrillers" tvg-logo="/logos/amc-thrillers.png" tvg-country="International" tvg-language="English" group-title="International - Movies",AMC Thrillers [1080p]
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="cowboy-movies" tvg-name="Cowboy Movie Channel" tvg-logo="/logos/cowboy-movies.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Cowboy Movie Channel [1080p]
+https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
+http://116.90.120.149:8000/play/a138/index.m3u8
+#EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
+http://116.90.120.149:8000/play/a13a/index.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
+http://27.124.71.27/Movies_Now/index.m3u8

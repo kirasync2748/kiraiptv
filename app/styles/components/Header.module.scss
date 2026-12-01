@@ -1,0 +1,225 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  min-height: $header-height-desktop;
+  // Near-opaque canvas tint so channel cards scrolling underneath never bleed
+  // through, with a faint accent wash across the top edge.
+  background-color: $bg-header;
+  background-image:
+    radial-gradient(60% 140% at 18% -40%, rgba(255, 77, 141, 0.16), transparent 68%),
+    linear-gradient(180deg, rgba(11, 6, 8, 0.99) 0%, rgba(11, 6, 8, 0.93) 100%);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border-bottom: 1px solid $border-hairline;
+  box-shadow: 0 24px 48px -40px rgba(0, 0, 0, 0.98);
+  animation: fadeIn 420ms $ease-settle both;
+
+  // Live current running along the bottom edge.
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 1px;
+    background-image: $voltage-gradient;
+    background-size: 200% 100%;
+    animation: voltageSweep 9s linear infinite;
+    opacity: 0.85;
+    pointer-events: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    min-height: $header-height-mobile;
+  }
+}
+
+.inner {
+  min-height: $header-height-desktop;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  @include respond-max($bp-mobile) {
+    min-height: $header-height-mobile;
+    flex-wrap: wrap;
+    padding-block: 8px;
+    row-gap: 6px;
+    column-gap: 8px;
+  }
+}
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  min-width: 0;
+
+  @include respond-max($bp-mobile) {
+    display: contents;
+  }
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: $font-display;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: $text-primary;
+  white-space: nowrap;
+  flex-shrink: 0;
+  @include focus-ring;
+
+  @include respond-max($bp-mobile) {
+    order: 1;
+    font-size: 1.02rem;
+    gap: 7px;
+  }
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  color: #ffffff;
+  background: $accent-gradient;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 8px 18px -8px $accent-glow;
+  transition: transform $transition-normal;
+
+  @include respond-max($bp-mobile) {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+  }
+}
+
+.brand:hover .brandMark {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.brandText {
+  line-height: 1;
+}
+
+.brandAccent {
+  background: $text-sheen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  @include respond-max($bp-mobile) {
+    order: 2;
+    gap: 7px;
+  }
+}
+
+.viewerCount {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.035);
+  font-size: 0.79rem;
+  color: $text-secondary;
+  white-space: nowrap;
+  flex-shrink: 0;
+  @include tabular-metrics;
+
+  svg {
+    color: $text-muted;
+  }
+
+  @include respond-max($bp-mobile) {
+    height: 28px;
+    padding: 0 9px;
+    font-size: 0.71rem;
+    gap: 5px;
+  }
+}
+
+.livePulse {
+  @include live-dot($signal-online);
+}
+
+.watchBtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 15px;
+  border-radius: $radius-pill;
+  background: $accent-gradient;
+  color: #ffffff;
+  font-size: 0.83rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 0 0 1px rgba(255, 77, 141, 0.22),
+    0 10px 24px -14px $accent-glow;
+  transition:
+    transform $transition-fast,
+    box-shadow $transition-fast;
+  @include focus-ring;
+
+  // Sheen that sweeps across on hover.
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 45%;
+    left: -60%;
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+    transform: skewX(-18deg);
+    transition: left 520ms $ease-out;
+    pointer-events: none;
+  }
+
+  &:hover {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.3),
+      0 14px 32px -12px rgba(255, 77, 141, 0.7);
+  }
+
+  &:hover::after {
+    left: 115%;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  @include respond-max($bp-mobile) {
+    height: 30px;
+    padding: 0 11px;
+    font-size: 0.74rem;
+    gap: 5px;
+  }
+}

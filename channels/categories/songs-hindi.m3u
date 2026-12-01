@@ -1,0 +1,10 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="bollywoodmasala-in-sd" tvg-name="Bollywood Masala" tvg-logo="/logos/bollywoodmasala-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Bollywood Masala [1080p]
+https://lamhas.net/bollywoodmasala/index.m3u8
+#EXTINF:-1 tvg-id="yrf-music" tvg-name="YRF Music" tvg-logo="/logos/yrf-music.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",YRF Music [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="music-india" tvg-name="Music India" tvg-logo="/logos/music-india.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Music India [720p]
+https://fta.ektv.in/live/158/master.m3u8
+#EXTINF:-1 tvg-id="zoom-india" tvg-name="Zoom" tvg-logo="/logos/zoom-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Zoom [720p]
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8

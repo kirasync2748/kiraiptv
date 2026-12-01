@@ -1,0 +1,566 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="jamuna-tv" tvg-name="Jamuna TV" tvg-logo="/logos/jamuna-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Jamuna TV [1080p]
+https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8?e=1784102531&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d17e86aa2e6745043e84e0547d4fb69a
+#EXTINF:-1 tvg-id="ekhon-tv" tvg-name="Ekhon TV" tvg-logo="/logos/ekhon-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Ekhon TV [1080p]
+https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b5e80a73380863be907284374bdb2bda
+#EXTINF:-1 tvg-id="dbc-news" tvg-name="DBC News" tvg-logo="/logos/dbc-news.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",DBC News [1080p]
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8?e=1784102535&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d1848b7fd84cef719a89b61f0f5704ee
+#EXTINF:-1 tvg-id="news24-bd" tvg-name="News24 Bangladesh" tvg-logo="/logos/news24-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",News24 Bangladesh [1080p]
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ff40b53535a0e90b724ac25ff41c590c
+#EXTINF:-1 tvg-id="ekattor-tv" tvg-name="Ekattor TV" tvg-logo="/logos/ekattor-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Ekattor TV [1080p]
+https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8?e=1784102532&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3b9afdda2bd5332e8f49ed7dfa321a06
+#EXTINF:-1 tvg-id="independent-tv" tvg-name="Independent TV" tvg-logo="/logos/independent-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Independent TV [1080p]
+https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8?e=1784102536&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=faa76e200f238010e464d45a3135f138
+#EXTINF:-1 tvg-id="ntv-bd" tvg-name="NTV Bangladesh" tvg-logo="/logos/ntv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",NTV Bangladesh [1080p]
+https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8?e=1784102559&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d26add1c49d848c9199b708427134979
+#EXTINF:-1 tvg-id="deepto-tv" tvg-name="Deepto TV" tvg-logo="/logos/deepto-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Deepto TV [1080p]
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
+#EXTINF:-1 tvg-id="atn-news" tvg-name="ATN News" tvg-logo="/logos/atn-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",ATN News [720p]
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+#EXTINF:-1 tvg-id="gtv-bd" tvg-name="GTV (Gazi TV)" tvg-logo="/logos/gtv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Sports",GTV (Gazi TV) [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="maasranga-tv" tvg-name="Maasranga TV" tvg-logo="/logos/maasranga-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Maasranga TV [720p]
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="rtv-bd" tvg-name="RTV" tvg-logo="/logos/rtv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",RTV [720p]
+https://tvsen5.aynaott.com/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="channel-i" tvg-name="Channel i" tvg-logo="/logos/channel-i.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel i [1080p]
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+#EXTINF:-1 tvg-id="greentv-bd-sd" tvg-name="Green TV" tvg-logo="/logos/greentv-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Green TV [1080p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="news21-bangla" tvg-name="News 21 Bangla TV" tvg-logo="/logos/news21-bangla.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",News 21 Bangla TV [1080p]
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="probashi-tv-news" tvg-name="Probashi TV News" tvg-logo="/logos/probashi-tv-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Probashi TV News [1080p]
+http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:-1 tvg-id="rajdhani-tv" tvg-name="Rajdhani TV" tvg-logo="/logos/rajdhani-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rajdhani TV [1080p]
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-id="atnbangla-bd-sd" tvg-name="ATN Bangla" tvg-logo="/logos/atnbangla-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",ATN Bangla [720p]
+http://tvsen5.aynascope.net/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="atnmusic-bd-sd" tvg-name="ATN Music" tvg-logo="/logos/atnmusic-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Music",ATN Music [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="aamar-bangla" tvg-name="Aamar Bangla" tvg-logo="/logos/aamar-bangla.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Aamar Bangla [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ananda-tv" tvg-name="Ananda TV" tvg-logo="/logos/ananda-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Ananda TV [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="asian-tv-bd" tvg-name="Asian TV" tvg-logo="/logos/asian-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Asian TV [720p]
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e4293f68c5bc8aa8e6ac3e088ca754f4
+#EXTINF:-1 tvg-id="btv-ctg" tvg-name="BTV Chattogram" tvg-logo="/logos/btv-ctg.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",BTV Chattogram [720p]
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8?e=1784102576&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=901c0ca2f1ba54041a543dce43641c12
+#EXTINF:-1 tvg-id="bangla-tv-bd" tvg-name="Bangla TV" tvg-logo="/logos/bangla-tv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Bangla TV [720p]
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8?e=1784102569&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fb1f6e0c49c7406611ea2bbd605ed275
+#EXTINF:-1 tvg-id="banglavision" tvg-name="Banglavision" tvg-logo="/logos/banglavision.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Banglavision [720p]
+https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-id="bijoy-tv" tvg-name="Bijoy TV" tvg-logo="/logos/bijoy-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Bijoy TV [720p]
+https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8?e=1784102572&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e11a2b199c36c7359982e55ec018196d
+#EXTINF:-1 tvg-id="boishakhi-tv" tvg-name="Boishakhi TV" tvg-logo="/logos/boishakhi-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Boishakhi TV [720p]
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+#EXTINF:-1 tvg-id="channel-s-bd" tvg-name="Channel S" tvg-logo="/logos/channel-s-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="channels-uk-sd" tvg-name="Channel S (United Kingdom)" tvg-logo="/logos/channels-uk-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S (United Kingdom) [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="desh-tv" tvg-name="Desh TV" tvg-logo="/logos/desh-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Desh TV [720p]
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+#EXTINF:-1 tvg-id="deshi-tv" tvg-name="Deshi TV" tvg-logo="/logos/deshi-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Deshi TV [720p]
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="drama24-bangla" tvg-name="Drama 24 Bangla" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Drama 24 Bangla [720p]
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
+#EXTINF:-1 tvg-id="duronto-tv" tvg-name="Duronto TV" tvg-logo="/logos/duronto-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Duronto TV [720p]
+https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+#EXTINF:-1 tvg-id="ekushey-tv" tvg-name="Ekushey TV" tvg-logo="/logos/ekushey-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Ekushey TV [720p]
+https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
+#EXTINF:-1 tvg-id="global-tv-bd" tvg-name="Global TV Bangladesh" tvg-logo="/logos/global-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Global TV Bangladesh [720p]
+https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8?e=1784102573&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3b36e6e9d0ee3e8ec8ddd9a8c61acf71
+#EXTINF:-1 tvg-id="matribhumi-tv" tvg-name="Matribhumi TV" tvg-logo="/logos/matribhumi-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Matribhumi TV [720p]
+http://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-id="mohona-tv" tvg-name="Mohona TV" tvg-logo="/logos/mohona-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Mohona TV [720p]
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8?e=1784102571&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8b1f5c5cb085762a45bd961bb900f98a
+#EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="/logos/movie-bangla.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Movie Bangla [720p]
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [720p]
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+#EXTINF:-1 tvg-id="nan-tv-bd" tvg-name="NAN TV" tvg-logo="/logos/nan-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",NAN TV [720p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="nexus-tv" tvg-name="Nexus TV" tvg-logo="/logos/nexus-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Nexus TV [720p]
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-id="rupashibanglatv-bd-sd" tvg-name="Rupashi Bangla TV" tvg-logo="/logos/rupashibanglatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rupashi Bangla TV [720p]
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="satv-bd" tvg-name="SA TV" tvg-logo="/logos/satv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",SA TV [720p]
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+#EXTINF:-1 tvg-id="voktatv-bd-sd" tvg-name="Vokta TV" tvg-logo="/logos/voktatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Vokta TV [720p]
+https://vokta.raytahost.com/live/voktatv/index.m3u8
+#EXTINF:-1 tvg-id="star-sports-1" tvg-name="Star Sports 1" tvg-logo="/logos/star-sports-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Star Sports 1 [1080p]
+http://116.90.120.149:8000/play/a11x/index.m3u8
+#EXTINF:-1 tvg-id="sony-tv-hd" tvg-name="Sony Entertainment Television HD" tvg-logo="/logos/sony-tv-hd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Entertainment Television HD [1080p]
+http://38.96.178.205/SONYHD/index.m3u8
+#EXTINF:-1 tvg-id="star-jalsha" tvg-name="Star Jalsha" tvg-logo="/logos/star-jalsha.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Star Jalsha [720p]
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="zee-bangla" tvg-name="Zee Bangla" tvg-logo="/logos/zee-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Zee Bangla [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="enterr10-bangla" tvg-name="Enterr10 Bangla" tvg-logo="/logos/enterr10-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Enterr10 Bangla [720p]
+https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="/logos/zee-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Zee Channels",Zee TV [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
+#EXTINF:-1 tvg-id="zee-cinema" tvg-name="Zee Cinema" tvg-logo="/logos/zee-cinema.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Zee Cinema [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
+#EXTINF:-1 tvg-id="animaxasia-sg-india" tvg-name="Animax Asia India (1080p) [Geo-blocked]" tvg-logo="/logos/animaxasia-sg-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Anime",Animax Asia India (1080p) [Geo-blocked] [1080p]
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="bollygold-in-hd" tvg-name="Bollygold" tvg-logo="/logos/bollygold-in-hd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Bollygold [1080p]
+https://jmp2.uk/stvp-IN4000600Q
+#EXTINF:-1 tvg-id="bollywoodmasala-in-sd" tvg-name="Bollywood Masala" tvg-logo="/logos/bollywoodmasala-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Bollywood Masala [1080p]
+https://lamhas.net/bollywoodmasala/index.m3u8
+#EXTINF:-1 tvg-id="dd-sports" tvg-name="DD Sports HD" tvg-logo="/logos/dd-sports.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Sports",DD Sports HD [1080p]
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 tvg-id="epickids-in-digital" tvg-name="Epic Kids Digital" tvg-logo="/logos/epickids-in-digital.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Epic Kids Digital [1080p]
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="/logos/goldmines-bollywood.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Bollywood [1080p]
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
+#EXTINF:-1 tvg-id="greengoldtv-in-india" tvg-name="Green Gold TV" tvg-logo="/logos/greengoldtv-in-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Green Gold TV [1080p]
+https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
+#EXTINF:-1 tvg-id="mrbeananimated-uk-english" tvg-name="Mr Bean Animated" tvg-logo="/logos/mrbeananimated-uk-english.webp" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Mr Bean Animated [1080p]
+https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="republictv-in-sd" tvg-name="Republic TV" tvg-logo="/logos/republictv-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - News",Republic TV [1080p]
+https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:-1 tvg-id="srktv-in-sd" tvg-name="SRK TV" tvg-logo="/logos/srktv-in-sd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",SRK TV [1080p]
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="sony-aath" tvg-name="Sony Aath" tvg-logo="/logos/sony-aath.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Sony Aath [1080p]
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [1080p]
+https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-1" tvg-name="Sony Sports Ten 1" tvg-logo="/logos/sony-sports-ten-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 1 [1080p]
+http://116.90.120.149:8000/play/a11t/index.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-2" tvg-name="Sony Sports Ten 2" tvg-logo="/logos/sony-sports-ten-2.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 2 [1080p]
+http://103.16.24.4:8083/6.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-3" tvg-name="Sony Sports Ten 3 Hindi" tvg-logo="/logos/sony-sports-ten-3.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sports",Sony Sports Ten 3 Hindi [1080p]
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
+#EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay!" tvg-logo="/logos/sony-yay.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Yay! [1080p]
+https://r2.amml.in/sony-yay/live.m3u8
+#EXTINF:-1 tvg-id="star-sports-1-hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="/logos/star-sports-1-hindi.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sports",Star Sports 1 Hindi [1080p]
+http://116.90.120.149:8000/play/a122/index.m3u8
+#EXTINF:-1 tvg-id="star-sports-2" tvg-name="Star Sports 2" tvg-logo="/logos/star-sports-2.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Star Sports 2 [1080p]
+http://116.90.120.149:8000/play/a120/index.m3u8
+#EXTINF:-1 tvg-id="thejunglebook-in-sd" tvg-name="The Jungle Book" tvg-logo="/logos/thejunglebook-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",The Jungle Book [1080p]
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-id="yrf-music" tvg-name="YRF Music" tvg-logo="/logos/yrf-music.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",YRF Music [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="zbcartoon-in-hd" tvg-name="ZB Cartoon" tvg-logo="/logos/zbcartoon-in-hd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",ZB Cartoon [1080p]
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="colors-cineplex" tvg-name="Colors Cineplex" tvg-logo="/logos/colors-cineplex.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Cineplex [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+#EXTINF:-1 tvg-id="colorscineplexbollywood-in-sd" tvg-name="Colors Cineplex Bollywood" tvg-logo="/logos/colorscineplexbollywood-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Cineplex Bollywood [720p]
+http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
+#EXTINF:-1 tvg-id="colorscineplexsuperhits-in-sd" tvg-name="Colors Cineplex Superhits" tvg-logo="/logos/colorscineplexsuperhits-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Cineplex Superhits [720p]
+http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
+#EXTINF:-1 tvg-id="colorssuper-in-sd" tvg-name="Colors Super" tvg-logo="/logos/colorssuper-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Super [720p]
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="colors-tv" tvg-name="Colors TV" tvg-logo="/logos/colors-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors TV [720p]
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
+#EXTINF:-1 tvg-id="doraemon-us-sd" tvg-name="Doraemon" tvg-logo="/logos/doraemon-us-sd.svg" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Doraemon [720p]
+https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="goldmines-in-sd" tvg-name="Goldmines" tvg-logo="/logos/goldmines-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines [720p]
+http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
+#EXTINF:-1 tvg-id="goldmines-action" tvg-name="Goldmines Action" tvg-logo="/logos/goldmines-action.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Action [720p]
+https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:-1 tvg-id="goldminesmovies-in-sd" tvg-name="Goldmines Movies" tvg-logo="/logos/goldminesmovies-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Movies [720p]
+http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
+#EXTINF:-1 tvg-id="khushboo-bangla" tvg-name="Khushboo Bangla" tvg-logo="/logos/khushboo-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Khushboo Bangla [720p]
+https://cdn.pishow.tv/ott/live/1473/master.m3u8
+#EXTINF:-1 tvg-id="music-india" tvg-name="Music India" tvg-logo="/logos/music-india.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Music India [720p]
+https://fta.ektv.in/live/158/master.m3u8
+#EXTINF:-1 tvg-id="sangeet-bangla" tvg-name="Sangeet Bangla" tvg-logo="/logos/sangeet-bangla.jpg" tvg-country="India" tvg-language="Bengali" group-title="India - Music",Sangeet Bangla [720p]
+https://cdn.pishow.tv/ott/live/1143/master.m3u8
+#EXTINF:-1 tvg-id="shinchan-us-sd" tvg-name="Shin-chan" tvg-logo="/logos/shinchan-us-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Shin-chan [720p]
+https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
+#EXTINF:-1 tvg-id="sony-sports-ten-5" tvg-name="Sony Sports Ten 5" tvg-logo="/logos/sony-sports-ten-5.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 5 [720p]
+http://116.90.120.149:8000/play/a117/index.m3u8
+#EXTINF:-1 tvg-id="uniquetv-in-sd" tvg-name="Unique TV" tvg-logo="/logos/uniquetv-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Unique TV [720p]
+http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
+#EXTINF:-1 tvg-id="wowkidz-in-hindi" tvg-name="WOW Kidz" tvg-logo="/logos/wowkidz-in-hindi.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",WOW Kidz [720p]
+https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="zoom-india" tvg-name="Zoom" tvg-logo="/logos/zoom-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Songs Hindi",Zoom [720p]
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-id="ary-digital" tvg-name="ARY Digital" tvg-logo="/logos/ary-digital.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Digital [1080p]
+http://116.90.120.149:8000/play/a0t1/index.m3u8
+#EXTINF:-1 tvg-id="hum-tv" tvg-name="Hum TV" tvg-logo="/logos/hum-tv.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",Hum TV [720p]
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="arymusik-pk-sd" tvg-name="ARY Musik" tvg-logo="/logos/arymusik-pk-sd.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Musik [1080p]
+https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+#EXTINF:-1 tvg-id="arynews-pk-sd" tvg-name="ARY News" tvg-logo="/logos/arynews-pk-sd.jpg" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY News [720p]
+https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 tvg-id="trt-1" tvg-name="TRT 1" tvg-logo="/logos/trt-1.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",TRT 1 [1080p]
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="kanal-d" tvg-name="Kanal D" tvg-logo="/logos/kanal-d.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Kanal D [1080p]
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="atv-turkey" tvg-name="ATV Turkey" tvg-logo="/logos/atv-turkey.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",ATV Turkey [1080p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="kanal7-tr-sd" tvg-name="Kanal 7" tvg-logo="/logos/kanal7-tr-sd.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Kanal 7 [720p]
+https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
+#EXTINF:-1 tvg-id="now-tr-sd" tvg-name="NOW" tvg-logo="/logos/now-tr-sd.png" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",NOW [720p]
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 tvg-id="star-tv-tr" tvg-name="Star TV Turkey" tvg-logo="/logos/star-tv-tr.jpg" tvg-country="Turkey" tvg-language="Turkish" group-title="Turkey - Drama",Star TV Turkey [720p]
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="one-piece" tvg-name="One Piece" tvg-logo="/logos/one-piece.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",One Piece [1080p]
+https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8
+#EXTINF:-1 tvg-id="anime-x-hidive" tvg-name="Anime x HIDIVE" tvg-logo="/logos/anime-x-hidive.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Anime x HIDIVE [1080p]
+https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
+#EXTINF:-1 tvg-id="naruto-shippuden" tvg-name="Naruto Shippuden" tvg-logo="/logos/naruto-shippuden.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Naruto Shippuden [1080p]
+https://jmp2.uk/plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 tvg-id="crunchyroll" tvg-name="Crunchyroll" tvg-logo="/logos/crunchyroll.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Crunchyroll [1080p]
+https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
+#EXTINF:-1 tvg-id="cartoon-network-asia" tvg-name="Cartoon Network Asia" tvg-logo="/logos/cartoon-network-asia.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Cartoon Network Asia [1080p]
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-id="boomerang-hd" tvg-name="Boomerang HD" tvg-logo="/logos/boomerang-hd.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Boomerang HD [1080p]
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="Baby Shark TV" tvg-logo="/logos/baby-shark-tv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Baby Shark TV [1080p]
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="babyfirst" tvg-name="BabyFirst" tvg-logo="/logos/babyfirst.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",BabyFirst [1080p]
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="max-anime" tvg-name="MAX Anime" tvg-logo="/logos/max-anime.jpg" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",MAX Anime [1080p]
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="moonbug-kids" tvg-name="Moonbug Kids" tvg-logo="/logos/moonbug-kids.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Moonbug Kids [1080p]
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="nick-jr-club" tvg-name="Nick Jr. Club" tvg-logo="/logos/nick-jr-club.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Nick Jr. Club [1080p]
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-anime" tvg-name="Pluto TV Anime" tvg-logo="/logos/pluto-tv-anime.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Pluto TV Anime [1080p]
+https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-anime-movies" tvg-name="Pluto TV Anime Movies" tvg-logo="/logos/pluto-tv-anime-movies.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Pluto TV Anime Movies [1080p]
+https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
+#EXTINF:-1 tvg-id="retrocrush" tvg-name="RetroCrush" tvg-logo="/logos/retrocrush.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",RetroCrush [1080p]
+https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="yu-gi-oh" tvg-name="Yu-Gi-Oh!" tvg-logo="/logos/yu-gi-oh.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Anime",Yu-Gi-Oh! [1080p]
+https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="ducktv-plus" tvg-name="ducktv PLUS" tvg-logo="/logos/ducktv-plus.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv PLUS [1080p]
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+#EXTINF:-1 tvg-id="disney-xd" tvg-name="Disney XD" tvg-logo="/logos/disney-xd.svg" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",Disney XD [720p]
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="ducktv" tvg-name="ducktv" tvg-logo="/logos/ducktv.png" tvg-country="Kids" tvg-language="English" group-title="Kids - Cartoon",ducktv [720p]
+https://jmp2.uk/stvp-ESBC4700001GR
+#EXTINF:-1 tvg-id="al-jazeera-english" tvg-name="Al Jazeera English" tvg-logo="/logos/al-jazeera-english.png" tvg-country="International" tvg-language="English" group-title="International - News",Al Jazeera English [1080p]
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="action-hollywood" tvg-name="Action Hollywood Movies" tvg-logo="/logos/action-hollywood.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Action Hollywood Movies [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News Live" tvg-logo="/logos/abc-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",ABC News Live [1080p]
+https://stream.ottlive.co.in/abcnews/index.m3u8
+#EXTINF:-1 tvg-id="amc-thrillers" tvg-name="AMC Thrillers" tvg-logo="/logos/amc-thrillers.png" tvg-country="International" tvg-language="English" group-title="International - Movies",AMC Thrillers [1080p]
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="/logos/bloomberg-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Bloomberg TV [1080p]
+https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099
+#EXTINF:-1 tvg-id="cbs-news" tvg-name="CBS News" tvg-logo="/logos/cbs-news.png" tvg-country="International" tvg-language="English" group-title="International - News",CBS News [1080p]
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv" tvg-name="CNBC TV" tvg-logo="/logos/cnbc-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",CNBC TV [1080p]
+https://tvsen6.aynaott.com/cnbc/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=79af8268c0330df2560ca626432a0d66
+#EXTINF:-1 tvg-id="cnn-international" tvg-name="CNN International" tvg-logo="/logos/cnn-international.png" tvg-country="International" tvg-language="English" group-title="International - News",CNN International [1080p]
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="cowboy-movies" tvg-name="Cowboy Movie Channel" tvg-logo="/logos/cowboy-movies.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Cowboy Movie Channel [1080p]
+https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="/logos/dw-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",DW News [1080p]
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="deluxe-music" tvg-name="Deluxe Music" tvg-logo="/logos/deluxe-music.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Deluxe Music [1080p]
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="france-24-en" tvg-name="France 24 English" tvg-logo="/logos/france-24-en.png" tvg-country="International" tvg-language="English" group-title="International - News",France 24 English [1080p]
+https://freem3u.xyz/api/live/play.m3u8?vid=96
+#EXTINF:-1 tvg-id="mtv-biggest-pop" tvg-name="MTV Biggest Pop" tvg-logo="/logos/mtv-biggest-pop.png" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Biggest Pop [1080p]
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="mtv-live-hd" tvg-name="MTV Live HD" tvg-logo="/logos/mtv-live-hd.jpg" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Live HD [1080p]
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="music-tv-eu" tvg-name="Music TV" tvg-logo="/logos/music-tv-eu.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Music TV [1080p]
+http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="now-80s" tvg-name="Now 80s" tvg-logo="/logos/now-80s.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Now 80s [1080p]
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [1080p]
+https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
+#EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
+http://116.90.120.149:8000/play/a138/index.m3u8
+#EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
+http://116.90.120.149:8000/play/a13a/index.m3u8
+#EXTINF:-1 tvg-id="trt-world" tvg-name="TRT World" tvg-logo="/logos/trt-world.jpg" tvg-country="International" tvg-language="English" group-title="International - News",TRT World [1080p]
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="/logos/trace-urban.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Trace Urban [1080p]
+https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
+#EXTINF:-1 tvg-id="wion-news" tvg-name="WION" tvg-logo="/logos/wion-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",WION [1080p]
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
+http://27.124.71.27/Movies_Now/index.m3u8
+#EXTINF:-1 tvg-id="fifa-plus" tvg-name="FIFA+" tvg-logo="/logos/fifa-plus.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FIFA+ [1080p]
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra" tvg-name="beIN Sports XTRA" tvg-logo="/logos/bein-sports-xtra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",beIN Sports XTRA [1080p]
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="/logos/cricket-gold.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Cricket Gold [1080p]
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="sky-sport-f1" tvg-name="Sky Sport F1" tvg-logo="/logos/sky-sport-f1.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - F1 & Moto",Sky Sport F1 [1080p]
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
+#EXTINF:-1 tvg-id="mtrspt-tv" tvg-name="MTRSPT Motorsport" tvg-logo="/logos/mtrspt-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",MTRSPT Motorsport [1080p]
+https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv" tvg-name="Red Bull TV" tvg-logo="/logos/red-bull-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Red Bull TV [1080p]
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="golazo-network" tvg-name="CBS Sports Golazo Network" tvg-logo="/logos/golazo-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",CBS Sports Golazo Network [720p]
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 tvg-id="willow-tv" tvg-name="Willow Cricket" tvg-logo="/logos/willow-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Cricket [720p]
+https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
+#EXTINF:-1 tvg-id="aspor-tr-sd" tvg-name="A Spor SD" tvg-logo="/logos/aspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",A Spor SD [1080p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-id="a-sports" tvg-name="A Sports HD" tvg-logo="/logos/a-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",A Sports HD [1080p]
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9
+#EXTINF:-1 tvg-id="acc-digital-network" tvg-name="ACC Digital Network" tvg-logo="/logos/acc-digital-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ACC Digital Network [1080p]
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="antenasport" tvg-name="AntenaSport" tvg-logo="/logos/antenasport.svg" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",AntenaSport [1080p]
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 tvg-id="apple-tv-mls" tvg-name="Apple TV — MLS Season Pass" tvg-logo="/logos/apple-tv-mls.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Apple TV — MLS Season Pass [1080p]
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 tvg-id="arena-sport-2" tvg-name="Arena Sport 2" tvg-logo="/logos/arena-sport-2.png" tvg-country="Sports" tvg-language="Serbian" group-title="Sports - Football",Arena Sport 2 [1080p]
+http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
+#EXTINF:-1 tvg-id="arena4" tvg-name="Arena4" tvg-logo="/logos/arena4.png" tvg-country="Sports" tvg-language="Hungarian" group-title="Sports - Football",Arena4 [1080p]
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-id="automoto" tvg-name="Automoto La Chaîne" tvg-logo="/logos/automoto.png" tvg-country="Sports" tvg-language="French" group-title="Sports - F1 & Moto",Automoto La Chaîne [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="big-12-studios" tvg-name="Big 12 Studios" tvg-logo="/logos/big-12-studios.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Big 12 Studios [1080p]
+https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8
+#EXTINF:-1 tvg-id="cbs-sports-hq" tvg-name="CBS Sports HQ" tvg-logo="/logos/cbs-sports-hq.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",CBS Sports HQ [1080p]
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-id="canal-plus-sport" tvg-name="Canal+ Sport" tvg-logo="/logos/canal-plus-sport.png" tvg-country="Sports" tvg-language="Amharic" group-title="Sports - Football",Canal+ Sport [1080p]
+http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
+#EXTINF:-1 tvg-id="claro-sports" tvg-name="Claro Sports" tvg-logo="/logos/claro-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Claro Sports [1080p]
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="dazn-3-pt" tvg-name="DAZN 3 Portugal" tvg-logo="/logos/dazn-3-pt.png" tvg-country="Sports" tvg-language="Dutch" group-title="Sports - Football",DAZN 3 Portugal [1080p]
+http://23.237.104.106:8080/DAZN_3/index.m3u8
+#EXTINF:-1 tvg-id="dazn-combat" tvg-name="DAZN Combat" tvg-logo="/logos/dazn-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",DAZN Combat [1080p]
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-id="dazn-ringside" tvg-name="DAZN Ringside" tvg-logo="/logos/dazn-ringside.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",DAZN Ringside [1080p]
+https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [1080p]
+https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
+#EXTINF:-1 tvg-id="espn-premium" tvg-name="ESPN Premium" tvg-logo="/logos/espn-premium.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",ESPN Premium [1080p]
+http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="espn-ocho" tvg-name="ESPN8: The Ocho" tvg-logo="/logos/espn-ocho.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPN8: The Ocho [1080p]
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="eleven-sports-1" tvg-name="Eleven Sports 1" tvg-logo="/logos/eleven-sports-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 1 [1080p]
+http://92.114.85.87:8002/play/a00e/index.m3u8
+#EXTINF:-1 tvg-id="eleven-sports-2" tvg-name="Eleven Sports 2" tvg-logo="/logos/eleven-sports-2.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 2 [1080p]
+http://92.114.85.87:8002/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="eleven-sports-3" tvg-name="Eleven Sports 3" tvg-logo="/logos/eleven-sports-3.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 3 [1080p]
+http://92.114.85.87:8002/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="eleven-sports-4" tvg-name="Eleven Sports 4" tvg-logo="/logos/eleven-sports-4.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 4 [1080p]
+http://92.114.85.87:8002/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="eurosport-1" tvg-name="Eurosport 1" tvg-logo="/logos/eurosport-1.png" tvg-country="Sports" tvg-language="French" group-title="Sports - Football",Eurosport 1 [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurosport1-fr-turkiye" tvg-name="Eurosport 1 Turkiye" tvg-logo="/logos/eurosport1-fr-turkiye.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Eurosport 1 Turkiye [1080p]
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+#EXTINF:-1 tvg-id="eurosport-2" tvg-name="Eurosport 2" tvg-logo="/logos/eurosport-2.png" tvg-country="Sports" tvg-language="French" group-title="Sports - Football",Eurosport 2 [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="eurovision-sport" tvg-name="Eurovision Sport" tvg-logo="/logos/eurovision-sport.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Eurovision Sport [1080p]
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="fox" tvg-name="FOX" tvg-logo="/logos/fox.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FOX [1080p]
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-id="fox-deportes" tvg-name="FOX Deportes" tvg-logo="/logos/fox-deportes.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",FOX Deportes [1080p]
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-id="fuel-tv" tvg-name="FUEL TV" tvg-logo="/logos/fuel-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",FUEL TV [1080p]
+https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
+#EXTINF:-1 tvg-id="fight-network" tvg-name="Fight Network" tvg-logo="/logos/fight-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Fight Network [1080p]
+https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00966-amg00966c10-amgplt0201/playlist.m3u8
+#EXTINF:-1 tvg-id="fightbox-hd" tvg-name="FightBox HD" tvg-logo="/logos/fightbox-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",FightBox HD [1080p]
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="floracing" tvg-name="FloRacing" tvg-logo="/logos/floracing.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",FloRacing [1080p]
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="fox-sports-americas" tvg-name="Fox Sports Americas" tvg-logo="/logos/fox-sports-americas.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Fox Sports Americas [1080p]
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-id="fox-sports-news" tvg-name="Fox Sports News" tvg-logo="/logos/fox-sports-news.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Fox Sports News [1080p]
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="fubo-sports" tvg-name="Fubo Sports Network" tvg-logo="/logos/fubo-sports.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Fubo Sports Network [1080p]
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="golfpass" tvg-name="GOLFPASS" tvg-logo="/logos/golfpass.svg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",GOLFPASS [1080p]
+https://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8
+#EXTINF:-1 tvg-id="glory-kickboxing" tvg-name="Glory Kickboxing" tvg-logo="/logos/glory-kickboxing.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Glory Kickboxing [1080p]
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="goal-tv" tvg-name="Goal TV" tvg-logo="/logos/goal-tv.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Goal TV [1080p]
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+#EXTINF:-1 tvg-id="golf-network" tvg-name="Golf Network" tvg-logo="/logos/golf-network.png" tvg-country="Sports" tvg-language="Japanese" group-title="Sports - More Sports",Golf Network [1080p]
+https://streams2.sofast.tv/ptnr-sportstribal/genre-Sports/lang-English/ctgr-Sport/title-Golf_Network/sofastplayout/b7500c3f-bd94-4725-abfd-2644e004132c/manifest.m3u8
+#EXTINF:-1 tvg-id="hbo-max-sports" tvg-name="HBO Max" tvg-logo="/logos/hbo-max-sports.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",HBO Max [1080p]
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 tvg-id="htspor-tv" tvg-name="HTSpor TV" tvg-logo="/logos/htspor-tv.png" tvg-country="Sports" tvg-language="Turkish" group-title="Sports - Football",HTSpor TV [1080p]
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="inter-tv" tvg-name="Inter TV" tvg-logo="/logos/inter-tv.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Inter TV [1080p]
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="jordan-sport" tvg-name="Jordan Sport" tvg-logo="/logos/jordan-sport.png" tvg-country="Sports" tvg-language="Arabic" group-title="Sports - Football",Jordan Sport [1080p]
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 tvg-id="l-equipe" tvg-name="L'Équipe" tvg-logo="/logos/l-equipe.png" tvg-country="Sports" tvg-language="French" group-title="Sports - Football",L'Équipe [1080p]
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-id="lazio-style" tvg-name="Lazio Style" tvg-logo="/logos/lazio-style.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Lazio Style [1080p]
+https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="m-sports" tvg-name="M Sports" tvg-logo="/logos/m-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",M Sports [1080p]
+https://cdn.rabta.stream/M-Sports/index.m3u8
+#EXTINF:-1 tvg-id="m4-sport" tvg-name="M4 Sport" tvg-logo="/logos/m4-sport.png" tvg-country="Sports" tvg-language="Hungarian" group-title="Sports - Football",M4 Sport [1080p]
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-id="mlb-channel" tvg-name="MLB Channel" tvg-logo="/logos/mlb-channel.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",MLB Channel [1080p]
+https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
+#EXTINF:-1 tvg-id="mutv" tvg-name="MUTV" tvg-logo="/logos/mutv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",MUTV [1080p]
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="marquee-sports-network" tvg-name="Marquee Sports Network" tvg-logo="/logos/marquee-sports-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Marquee Sports Network [1080p]
+https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+#EXTINF:-1 tvg-id="more-than-sports" tvg-name="More Than Sports TV" tvg-logo="/logos/more-than-sports.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",More Than Sports TV [1080p]
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 tvg-id="motorvision-plus" tvg-name="Motorvision+" tvg-logo="/logos/motorvision-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Motorvision+ [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="nascar" tvg-name="NASCAR Channel" tvg-logo="/logos/nascar.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",NASCAR Channel [1080p]
+https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
+#EXTINF:-1 tvg-id="nba-tv" tvg-name="NBA TV" tvg-logo="/logos/nba-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NBA TV [1080p]
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="nbc-sports" tvg-name="NBC Sports" tvg-logo="/logos/nbc-sports.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NBC Sports [1080p]
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="nbc-sports-now" tvg-name="NBC Sports NOW" tvg-logo="/logos/nbc-sports-now.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NBC Sports NOW [1080p]
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="nfl-network" tvg-name="NFL Network" tvg-logo="/logos/nfl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NFL Network [1080p]
+https://tvsen6.aynaott.com/nfl/index.m3u8
+#EXTINF:-1 tvg-id="nhl-network" tvg-name="NHL Network" tvg-logo="/logos/nhl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NHL Network [1080p]
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="orf-sport-plus" tvg-name="ORF Sport+" tvg-logo="/logos/orf-sport-plus.png" tvg-country="Sports" tvg-language="German" group-title="Sports - Football",ORF Sport+ [1080p]
+https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+#EXTINF:-1 tvg-id="pga-tour" tvg-name="PGA Tour" tvg-logo="/logos/pga-tour.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PGA Tour [1080p]
+https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="ptvsports-pk-sd" tvg-name="PTV Sports" tvg-logo="/logos/ptvsports-pk-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PTV Sports [1080p]
+http://103.250.28.74:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="prima-sport-2" tvg-name="Prima Sport 2" tvg-logo="/logos/prima-sport-2.png" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",Prima Sport 2 [1080p]
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm
+#EXTINF:-1 tvg-id="racer-international" tvg-name="RACER International" tvg-logo="/logos/racer-international.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",RACER International [1080p]
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="rally-tv" tvg-name="Rally TV" tvg-logo="/logos/rally-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Rally TV [1080p]
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1 tvg-id="real-madrid-tv" tvg-name="Real Madrid TV English" tvg-logo="/logos/real-madrid-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Real Madrid TV English [1080p]
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="rugbypass-tv" tvg-name="RugbyPass TV" tvg-logo="/logos/rugbypass-tv.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",RugbyPass TV [1080p]
+https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [1080p]
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 tvg-id="sky-sports-1" tvg-name="Sky Sports 1" tvg-logo="/logos/sky-sports-1.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Sky Sports 1 [1080p]
+http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-id="sport1-de" tvg-name="Sport1 Germany" tvg-logo="/logos/sport1-de.png" tvg-country="Sports" tvg-language="German" group-title="Sports - Football",Sport1 Germany [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="sportitalia-solocalcio" tvg-name="Sportitalia Solocalcio" tvg-logo="/logos/sportitalia-solocalcio.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Sportitalia Solocalcio [1080p]
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="sportsgrid" tvg-name="SportsGrid" tvg-logo="/logos/sportsgrid.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",SportsGrid [1080p]
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="stadium" tvg-name="Stadium" tvg-logo="/logos/stadium.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Stadium [1080p]
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="strongman-cl" tvg-name="Strongman Champions" tvg-logo="/logos/strongman-cl.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Strongman Champions [1080p]
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="tjktv-tr-sd" tvg-name="TJK TV" tvg-logo="/logos/tjktv-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV [1080p]
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="tjktv2-tr-sd" tvg-name="TJK TV 2 (1080p) [Not 24/7]" tvg-logo="/logos/tjktv2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV 2 (1080p) [Not 24/7] [1080p]
+https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
+#EXTINF:-1 tvg-id="tnt-sports-broadcast" tvg-name="TNT Sports" tvg-logo="/logos/tnt-sports-broadcast.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",TNT Sports [1080p]
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 tvg-id="trt-spor-yildiz" tvg-name="TRT Spor Yıldız" tvg-logo="/logos/trt-spor-yildiz.png" tvg-country="Sports" tvg-language="Turkish" group-title="Sports - Football",TRT Spor Yıldız [1080p]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="tsn-the-ocho" tvg-name="TSN The Ocho" tvg-logo="/logos/tsn-the-ocho.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TSN The Ocho [1080p]
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="tudn" tvg-name="TUDN" tvg-logo="/logos/tudn.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",TUDN [1080p]
+http://15.204.246.24:8080/UnivisionHD/index.m3u8
+#EXTINF:-1 tvg-id="tvr-sport" tvg-name="TVR Sport" tvg-logo="/logos/tvr-sport.png" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",TVR Sport [1080p]
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="tvri-sport" tvg-name="TVRI Sport" tvg-logo="/logos/tvri-sport.png" tvg-country="Sports" tvg-language="Indonesian" group-title="Sports - Football",TVRI Sport [1080p]
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+#EXTINF:-1 tvg-id="teledeporte" tvg-name="Teledeporte" tvg-logo="/logos/teledeporte.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Teledeporte [1080p]
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 tvg-id="tennis-channel" tvg-name="Tennis Channel" tvg-logo="/logos/tennis-channel.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Tennis Channel [1080p]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="tennis-channel-plus" tvg-name="Tennis Channel +2" tvg-logo="/logos/tennis-channel-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Tennis Channel +2 [1080p]
+https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+#EXTINF:-1 tvg-id="trace-sport-stars" tvg-name="Trace Sport Stars" tvg-logo="/logos/trace-sport-stars.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Trace Sport Stars [1080p]
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="turkmenistan-sport" tvg-name="Turkmenistan Sport" tvg-logo="/logos/turkmenistan-sport.png" tvg-country="Sports" tvg-language="Turkmen" group-title="Sports - Football",Turkmenistan Sport [1080p]
+https://alpha.tv.online.tm/hls/ch004.m3u8
+#EXTINF:-1 tvg-id="tyc-sports" tvg-name="TyC Sports" tvg-logo="/logos/tyc-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",TyC Sports [1080p]
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="uefa-champions-league" tvg-name="UEFA Champions League" tvg-logo="/logos/uefa-champions-league.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",UEFA Champions League [1080p]
+https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
+#EXTINF:-1 tvg-id="ufc" tvg-name="UFC" tvg-logo="/logos/ufc.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",UFC [1080p]
+https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="unbeaten" tvg-name="Unbeaten" tvg-logo="/logos/unbeaten.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Unbeaten [1080p]
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#EXTINF:-1 tvg-id="wwe-superstar-central" tvg-name="WWE Superstar Central" tvg-logo="/logos/wwe-superstar-central.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",WWE Superstar Central [1080p]
+https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="win-futbol" tvg-name="Win+ Fútbol" tvg-logo="/logos/win-futbol.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Win+ Fútbol [1080p]
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 tvg-id="womens-sports-network" tvg-name="Women's Sports Network" tvg-logo="/logos/womens-sports-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Women's Sports Network [1080p]
+https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#EXTINF:-1 tvg-id="world-billiards" tvg-name="World Billiards TV" tvg-logo="/logos/world-billiards.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",World Billiards TV [1080p]
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
+#EXTINF:-1 tvg-id="world-of-freesports" tvg-name="World of Freesports" tvg-logo="/logos/world-of-freesports.png" tvg-country="Sports" tvg-language="German" group-title="Sports - More Sports",World of Freesports [1080p]
+https://amg01866-mainstreammedia-freesportsinc-sportstribal-b3zdo.amagi.tv/ts-eu-w1-n2/playlist/amg01866-mainstreammedia-freesportsinc-sportstribal/playlist.m3u8
+#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="beIN Sports 1" tvg-logo="/logos/bein-sports-1.png" tvg-country="Sports" tvg-language="Arabic" group-title="Sports - Football",beIN Sports 1 [1080p]
+https://tvsen6.aynaott.com/beinsports/index.m3u8?e=1784102515&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=67d5960a5b93b5cfcf562312b4627330
+#EXTINF:-1 tvg-id="beinsports1turk-tr-sd" tvg-name="beIN Sports 1 Turk" tvg-logo="/logos/beinsports1turk-tr-sd.svg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",beIN Sports 1 Turk [1080p]
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+#EXTINF:-1 tvg-id="bein-sports-xtra-es" tvg-name="beIN Sports XTRA Español" tvg-logo="/logos/bein-sports-xtra-es.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",beIN Sports XTRA Español [1080p]
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-id="talksport" tvg-name="talkSPORT" tvg-logo="/logos/talksport.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",talkSPORT [1080p]
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="ct-sport" tvg-name="ČT Sport" tvg-logo="/logos/ct-sport.png" tvg-country="Sports" tvg-language="Czech" group-title="Sports - Football",ČT Sport [1080p]
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="5sport-4k" tvg-name="5Sport 4K" tvg-logo="/logos/5sport-4k.png" tvg-country="Sports" tvg-language="Hebrew" group-title="Sports - Football",5Sport 4K [720p]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="arena-sport-1" tvg-name="Arena Sport 1" tvg-logo="/logos/arena-sport-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Arena Sport 1 [720p]
+http://88.212.15.50/live/test_arenasport/playlist.m3u8
+#EXTINF:-1 tvg-id="bellator-mma" tvg-name="Bellator MMA" tvg-logo="/logos/bellator-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Bellator MMA [720p]
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [720p]
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-id="espnu-hd" tvg-name="ESPNU HD" tvg-logo="/logos/espnu-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPNU HD [720p]
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 tvg-id="eurosport2-fr-turkiye" tvg-name="Eurosport 2 Turkiye" tvg-logo="/logos/eurosport2-fr-turkiye.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Eurosport 2 Turkiye [720p]
+https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="eurosport-4k" tvg-name="Eurosport 4K" tvg-logo="/logos/eurosport-4k.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eurosport 4K [720p]
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="fbtv-tr-sd" tvg-name="FB TV" tvg-logo="/logos/fbtv-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",FB TV [720p]
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="fox-sports-1" tvg-name="Fox Sports 1" tvg-logo="/logos/fox-sports-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Fox Sports 1 [720p]
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-id="golf-channel-us" tvg-name="Golf Channel" tvg-logo="/logos/golf-channel-us.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Golf Channel [720p]
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+#EXTINF:-1 tvg-id="kabaddi-24x7" tvg-name="Kabaddi 24x7" tvg-logo="/logos/kabaddi-24x7.png" tvg-country="Sports" tvg-language="Hindi" group-title="Sports - More Sports",Kabaddi 24x7 [720p]
+https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="match-premier" tvg-name="Match! Premier" tvg-logo="/logos/match-premier.png" tvg-country="Sports" tvg-language="Russian" group-title="Sports - Football",Match! Premier [720p]
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 tvg-id="milan-tv" tvg-name="Milan TV" tvg-logo="/logos/milan-tv.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Milan TV [720p]
+http://team-tv.co:81/milan/index.m3u8
+#EXTINF:-1 tvg-id="onegolf-pk-sd" tvg-name="One Golf" tvg-logo="/logos/onegolf-pk-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",One Golf [720p]
+http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
+#EXTINF:-1 tvg-id="pfl-mma" tvg-name="PFL MMA" tvg-logo="/logos/pfl-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PFL MMA [720p]
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="pksports-pk-sd" tvg-name="PK Sports" tvg-logo="/logos/pksports-pk-sd.webp" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PK Sports [720p]
+https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
+#EXTINF:-1 tvg-id="pickleballnow-in-sd" tvg-name="Pickleball Now (720p) [Geo-blocked]" tvg-logo="/logos/pickleballnow-in-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Pickleball Now (720p) [Geo-blocked] [720p]
+https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
+#EXTINF:-1 tvg-id="prima-sport-1" tvg-name="Prima Sport 1" tvg-logo="/logos/prima-sport-1.webp" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",Prima Sport 1 [720p]
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
+#EXTINF:-1 tvg-id="ssport2-tr-sd" tvg-name="S Sport 2" tvg-logo="/logos/ssport2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",S Sport 2 [720p]
+https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
+#EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [720p]
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
+#EXTINF:-1 tvg-id="speed-sports-1" tvg-name="Speed Sports 1" tvg-logo="/logos/speed-sports-1.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Speed Sports 1 [720p]
+https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+#EXTINF:-1 tvg-id="trtspor-tr-sd" tvg-name="TRT Spor" tvg-logo="/logos/trtspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor [720p]
+https://corestream.siteyaptim.live/trt-spor/index.m3u8
+#EXTINF:-1 tvg-id="trtsporyildiz-tr-sd" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="/logos/trtsporyildiz-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor Yildiz (1440p) [Geo-blocked] [720p]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="tensportspakistan-pk-sd" tvg-name="Ten Sports Pakistan" tvg-logo="/logos/tensportspakistan-pk-sd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Ten Sports Pakistan [720p]
+http://121.91.61.106:8000/play/a04h/index.m3u8
+#EXTINF:-1 tvg-id="tigo-sports" tvg-name="Tigo Sports" tvg-logo="/logos/tigo-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Tigo Sports [720p]
+http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="usa-network" tvg-name="USA Network" tvg-logo="/logos/usa-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",USA Network [720p]
+https://tvsen6.aynaott.com/usa/index.m3u8?e=1784102617&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3859c38f5a35c0c3d95b5244f5e393d4
+#EXTINF:-1 tvg-id="willow-extra" tvg-name="Willow Extra" tvg-logo="/logos/willow-extra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Extra [720p]
+http://27.124.71.27/Willow_Extra/index.m3u8
+#EXTINF:-1 tvg-id="xfc-tv" tvg-name="XFC TV" tvg-logo="/logos/xfc-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",XFC TV [720p]
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247

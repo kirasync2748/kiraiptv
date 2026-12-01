@@ -1,0 +1,1088 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.playerSection {
+  // A 16:9 stage sized from a height budget: on a wide desktop the width
+  // follows the budget instead of letterboxing a full-width strip, and on a
+  // phone the width is simply the screen. Theater and pinned modes change the
+  // budget only.
+  --stage-max-height: 70vh;
+  width: min(100%, calc(var(--stage-max-height) * 16 / 9));
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+
+  @include respond-max($bp-mobile) {
+    gap: 8px;
+  }
+}
+
+.sectionTheater {
+  --stage-max-height: 80vh;
+}
+
+.sectionPinned {
+  --stage-max-height: 46vh;
+}
+
+.cursorHidden {
+  cursor: none;
+}
+
+.viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: $bg-stage;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow:
+    $shadow-stage,
+    inset 0 0 0 1px rgba(255, 180, 200, 0.09),
+    0 26px 70px -46px rgba(255, 77, 141, 0.55);
+
+  // Live current running along the top of the stage.
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 6;
+    height: 1px;
+    background-image: $voltage-gradient;
+    background-size: 200% 100%;
+    animation: voltageSweep 8s linear infinite;
+    opacity: 0.65;
+    pointer-events: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    border-radius: $radius-md;
+  }
+}
+
+// Fullscreen: the stage fills the screen edge to edge, and the video keeps its
+// own shape inside it (object-fit: contain), so no device shows a page-sized
+// frame with the picture letterboxed inside it.
+@mixin fullscreen-stage {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+  background-color: #000;
+}
+
+.viewport:fullscreen {
+  @include fullscreen-stage;
+}
+
+.viewport:-webkit-full-screen {
+  @include fullscreen-stage;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  cursor: pointer;
+}
+
+.stateOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn 320ms $ease-settle both;
+
+  @include respond-max($bp-mobile) {
+    padding: 10px;
+  }
+}
+
+.backdropImg {
+  object-fit: cover;
+  opacity: 0.4;
+  transform: scale(1.04);
+}
+
+.backdropScrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 70% at 50% 40%, rgba(10, 5, 8, 0.42) 0%, rgba(7, 4, 5, 0.92) 100%),
+    linear-gradient(180deg, rgba(7, 4, 5, 0.74) 0%, rgba(7, 4, 5, 0.94) 100%);
+}
+
+.stateCard {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 560px);
+  max-height: 100%;
+  overflow: auto;
+  padding: 22px 30px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: $radius-xl;
+  background: linear-gradient(145deg, rgba(33, 19, 25, 0.82), rgba(7, 4, 5, 0.76));
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 24px 55px -30px rgba(0, 0, 0, 0.95);
+  text-align: center;
+  gap: 9px;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    gap: 4px;
+    padding: 10px 12px;
+    border-radius: $radius-md;
+    background: rgba(7, 4, 5, 0.78);
+    backdrop-filter: blur(18px) saturate(130%);
+    -webkit-backdrop-filter: blur(18px) saturate(130%);
+
+    // The channel badge is hidden on phones, but the offline message must stay.
+    &:not(.stateCardOffline) > div:first-child {
+      display: none;
+    }
+  }
+}
+
+.stateCardOffline {
+  width: auto;
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+
+.stateTitle {
+  font-family: $font-display;
+  font-size: clamp(1.125rem, 2.2vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: $text-primary;
+  text-wrap: balance;
+}
+
+.stateMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $text-secondary;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.6rem;
+    gap: 6px;
+  }
+}
+
+.metaDivider {
+  width: 3px;
+  height: 3px;
+  border-radius: $radius-pill;
+  background-color: $text-muted;
+}
+
+.stateStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: $text-secondary;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.68rem;
+    line-height: 1.2;
+    margin-top: 0;
+    max-width: 34ch;
+
+    span {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+  }
+}
+
+// All-mirrors-failed notice: its own panel so the countdown stays legible on
+// top of the standby backdrop at every breakpoint.
+.stateStatusOffline {
+  display: block;
+  max-width: min(100%, 34rem);
+  margin-top: 0;
+  padding: 12px 18px;
+  border: 1px solid rgba(245, 158, 11, 0.42);
+  border-radius: $radius-lg;
+  background-color: rgba(8, 12, 22, 0.92);
+  color: #fde8c3;
+  font-size: clamp(0.8rem, 1.5vw, 0.98rem);
+  line-height: 1.5;
+  text-align: center;
+  white-space: normal;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    0 22px 44px -28px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  span {
+    display: inline;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 10px 13px;
+    border-radius: $radius-md;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+}
+
+.spinIcon {
+  animation: spin 1.1s linear infinite;
+  color: $accent-hover;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.osdTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px 30px;
+  background: linear-gradient(
+    180deg,
+    rgba(7, 4, 5, 0.85) 0%,
+    rgba(7, 4, 5, 0.42) 55%,
+    transparent 100%
+  );
+  pointer-events: none;
+  transition:
+    opacity 240ms $ease-settle,
+    transform 240ms $ease-settle;
+
+  // Status messages (mirror switching / all-mirrors-failed) wrap onto their
+  // own line on phones instead of being dropped.
+  @include respond-max($bp-mobile) {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding: 10px 12px 26px;
+  }
+}
+
+.osdHidden {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.osdChannel {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: $text-primary;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  min-width: 0;
+}
+
+.liveBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 21px;
+  padding: 0 9px;
+  border-radius: $radius-pill;
+  border: 1px solid rgba(255, 61, 127, 0.5);
+  background-color: $signal-live-soft;
+  color: #ffe4e9;
+  font-family: $font-mono;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-shadow: none;
+  flex-shrink: 0;
+  backdrop-filter: blur(8px);
+}
+
+.liveBadgeWarn {
+  border-color: rgba(245, 158, 11, 0.5);
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #fde8c3;
+}
+
+.liveDot {
+  @include live-dot($signal-live);
+  width: 6px;
+  height: 6px;
+}
+
+.liveBadgeWarn .liveDot {
+  background-color: $signal-warning;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.65);
+
+  &::after {
+    border-color: $signal-warning;
+  }
+}
+
+.osdName {
+  @include single-line-truncate(220px);
+}
+
+.osdDivider {
+  color: $text-muted;
+}
+
+.osdMeta {
+  color: $text-secondary;
+  @include tabular-metrics;
+
+  @include respond-max($bp-mobile) {
+    display: none;
+  }
+}
+
+.failoverNotice {
+  font-size: 0.72rem;
+  color: #fde8c3;
+  background-color: rgba(8, 12, 22, 0.85);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: $radius-pill;
+  padding: 5px 12px;
+  backdrop-filter: blur(10px);
+  @include single-line-truncate(340px);
+
+  @include respond-max($bp-mobile) {
+    display: -webkit-box;
+    width: 100%;
+    max-width: 100%;
+    padding: 5px 10px;
+    font-size: 0.66rem;
+    line-height: 1.35;
+    white-space: normal;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+
+.controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 38px 14px 12px;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 4, 5, 0.95) 0%,
+    rgba(7, 4, 5, 0.7) 52%,
+    transparent 100%
+  );
+  transition:
+    opacity 240ms $ease-settle,
+    transform 240ms $ease-settle;
+
+  @include respond-max($bp-mobile) {
+    padding: 26px 8px 7px;
+    gap: 4px;
+  }
+}
+
+.controlsHidden {
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+}
+
+.controlsLeft,
+.controlsRight {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  @include respond-max($bp-mobile) {
+    gap: 1px;
+  }
+}
+
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: $radius-pill;
+  color: $text-primary;
+  transition:
+    background-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+  }
+
+  &:active {
+    transform: scale(0.94);
+  }
+
+  @include respond-max($bp-mobile) {
+    width: 34px;
+    height: 34px;
+
+    svg {
+      width: 17px;
+      height: 17px;
+    }
+  }
+}
+
+.theaterBtn {
+  @include respond-max($bp-tablet) {
+    display: none;
+  }
+}
+
+.iconBtnActive {
+  color: $accent-hover;
+  background-color: $accent-soft;
+}
+
+.volumeGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  // The track widens on hover or keyboard focus for an easier target.
+  &:hover .volumeSlider,
+  &:focus-within .volumeSlider {
+    width: 104px;
+  }
+
+  @include respond-max($bp-mobile) {
+    .volumeSlider {
+      display: none;
+    }
+  }
+}
+
+.volumeSlider {
+  width: 74px;
+  accent-color: $accent;
+  cursor: pointer;
+  transition: width $transition-normal;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.liveLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: $text-primary;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+
+  @include respond-max($bp-mobile) {
+    display: none;
+  }
+}
+
+.qualityWrap {
+  position: relative;
+}
+
+.textBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: $radius-pill;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: rgba(10, 5, 8, 0.62);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+  white-space: nowrap;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  @include tabular-metrics;
+  @include focus-ring;
+
+  &:hover {
+    background-color: rgba(35, 29, 27, 0.9);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+}
+
+.qualityMenu {
+  position: absolute;
+  right: 14px;
+  bottom: 56px;
+  max-width: calc(100% - 28px);
+  padding: 4px;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 2px;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-pill;
+  background-color: rgba(21, 18, 17, 0.97);
+  box-shadow:
+    0 22px 44px -24px rgba(0, 0, 0, 0.98),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  z-index: 20;
+  animation: riseIn 180ms $ease-settle both;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    // Hug the options instead of stretching the border across the player.
+    left: auto;
+    right: 10px;
+    bottom: 66px;
+    width: max-content;
+    max-width: calc(100% - 20px);
+    padding: 3px;
+    gap: 2px;
+  }
+}
+
+.qualityOption {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: $radius-pill;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #f2e2e8;
+  white-space: nowrap;
+  transition:
+    background-color $transition-fast,
+    color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 8px 6px;
+    font-size: 0.72rem;
+  }
+}
+
+.qualityActive {
+  color: #ffffff;
+  background-color: rgba(255, 77, 141, 0.3);
+  box-shadow: inset 0 0 0 1px rgba(255, 150, 185, 0.6);
+
+  &:hover {
+    background-color: rgba(255, 77, 141, 0.38);
+  }
+}
+
+// Now-playing bar under the stage
+.metaBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 13px 16px;
+  border-radius: $radius-lg;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.028);
+  background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.045) 0%, transparent 58%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  max-height: 220px;
+  animation: riseIn 520ms 60ms $ease-settle both;
+  transition:
+    max-height 280ms $ease-settle,
+    padding 280ms $ease-settle,
+    border-width 280ms $ease-settle,
+    opacity 200ms $ease-settle,
+    transform 280ms $ease-settle;
+
+  @include respond-max($bp-mobile) {
+    padding: 10px 11px;
+    gap: 9px;
+    border-radius: $radius-md;
+  }
+}
+
+// Keep a compact now-playing row attached to the pinned video while browsing.
+.metaBarCompact {
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: $radius-md;
+  border-color: rgba(255, 255, 255, 0.14);
+  background: linear-gradient(135deg, rgba(33, 19, 25, 0.92), rgba(7, 4, 5, 0.88));
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 18px 36px -25px rgba(0, 0, 0, 0.95);
+  animation: none;
+
+  .channelIdentity {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 0;
+
+    > :first-child {
+      max-width: 0;
+      opacity: 0;
+      transform: scale(0.7);
+      pointer-events: none;
+    }
+  }
+
+  .channelTitle {
+    overflow: hidden;
+    font-size: 0.88rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .channelMeta {
+    max-height: 0;
+    margin-top: 0;
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  .streamControls {
+    width: auto;
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+  }
+
+  @include respond-max($bp-mobile) {
+    gap: 6px;
+    padding: 5px 7px;
+
+    .channelTitle {
+      font-size: 0.78rem;
+    }
+  }
+}
+
+.channelIdentity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  transition: gap 300ms $ease-settle;
+
+  // The logo folds away as the bar compacts under the pinned player.
+  > :first-child {
+    flex: 0 0 auto;
+    max-width: 64px;
+    opacity: 1;
+    transform: scale(1);
+    transform-origin: left center;
+    transition:
+      max-width 300ms $ease-settle,
+      opacity 200ms $ease-settle,
+      transform 300ms $ease-spring;
+  }
+
+  @include respond-max($bp-mobile) {
+    gap: 8px;
+  }
+}
+
+.channelInfo {
+  min-width: 0;
+}
+
+.channelTitle {
+  font-family: $font-display;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: $text-primary;
+  text-wrap: balance;
+  transition: font-size 220ms $ease-settle;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.925rem;
+  }
+}
+
+.channelMeta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  max-height: 20px;
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  color: $text-muted;
+  transform: translateY(0);
+  transition:
+    max-height 300ms $ease-settle,
+    margin-top 300ms $ease-settle,
+    opacity 220ms $ease-settle,
+    transform 300ms $ease-settle;
+  @include single-line-truncate(280px);
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.65rem;
+  }
+}
+
+.streamControls {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  @include respond-max($bp-mobile) {
+    width: 100%;
+    gap: 6px;
+  }
+}
+
+.streamGroup {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.quickActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.actionBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.035);
+  color: $text-secondary;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    color $transition-fast,
+    border-color $transition-fast,
+    background-color $transition-fast,
+    box-shadow $transition-fast,
+    transform $transition-fast;
+  @include focus-ring;
+
+  svg {
+    transition:
+      color $transition-fast,
+      transform $transition-fast;
+  }
+
+  &:hover {
+    color: $text-primary;
+    border-color: $border-strong;
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px -18px rgba(0, 0, 0, 0.95);
+
+    svg {
+      color: $accent-hover;
+      transform: scale(1.08);
+    }
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    height: 32px;
+    padding: 0 9px;
+    gap: 4px;
+    font-size: 0.7rem;
+
+    svg {
+      width: 13px;
+      height: 13px;
+    }
+  }
+}
+
+.actionBtnProxy {
+  color: #ffc38a;
+  border-color: rgba(255, 176, 32, 0.42);
+  background-color: rgba(255, 176, 32, 0.12);
+
+  &:hover {
+    color: #ffe6cc;
+    border-color: rgba(255, 176, 32, 0.72);
+    background-color: rgba(255, 176, 32, 0.22);
+    box-shadow: 0 12px 26px -18px rgba(255, 176, 32, 0.75);
+
+    svg {
+      color: #ffc38a;
+    }
+  }
+}
+
+// Copy button after a successful copy.
+.actionBtnDone {
+  color: #6ee7b7;
+  border-color: rgba(25, 230, 164, 0.5);
+  background-color: rgba(25, 230, 164, 0.14);
+
+  &:hover {
+    color: #d1fae5;
+    border-color: rgba(25, 230, 164, 0.72);
+    background-color: rgba(25, 230, 164, 0.22);
+    box-shadow: 0 12px 26px -18px rgba(25, 230, 164, 0.7);
+
+    svg {
+      color: #6ee7b7;
+    }
+  }
+}
+
+.streamTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-subtle;
+  background-color: rgba(255, 255, 255, 0.045);
+  color: $text-primary;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    border-color $transition-fast,
+    background-color $transition-fast,
+    box-shadow $transition-fast,
+    transform $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    border-color: $border-strong;
+    background-color: rgba(255, 255, 255, 0.11);
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px -22px $accent-glow;
+
+    .streamChevron {
+      color: $text-primary;
+    }
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    height: 32px;
+    padding: 0 10px;
+    font-size: 0.73rem;
+    gap: 5px;
+  }
+}
+
+.streamTriggerOpen {
+  border-color: $accent-border;
+  background: $accent-gradient-soft;
+}
+
+.streamTriggerText {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.streamChevron {
+  color: $text-secondary;
+  transition: transform $transition-fast;
+}
+
+.streamChevronOpen {
+  transform: rotate(180deg);
+}
+
+.streamMenu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  z-index: 30;
+  width: 272px;
+  max-height: 62vh;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-md;
+  background-color: rgba(21, 18, 17, 0.97);
+  box-shadow:
+    0 26px 50px -26px rgba(0, 0, 0, 0.98),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  animation: riseIn 160ms $ease-settle both;
+  @include thin-scrollbar;
+
+  @include respond-max($bp-mobile) {
+    left: 0;
+    right: auto;
+    width: min(300px, calc(100vw - 24px));
+  }
+}
+
+.streamMenuLabel {
+  display: block;
+  padding: 6px 8px 4px;
+  font-family: $font-mono;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $text-muted;
+}
+
+.streamMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 9px;
+  border-radius: $radius-sm;
+  color: $text-secondary;
+  font-size: 0.79rem;
+  font-weight: 500;
+  text-align: left;
+  transition:
+    background-color $transition-fast,
+    color $transition-fast;
+  @include focus-ring;
+
+  svg {
+    flex-shrink: 0;
+    color: $text-muted;
+  }
+
+  &:hover {
+    background-color: $bg-surface-hover;
+    color: $text-primary;
+    padding-left: 12px;
+  }
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.75rem;
+    padding: 8px;
+
+    &:hover {
+      padding-left: 10px;
+    }
+  }
+}
+
+.streamMenuItemActive {
+  color: #ffffff;
+  background-color: rgba(255, 77, 141, 0.2);
+
+  svg {
+    color: $accent-hover;
+  }
+}
+
+.streamMenuItemFailed {
+  color: $signal-warning;
+
+  svg {
+    color: $signal-warning;
+  }
+}
+
+.streamMenuMeta {
+  margin-left: auto;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  color: $text-muted;
+  @include tabular-metrics;
+}
+
+.streamMenuCheck {
+  margin-left: 2px;
+}

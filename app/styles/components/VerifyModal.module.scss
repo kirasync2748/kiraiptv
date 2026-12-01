@@ -1,0 +1,407 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(7, 4, 5, 0.78);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn 200ms $ease-settle both;
+
+  @include respond-max($bp-mobile) {
+    padding: 10px;
+  }
+}
+
+.modal {
+  width: 100%;
+  max-width: 740px;
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 22px;
+  overflow: hidden;
+  @include glass-surface(rgba(21, 18, 17, 0.94), $radius-xl);
+  box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.95);
+
+  @include respond-max($bp-mobile) {
+    max-height: calc(100dvh - 20px);
+    padding: 15px;
+    gap: 10px;
+    border-radius: $radius-lg;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.headerText {
+  min-width: 0;
+}
+
+.title {
+  font-family: $font-display;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: $text-primary;
+  line-height: 1.2;
+
+  @include respond-max($bp-mobile) {
+    font-size: 1.05rem;
+  }
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: $text-secondary;
+  line-height: 1.4;
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.75rem;
+  }
+}
+
+.closeBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: $radius-pill;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: $text-secondary;
+  background-color: rgba(255, 255, 255, 0.04);
+  flex-shrink: 0;
+  transition:
+    color $transition-fast,
+    background-color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    color: $text-primary;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+
+  @include respond-max(520px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+}
+
+.statBox {
+  position: relative;
+  padding: 9px 11px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10px;
+    right: 10px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  }
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: $text-muted;
+  white-space: nowrap;
+}
+
+.statValue {
+  font-family: $font-mono;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: $text-primary;
+  white-space: nowrap;
+  @include tabular-metrics;
+}
+
+.statPct {
+  font-size: 0.725rem;
+  font-weight: 500;
+  color: $text-secondary;
+}
+
+.statOnline {
+  color: $signal-online;
+}
+
+.statProxy {
+  color: $signal-proxy;
+}
+
+.statOffline {
+  color: $signal-error;
+}
+
+.progressTrack {
+  position: relative;
+  width: 100%;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: $radius-pill;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.progressFill {
+  position: relative;
+  height: 100%;
+  border-radius: $radius-pill;
+  background: $brand-gradient;
+  box-shadow: 0 0 16px rgba(255, 77, 141, 0.55);
+  transition: width 220ms $ease-settle;
+
+  // Moving highlight so an active run reads as alive.
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.5) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.8s linear infinite;
+  }
+}
+
+.controlsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  @include respond-max(640px) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.filterTabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  flex: 1;
+
+  @include respond-max(460px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.filterTab {
+  height: 32px;
+  padding: 0 8px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.03);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: $text-secondary;
+  white-space: nowrap;
+  text-align: center;
+  @include tabular-metrics;
+  transition:
+    border-color $transition-fast,
+    color $transition-fast,
+    background-color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    color: $text-primary;
+    border-color: $border-subtle;
+  }
+}
+
+.filterTabActive {
+  background: $accent-gradient-soft;
+  border-color: $accent-border;
+  color: $text-primary;
+  font-weight: 600;
+}
+
+.rerunBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: $radius-pill;
+  background: $accent-gradient;
+  color: #ffffff;
+  font-size: 0.775rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 10px 22px -14px $accent-glow;
+  transition: transform $transition-fast;
+  @include focus-ring;
+
+  &:hover:not(:disabled) {
+    transform: translateY(-1px);
+  }
+
+  &:disabled {
+    opacity: 0.72;
+    cursor: not-allowed;
+  }
+}
+
+.spinIcon {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 2px;
+  padding-bottom: 2px;
+  @include thin-scrollbar;
+
+  // Rows must never stretch when the list has spare height.
+  > * {
+    flex-shrink: 0;
+  }
+}
+
+.emptyList {
+  padding: 40px 16px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: $text-secondary;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: $radius-md;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.022);
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: $border-subtle;
+  }
+}
+
+.rowLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rowName {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: $text-primary;
+  @include single-line-truncate();
+
+  @include respond-max($bp-mobile) {
+    font-size: 0.8rem;
+  }
+}
+
+.rowRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.statusOnline,
+.statusProxy,
+.statusOffline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.725rem;
+  font-weight: 600;
+  white-space: nowrap;
+  @include tabular-metrics;
+}
+
+.statusOnline {
+  color: $signal-online;
+}
+
+.statusProxy {
+  color: $signal-proxy;
+}
+
+.statusOffline {
+  color: $signal-error;
+}
+
+.watchBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.05);
+  font-size: 0.725rem;
+  font-weight: 600;
+  color: $text-primary;
+  white-space: nowrap;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast;
+  @include focus-ring;
+
+  &:hover {
+    background-color: $accent;
+    border-color: $accent;
+  }
+}

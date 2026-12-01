@@ -1,0 +1,22 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="sky-sport-f1" tvg-name="Sky Sport F1" tvg-logo="/logos/sky-sport-f1.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - F1 & Moto",Sky Sport F1 [1080p]
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
+#EXTINF:-1 tvg-id="mtrspt-tv" tvg-name="MTRSPT Motorsport" tvg-logo="/logos/mtrspt-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",MTRSPT Motorsport [1080p]
+https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv" tvg-name="Red Bull TV" tvg-logo="/logos/red-bull-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Red Bull TV [1080p]
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="automoto" tvg-name="Automoto La Chaîne" tvg-logo="/logos/automoto.png" tvg-country="Sports" tvg-language="French" group-title="Sports - F1 & Moto",Automoto La Chaîne [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="floracing" tvg-name="FloRacing" tvg-logo="/logos/floracing.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",FloRacing [1080p]
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="motorvision-plus" tvg-name="Motorvision+" tvg-logo="/logos/motorvision-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Motorvision+ [1080p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="nascar" tvg-name="NASCAR Channel" tvg-logo="/logos/nascar.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",NASCAR Channel [1080p]
+https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
+#EXTINF:-1 tvg-id="racer-international" tvg-name="RACER International" tvg-logo="/logos/racer-international.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",RACER International [1080p]
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="rally-tv" tvg-name="Rally TV" tvg-logo="/logos/rally-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Rally TV [1080p]
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1 tvg-id="speed-sports-1" tvg-name="Speed Sports 1" tvg-logo="/logos/speed-sports-1.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Speed Sports 1 [720p]
+https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8

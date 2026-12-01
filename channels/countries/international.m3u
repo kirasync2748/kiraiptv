@@ -1,0 +1,56 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/bd.xml"
+# KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
+#EXTINF:-1 tvg-id="al-jazeera-english" tvg-name="Al Jazeera English" tvg-logo="/logos/al-jazeera-english.png" tvg-country="International" tvg-language="English" group-title="International - News",Al Jazeera English [1080p]
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="action-hollywood" tvg-name="Action Hollywood Movies" tvg-logo="/logos/action-hollywood.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Action Hollywood Movies [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News Live" tvg-logo="/logos/abc-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",ABC News Live [1080p]
+https://stream.ottlive.co.in/abcnews/index.m3u8
+#EXTINF:-1 tvg-id="amc-thrillers" tvg-name="AMC Thrillers" tvg-logo="/logos/amc-thrillers.png" tvg-country="International" tvg-language="English" group-title="International - Movies",AMC Thrillers [1080p]
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="/logos/bloomberg-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Bloomberg TV [1080p]
+https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099
+#EXTINF:-1 tvg-id="cbs-news" tvg-name="CBS News" tvg-logo="/logos/cbs-news.png" tvg-country="International" tvg-language="English" group-title="International - News",CBS News [1080p]
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv" tvg-name="CNBC TV" tvg-logo="/logos/cnbc-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",CNBC TV [1080p]
+https://tvsen6.aynaott.com/cnbc/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=79af8268c0330df2560ca626432a0d66
+#EXTINF:-1 tvg-id="cnn-international" tvg-name="CNN International" tvg-logo="/logos/cnn-international.png" tvg-country="International" tvg-language="English" group-title="International - News",CNN International [1080p]
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="cowboy-movies" tvg-name="Cowboy Movie Channel" tvg-logo="/logos/cowboy-movies.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Cowboy Movie Channel [1080p]
+https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="/logos/dw-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",DW News [1080p]
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="deluxe-music" tvg-name="Deluxe Music" tvg-logo="/logos/deluxe-music.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Deluxe Music [1080p]
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="france-24-en" tvg-name="France 24 English" tvg-logo="/logos/france-24-en.png" tvg-country="International" tvg-language="English" group-title="International - News",France 24 English [1080p]
+https://freem3u.xyz/api/live/play.m3u8?vid=96
+#EXTINF:-1 tvg-id="mtv-biggest-pop" tvg-name="MTV Biggest Pop" tvg-logo="/logos/mtv-biggest-pop.png" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Biggest Pop [1080p]
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="mtv-live-hd" tvg-name="MTV Live HD" tvg-logo="/logos/mtv-live-hd.jpg" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Live HD [1080p]
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="music-tv-eu" tvg-name="Music TV" tvg-logo="/logos/music-tv-eu.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Music TV [1080p]
+http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="now-80s" tvg-name="Now 80s" tvg-logo="/logos/now-80s.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Now 80s [1080p]
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [1080p]
+https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
+#EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
+http://116.90.120.149:8000/play/a138/index.m3u8
+#EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
+http://116.90.120.149:8000/play/a13a/index.m3u8
+#EXTINF:-1 tvg-id="trt-world" tvg-name="TRT World" tvg-logo="/logos/trt-world.jpg" tvg-country="International" tvg-language="English" group-title="International - News",TRT World [1080p]
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="/logos/trace-urban.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Trace Urban [1080p]
+https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
+#EXTINF:-1 tvg-id="wion-news" tvg-name="WION" tvg-logo="/logos/wion-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",WION [1080p]
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
+http://27.124.71.27/Movies_Now/index.m3u8

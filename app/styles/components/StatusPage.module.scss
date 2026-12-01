@@ -1,0 +1,149 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.wrapper {
+  min-height: calc(100vh - 220px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 56px;
+}
+
+.panel {
+  position: relative;
+  width: 100%;
+  max-width: 580px;
+  padding: 44px 34px;
+  border-radius: $radius-xl;
+  border: 1px solid $border-hairline;
+  background-color: rgba(255, 255, 255, 0.028);
+  background-image: linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, transparent 60%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  box-shadow: $shadow-lifted;
+  animation: riseIn 520ms $ease-settle both;
+  overflow: hidden;
+
+  // Soft accent bloom at the top edge.
+  &::before {
+    content: "";
+    position: absolute;
+    top: -60%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    transform: translateX(-50%);
+    background: radial-gradient(50% 40% at 50% 40%, rgba(255, 77, 141, 0.2), transparent 70%);
+    pointer-events: none;
+  }
+
+  @include respond-max($bp-mobile) {
+    padding: 34px 20px;
+  }
+}
+
+.iconBox {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: $accent-gradient-soft;
+  border: 1px solid $accent-border;
+  color: $accent-hover;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+  box-shadow: 0 14px 30px -18px $accent-glow;
+}
+
+.kicker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: $font-mono;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $accent-hover;
+  @include tabular-metrics;
+}
+
+.title {
+  position: relative;
+  font-family: $font-display;
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: $text-primary;
+  text-wrap: balance;
+}
+
+.description {
+  position: relative;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: $text-secondary;
+  max-width: 46ch;
+}
+
+.actions {
+  position: relative;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: $radius-pill;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    transform $transition-fast;
+  @include focus-ring;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.primaryBtn {
+  background: $accent-gradient;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 12px 26px -14px $accent-glow;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.secondaryBtn {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid $border-subtle;
+  color: $text-primary;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: $border-strong;
+  }
+}

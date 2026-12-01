@@ -1,0 +1,265 @@
+@use "../tokens" as *;
+@use "../mixins" as *;
+
+.shell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.logoFrame {
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 30% 22%, rgba(255, 255, 255, 0.1) 0%, transparent 62%),
+    linear-gradient(160deg, #16203a 0%, #080d19 100%);
+  border: 1px solid color-mix(in srgb, var(--cat-color, #{$accent}) 26%, rgba(255, 255, 255, 0.08));
+  border-radius: inherit;
+  overflow: hidden;
+  padding: 6px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 10px 22px -16px color-mix(in srgb, var(--cat-color, #{$accent}) 70%, transparent);
+}
+
+.logoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.badge {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: inherit;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 6px 14px -10px rgba(0, 0, 0, 0.9);
+}
+
+.sm {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+
+  .logoFrame {
+    padding: 4px;
+  }
+
+  .callsign {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+
+  .statusBadge {
+    width: 14px;
+    height: 14px;
+    top: -5px;
+    right: -5px;
+  }
+}
+
+.md {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+
+  .logoFrame {
+    padding: 4px;
+  }
+
+  .callsign {
+    font-size: 9.5px;
+    letter-spacing: 0.04em;
+  }
+
+  .statusBadge {
+    width: 14px;
+    height: 14px;
+    top: -5px;
+    right: -5px;
+  }
+
+  @include respond-max($bp-mobile) {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+
+    .logoFrame {
+      padding: 3px;
+    }
+
+    .statusBadge {
+      width: 13px;
+      height: 13px;
+      top: -4px;
+      right: -4px;
+    }
+  }
+}
+
+.lg {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+
+  .callsign {
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+}
+
+.xl {
+  width: 62px;
+  height: 62px;
+  border-radius: 15px;
+
+  .logoFrame {
+    padding: 7px;
+  }
+
+  .callsign {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+
+  .statusBadge {
+    width: 16px;
+    height: 16px;
+    top: -5px;
+    right: -5px;
+  }
+
+  @include respond-max($bp-tablet) {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+
+    .logoFrame {
+      padding: 5px;
+    }
+
+    .statusBadge {
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  @include respond-max($bp-mobile) {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+
+    .logoFrame {
+      padding: 3px;
+    }
+
+    .callsign {
+      font-size: 8px;
+    }
+
+    .statusBadge {
+      width: 13px;
+      height: 13px;
+      top: -4px;
+      right: -4px;
+    }
+  }
+}
+
+// WiFi health badge: green = every mirror answers, yellow = only some
+// mirrors answer, red = no mirror answers.
+.statusBadge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: $radius-pill;
+  border: 1px solid $border-subtle;
+  background-color: rgba(10, 5, 8, 0.92);
+  box-shadow: 0 3px 8px -3px rgba(0, 0, 0, 0.9);
+  z-index: 3;
+  pointer-events: auto;
+
+  svg {
+    width: 68%;
+    height: 68%;
+  }
+}
+
+.badge_live {
+  color: #34d399;
+  border-color: rgba(25, 230, 164, 0.62);
+}
+
+.badge_probe {
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.62);
+}
+
+.badge_offline {
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.62);
+}
+
+.shine {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 25% 18%, rgba(255, 255, 255, 0.28) 0%, transparent 64%);
+  pointer-events: none;
+}
+
+.defaultMark {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: 42%;
+  max-width: 26px;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.lg .defaultMark {
+  max-width: 30px;
+}
+
+.xl .defaultMark {
+  max-width: 26px;
+
+  @include respond-max($bp-mobile) {
+    max-width: 17px;
+  }
+}
+
+.callsign {
+  position: relative;
+  z-index: 1;
+  font-family: $font-mono;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+  line-height: 1;
+}

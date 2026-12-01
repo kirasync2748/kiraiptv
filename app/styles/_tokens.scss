@@ -1,0 +1,119 @@
+// KiraIPTV Design Tokens — Ember Rose palette (60-30-10)
+
+// 60% Canvas & 30% Structural Surfaces — warm charcoal with a rose cast
+$bg-canvas: #0d0709;
+$bg-canvas-deep: #070405;
+$bg-surface: #170f13;
+$bg-surface-elevated: #211319;
+$bg-surface-hover: #2b1a21;
+$bg-glass: rgba(23, 15, 19, 0.72);
+$bg-overlay: rgba(7, 4, 5, 0.9);
+$bg-stage: #070405;
+// Sticky header tint: the canvas hue, near-opaque so cards never bleed through.
+$bg-header: rgba(11, 6, 8, 0.97);
+
+// Hairline Borders (micro-borders keep edges without weight)
+$border-hairline: rgba(255, 205, 220, 0.1);
+$border-subtle: rgba(255, 205, 220, 0.18);
+$border-strong: rgba(255, 215, 228, 0.3);
+
+// Typography Colors (WCAG AA compliant on every surface above)
+$text-primary: #fdf6f8;
+$text-secondary: #c9b4bb;
+$text-muted: #a68c94;
+// Warm sheen for the wordmark and section headings, matched to the accent.
+$text-sheen: linear-gradient(100deg, #ffffff 0%, #ffdfe7 48%, #ffb37a 100%);
+
+// 10% Rose Accent & Semantic Signal States — pink → ember orange
+$accent: #ff4d8d;
+$accent-hover: #ff8ab3;
+$accent-soft: rgba(255, 77, 141, 0.15);
+$accent-border: rgba(255, 138, 179, 0.45);
+// Action gradient stays deep enough for white text (WCAG AA).
+$accent-gradient: linear-gradient(120deg, #c0350c 0%, #c8145c 58%, #a3125c 100%);
+// Decorative gradient for elements without text.
+$brand-gradient: linear-gradient(120deg, #ffb37a 0%, #ff5f9b 45%, #e0186e 100%);
+$accent-gradient-soft: linear-gradient(
+  120deg,
+  rgba(255, 179, 122, 0.15) 0%,
+  rgba(255, 77, 141, 0.16) 100%
+);
+$accent-glow: rgba(255, 77, 141, 0.4);
+// Hairline that reads as a warm filament along an edge.
+$voltage-gradient: linear-gradient(
+  90deg,
+  transparent 0%,
+  rgba(255, 77, 141, 0.55) 22%,
+  rgba(255, 214, 228, 0.85) 50%,
+  rgba(255, 138, 61, 0.6) 78%,
+  transparent 100%
+);
+
+$signal-live: #ff3d7f;
+$signal-live-soft: rgba(255, 61, 127, 0.16);
+$signal-proxy: #ffb020;
+$signal-proxy-soft: rgba(255, 176, 32, 0.12);
+$signal-proxy-border: rgba(255, 176, 32, 0.36);
+
+$signal-online: #16d492;
+$signal-warning: #ffb020;
+$signal-error: #ff4d5e;
+
+// Fonts (self-hosted through next/font, with system fallbacks)
+$font-display:
+  var(--font-display),
+  "Avenir Next",
+  "Segoe UI",
+  -apple-system,
+  BlinkMacSystemFont,
+  sans-serif;
+$font-sans:
+  var(--font-sans),
+  "Segoe UI",
+  -apple-system,
+  BlinkMacSystemFont,
+  sans-serif;
+$font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+// Radii (nested radius math: r_inner = r_outer - padding)
+$radius-xs: 6px;
+$radius-sm: 9px;
+$radius-md: 13px;
+$radius-lg: 20px;
+$radius-xl: 28px;
+$radius-pill: 999px;
+
+// Elevation
+$shadow-raised:
+  inset 0 1px 0 rgba(255, 255, 255, 0.05),
+  0 18px 40px -30px rgba(0, 0, 0, 0.95);
+$shadow-lifted:
+  inset 0 1px 0 rgba(255, 255, 255, 0.08),
+  0 26px 54px -24px rgba(0, 0, 0, 0.95);
+$shadow-card-hover:
+  inset 0 1px 0 rgba(255, 255, 255, 0.09),
+  0 26px 48px -30px rgba(0, 0, 0, 0.98),
+  0 20px 44px -34px $accent-glow;
+$shadow-stage:
+  0 40px 90px -40px rgba(0, 0, 0, 0.95),
+  0 0 0 1px rgba(255, 255, 255, 0.04);
+$shadow-glow: 0 18px 46px -22px $accent-glow;
+
+// Layout Dimensions
+$container-max: 1400px;
+$header-height-desktop: 66px;
+$header-height-mobile: 58px;
+
+// Motion Curves — the "Epic Ease-Out" keeps every transition jank-free.
+$ease-settle: cubic-bezier(0.23, 1, 0.32, 1);
+$ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+$ease-spring: cubic-bezier(0.34, 1.42, 0.64, 1);
+$transition-fast: 160ms $ease-settle;
+$transition-normal: 280ms $ease-settle;
+$transition-slow: 520ms $ease-settle;
+
+// Breakpoints
+$bp-mobile: 640px;
+$bp-tablet: 960px;
+$bp-desktop: 1200px;
+$bp-wide: 1440px;

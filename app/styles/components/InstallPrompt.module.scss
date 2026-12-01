@@ -1,0 +1,217 @@
+@use "../tokens" as *;
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(7, 4, 5, 0.72);
+  backdrop-filter: blur(8px);
+  animation: fade-in 180ms ease-out both;
+}
+
+.dialog {
+  position: relative;
+  width: min(100%, 410px);
+  padding: 32px 28px 24px;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-xl;
+  background:
+    radial-gradient(85% 60% at 50% -10%, rgba(255, 77, 141, 0.16), transparent 75%), $bg-surface;
+  box-shadow:
+    $shadow-lifted,
+    0 0 60px rgba(255, 77, 141, 0.09);
+  text-align: center;
+  outline: none;
+  animation: rise-in 280ms $ease-settle both;
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid $border-hairline;
+  border-radius: $radius-pill;
+  color: $text-muted;
+  transition:
+    color $transition-fast,
+    background-color $transition-fast;
+
+  &:hover {
+    color: $text-primary;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-hover;
+    outline-offset: 3px;
+  }
+}
+
+.icon {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  place-items: center;
+  border: 1px solid $accent-border;
+  border-radius: 19px;
+  color: #ffdfe7;
+  background: $accent-gradient-soft;
+  box-shadow: 0 12px 32px -20px $accent-glow;
+}
+
+.eyebrow {
+  margin: 0 0 9px;
+  color: $accent-hover;
+  font-family: $font-mono;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.dialog h2 {
+  max-width: 16ch;
+  margin: 0 auto;
+  color: $text-primary;
+  font-family: $font-display;
+  font-size: clamp(1.35rem, 5vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.description {
+  max-width: 34ch;
+  margin: 12px auto 20px;
+  color: $text-secondary;
+  font-size: 0.91rem;
+  line-height: 1.55;
+}
+
+.installButton {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  border: 1px solid rgba(255, 223, 231, 0.2);
+  border-radius: $radius-md;
+  color: #fff;
+  background: $accent-gradient;
+  box-shadow: 0 10px 24px -16px $accent-glow;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition:
+    filter $transition-fast,
+    transform $transition-fast;
+
+  &:hover:not(:disabled) {
+    filter: brightness(1.12);
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible,
+  &:disabled {
+    outline: 2px solid $accent-hover;
+    outline-offset: 3px;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+.instructions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0 0 16px;
+  padding: 12px;
+  border: 1px solid $border-hairline;
+  border-radius: $radius-md;
+  color: $text-secondary;
+  background: rgba(255, 255, 255, 0.035);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  flex-wrap: wrap;
+
+  strong {
+    color: $text-primary;
+  }
+}
+
+.inlineIcon {
+  flex: 0 0 auto;
+  color: $accent-hover;
+}
+
+.laterButton {
+  min-height: 42px;
+  margin-top: 6px;
+  padding: 0 16px;
+  color: $text-muted;
+  font-size: 0.82rem;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $text-primary;
+  }
+
+  &:focus-visible {
+    border-radius: $radius-xs;
+    outline: 2px solid $accent-hover;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .backdrop {
+    align-items: end;
+    padding: 12px;
+  }
+
+  .dialog {
+    padding: 28px 22px 18px;
+    border-radius: 24px;
+    margin-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop,
+  .dialog {
+    animation: none;
+  }
+}
