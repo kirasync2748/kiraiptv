@@ -84,6 +84,8 @@ http://90.163.85.113:8093/stream/26/index.m3u8
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="sky-sports-1" tvg-name="Sky Sports 1" tvg-logo="/logos/sky-sports-1.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Sky Sports 1 [1080p]
 http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [1080p]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2411/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795557348~acl=/*~id=43908639585849521681811159579605~hmac=49ce2b32855344b0e50f8e4668426ae54df3397ddea919899c6f89971b980249
 #EXTINF:-1 tvg-id="sport1-de" tvg-name="Sport1 Germany" tvg-logo="/logos/sport1-de.png" tvg-country="Sports" tvg-language="German" group-title="Sports - Football",Sport1 Germany [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="sportitalia-solocalcio" tvg-name="Sportitalia Solocalcio" tvg-logo="/logos/sportitalia-solocalcio.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Sportitalia Solocalcio [1080p]
@@ -132,8 +134,6 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="prima-sport-1" tvg-name="Prima Sport 1" tvg-logo="/logos/prima-sport-1.webp" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",Prima Sport 1 [720p]
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
-#EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [720p]
-https://r2.amml.in/sony-ten-3-hd/live.m3u8
 #EXTINF:-1 tvg-id="tigo-sports" tvg-name="Tigo Sports" tvg-logo="/logos/tigo-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Tigo Sports [720p]
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="usa-network" tvg-name="USA Network" tvg-logo="/logos/usa-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",USA Network [720p]

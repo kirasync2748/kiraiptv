@@ -33,7 +33,7 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="probashi-tv-news" tvg-name="Probashi TV News" tvg-logo="/logos/probashi-tv-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Probashi TV News [1080p]
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="rajdhani-tv" tvg-name="Rajdhani TV" tvg-logo="/logos/rajdhani-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rajdhani TV [1080p]
-https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #EXTINF:-1 tvg-id="atnbangla-bd-sd" tvg-name="ATN Bangla" tvg-logo="/logos/atnbangla-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",ATN Bangla [720p]
 http://tvsen5.aynascope.net/atnbangla/index.m3u8
 #EXTINF:-1 tvg-id="atnmusic-bd-sd" tvg-name="ATN Music" tvg-logo="/logos/atnmusic-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Music",ATN Music [720p]

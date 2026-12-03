@@ -33,7 +33,7 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="probashi-tv-news" tvg-name="Probashi TV News" tvg-logo="/logos/probashi-tv-news.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",Probashi TV News [1080p]
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="rajdhani-tv" tvg-name="Rajdhani TV" tvg-logo="/logos/rajdhani-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rajdhani TV [1080p]
-https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #EXTINF:-1 tvg-id="atnbangla-bd-sd" tvg-name="ATN Bangla" tvg-logo="/logos/atnbangla-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",ATN Bangla [720p]
 http://tvsen5.aynascope.net/atnbangla/index.m3u8
 #EXTINF:-1 tvg-id="atnmusic-bd-sd" tvg-name="ATN Music" tvg-logo="/logos/atnmusic-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Music",ATN Music [720p]
@@ -440,6 +440,8 @@ https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="sky-sports-1" tvg-name="Sky Sports 1" tvg-logo="/logos/sky-sports-1.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Sky Sports 1 [1080p]
 http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [1080p]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2411/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795557348~acl=/*~id=43908639585849521681811159579605~hmac=49ce2b32855344b0e50f8e4668426ae54df3397ddea919899c6f89971b980249
 #EXTINF:-1 tvg-id="sport1-de" tvg-name="Sport1 Germany" tvg-logo="/logos/sport1-de.png" tvg-country="Sports" tvg-language="German" group-title="Sports - Football",Sport1 Germany [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="sportitalia-solocalcio" tvg-name="Sportitalia Solocalcio" tvg-logo="/logos/sportitalia-solocalcio.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Sportitalia Solocalcio [1080p]
@@ -542,8 +544,6 @@ https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
 #EXTINF:-1 tvg-id="ssport2-tr-sd" tvg-name="S Sport 2" tvg-logo="/logos/ssport2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",S Sport 2 [720p]
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
-#EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [720p]
-https://r2.amml.in/sony-ten-3-hd/live.m3u8
 #EXTINF:-1 tvg-id="speed-sports-1" tvg-name="Speed Sports 1" tvg-logo="/logos/speed-sports-1.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Speed Sports 1 [720p]
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
