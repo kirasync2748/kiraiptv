@@ -32,8 +32,6 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="dazn-3-pt" tvg-name="DAZN 3 Portugal" tvg-logo="/logos/dazn-3-pt.png" tvg-country="Sports" tvg-language="Dutch" group-title="Sports - Football",DAZN 3 Portugal [1080p]
 http://23.237.104.106:8080/DAZN_3/index.m3u8
-#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [1080p]
-https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
 #EXTINF:-1 tvg-id="espn-premium" tvg-name="ESPN Premium" tvg-logo="/logos/espn-premium.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",ESPN Premium [1080p]
 http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="eleven-sports-1" tvg-name="Eleven Sports 1" tvg-logo="/logos/eleven-sports-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 1 [1080p]
@@ -124,6 +122,8 @@ http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="arena-sport-1" tvg-name="Arena Sport 1" tvg-logo="/logos/arena-sport-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Arena Sport 1 [720p]
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
+#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [720p]
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [720p]
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="eurosport-4k" tvg-name="Eurosport 4K" tvg-logo="/logos/eurosport-4k.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eurosport 4K [720p]

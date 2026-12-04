@@ -10,9 +10,9 @@ https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
 #EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [1080p]
+http://116.90.120.149:8000/play/a11f/index.m3u8
 #EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
 http://116.90.120.149:8000/play/a138/index.m3u8
 #EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
 http://116.90.120.149:8000/play/a13a/index.m3u8
-#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
-http://27.124.71.27/Movies_Now/index.m3u8

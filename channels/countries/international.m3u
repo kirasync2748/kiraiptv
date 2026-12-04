@@ -30,6 +30,8 @@ https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [1080p]
+http://116.90.120.149:8000/play/a11f/index.m3u8
 #EXTINF:-1 tvg-id="music-tv-eu" tvg-name="Music TV" tvg-logo="/logos/music-tv-eu.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Music TV [1080p]
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
@@ -38,8 +40,6 @@ https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [1080p]
-https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 #EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
 http://116.90.120.149:8000/play/a138/index.m3u8
 #EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
@@ -52,5 +52,5 @@ https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
-#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
-http://27.124.71.27/Movies_Now/index.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [720p]
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
