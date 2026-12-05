@@ -12,6 +12,8 @@ https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 tvg-id="dazn-ringside" tvg-name="DAZN Ringside" tvg-logo="/logos/dazn-ringside.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",DAZN Ringside [1080p]
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [1080p]
+https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
 #EXTINF:-1 tvg-id="espn-ocho" tvg-name="ESPN8: The Ocho" tvg-logo="/logos/espn-ocho.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPN8: The Ocho [1080p]
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="eurosport1-fr-turkiye" tvg-name="Eurosport 1 Turkiye" tvg-logo="/logos/eurosport1-fr-turkiye.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Eurosport 1 Turkiye [1080p]
@@ -86,8 +88,6 @@ https://amg01866-mainstreammedia-freesportsinc-sportstribal-b3zdo.amagi.tv/ts-eu
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 #EXTINF:-1 tvg-id="bellator-mma" tvg-name="Bellator MMA" tvg-logo="/logos/bellator-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Bellator MMA [720p]
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [720p]
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [720p]
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="espnu-hd" tvg-name="ESPNU HD" tvg-logo="/logos/espnu-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPNU HD [720p]

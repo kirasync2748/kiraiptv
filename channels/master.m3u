@@ -274,6 +274,8 @@ https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [1080p]
+https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 #EXTINF:-1 tvg-id="sony-pix" tvg-name="Sony Pix HD" tvg-logo="/logos/sony-pix.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Sony Pix HD [1080p]
 http://116.90.120.149:8000/play/a138/index.m3u8
 #EXTINF:-1 tvg-id="star-movies-hd" tvg-name="Star Movies HD" tvg-logo="/logos/star-movies-hd.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Star Movies HD [1080p]
@@ -286,8 +288,6 @@ https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
-#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="/logos/sky-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Sky News [720p]
-https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-id="fifa-plus" tvg-name="FIFA+" tvg-logo="/logos/fifa-plus.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FIFA+ [1080p]
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="bein-sports-xtra" tvg-name="beIN Sports XTRA" tvg-logo="/logos/bein-sports-xtra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",beIN Sports XTRA [1080p]
@@ -334,6 +334,8 @@ http://23.237.104.106:8080/DAZN_3/index.m3u8
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 tvg-id="dazn-ringside" tvg-name="DAZN Ringside" tvg-logo="/logos/dazn-ringside.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",DAZN Ringside [1080p]
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [1080p]
+https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
 #EXTINF:-1 tvg-id="espn-premium" tvg-name="ESPN Premium" tvg-logo="/logos/espn-premium.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",ESPN Premium [1080p]
 http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="espn-ocho" tvg-name="ESPN8: The Ocho" tvg-logo="/logos/espn-ocho.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPN8: The Ocho [1080p]
@@ -510,8 +512,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
 #EXTINF:-1 tvg-id="bellator-mma" tvg-name="Bellator MMA" tvg-logo="/logos/bellator-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Bellator MMA [720p]
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [720p]
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [720p]
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="espnu-hd" tvg-name="ESPNU HD" tvg-logo="/logos/espnu-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPNU HD [720p]
@@ -549,7 +549,7 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
-https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd/index.m3u8
 #EXTINF:-1 tvg-id="trtspor-tr-sd" tvg-name="TRT Spor" tvg-logo="/logos/trtspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor [720p]
 https://corestream.siteyaptim.live/trt-spor/index.m3u8
 #EXTINF:-1 tvg-id="trtsporyildiz-tr-sd" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="/logos/trtsporyildiz-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor Yildiz (1440p) [Geo-blocked] [720p]
