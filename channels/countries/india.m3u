@@ -2,6 +2,8 @@
 # KiraIPTV Master Channel Index — https://github.com/kirasync2748/kiraiptv
 #EXTINF:-1 tvg-id="star-sports-1" tvg-name="Star Sports 1" tvg-logo="/logos/star-sports-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Star Sports 1 [1080p]
 http://116.90.120.149:8000/play/a11x/index.m3u8
+#EXTINF:-1 tvg-id="zee-cinema" tvg-name="Zee Cinema" tvg-logo="/logos/zee-cinema.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Zee Cinema [1080p]
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-id="sony-tv-hd" tvg-name="Sony Entertainment Television HD" tvg-logo="/logos/sony-tv-hd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Sony Channels",Sony Entertainment Television HD [1080p]
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="star-jalsha" tvg-name="Star Jalsha" tvg-logo="/logos/star-jalsha.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Star Jalsha [720p]
@@ -12,8 +14,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="/logos/zee-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Zee Channels",Zee TV [720p]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
-#EXTINF:-1 tvg-id="zee-cinema" tvg-name="Zee Cinema" tvg-logo="/logos/zee-cinema.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Zee Cinema [720p]
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
 #EXTINF:-1 tvg-id="animaxasia-sg-india" tvg-name="Animax Asia India (1080p) [Geo-blocked]" tvg-logo="/logos/animaxasia-sg-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Anime",Animax Asia India (1080p) [Geo-blocked] [1080p]
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="bollygold-in-hd" tvg-name="Bollygold" tvg-logo="/logos/bollygold-in-hd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Bollygold [1080p]
