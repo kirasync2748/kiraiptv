@@ -23,7 +23,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="maasranga-tv" tvg-name="Maasranga TV" tvg-logo="/logos/maasranga-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Maasranga TV [720p]
 https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 #EXTINF:-1 tvg-id="rtv-bd" tvg-name="RTV" tvg-logo="/logos/rtv-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",RTV [720p]
-https://tvsen5.aynaott.com/RtvHD/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #EXTINF:-1 tvg-id="channel-i" tvg-name="Channel i" tvg-logo="/logos/channel-i.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel i [1080p]
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
 #EXTINF:-1 tvg-id="greentv-bd-sd" tvg-name="Green TV" tvg-logo="/logos/greentv-bd-sd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Green TV [1080p]
@@ -53,7 +53,7 @@ https://tvsen5.aynaott.com/banglavision/index.m3u8
 #EXTINF:-1 tvg-id="bijoy-tv" tvg-name="Bijoy TV" tvg-logo="/logos/bijoy-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Bijoy TV [720p]
 https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8?e=1784102572&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e11a2b199c36c7359982e55ec018196d
 #EXTINF:-1 tvg-id="boishakhi-tv" tvg-name="Boishakhi TV" tvg-logo="/logos/boishakhi-tv.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Boishakhi TV [720p]
-https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 #EXTINF:-1 tvg-id="channel-s-bd" tvg-name="Channel S" tvg-logo="/logos/channel-s-bd.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S [720p]
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="channels-uk-sd" tvg-name="Channel S (United Kingdom)" tvg-logo="/logos/channels-uk-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Channel S (United Kingdom) [720p]
@@ -264,8 +264,6 @@ https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="moviesphere" tvg-name="MovieSphere" tvg-logo="/logos/moviesphere.png" tvg-country="International" tvg-language="English" group-title="International - Movies",MovieSphere [1080p]
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [1080p]
-http://116.90.120.149:8000/play/a11f/index.m3u8
 #EXTINF:-1 tvg-id="music-tv-eu" tvg-name="Music TV" tvg-logo="/logos/music-tv-eu.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Music TV [1080p]
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
@@ -288,6 +286,8 @@ https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="yo-mtv" tvg-name="Yo! MTV" tvg-logo="/logos/yo-mtv.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Yo! MTV [1080p]
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+#EXTINF:-1 tvg-id="movies-now" tvg-name="Movies Now HD" tvg-logo="/logos/movies-now.png" tvg-country="International" tvg-language="English" group-title="International - Movies",Movies Now HD [720p]
+http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-id="fifa-plus" tvg-name="FIFA+" tvg-logo="/logos/fifa-plus.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FIFA+ [1080p]
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="bein-sports-xtra" tvg-name="beIN Sports XTRA" tvg-logo="/logos/bein-sports-xtra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",beIN Sports XTRA [1080p]
@@ -432,8 +432,6 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2F
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="rally-tv" tvg-name="Rally TV" tvg-logo="/logos/rally-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Rally TV [1080p]
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
-#EXTINF:-1 tvg-id="real-madrid-tv" tvg-name="Real Madrid TV English" tvg-logo="/logos/real-madrid-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Real Madrid TV English [1080p]
-http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 tvg-id="rugbypass-tv" tvg-name="RugbyPass TV" tvg-logo="/logos/rugbypass-tv.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",RugbyPass TV [1080p]
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [1080p]
@@ -452,8 +450,6 @@ https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="strongman-cl" tvg-name="Strongman Champions" tvg-logo="/logos/strongman-cl.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Strongman Champions [1080p]
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [1080p]
-https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
 #EXTINF:-1 tvg-id="tjktv-tr-sd" tvg-name="TJK TV" tvg-logo="/logos/tjktv-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV [1080p]
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="tjktv2-tr-sd" tvg-name="TJK TV 2 (1080p) [Not 24/7]" tvg-logo="/logos/tjktv2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV 2 (1080p) [Not 24/7] [1080p]
@@ -544,12 +540,16 @@ https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 #EXTINF:-1 tvg-id="prima-sport-1" tvg-name="Prima Sport 1" tvg-logo="/logos/prima-sport-1.webp" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",Prima Sport 1 [720p]
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
+#EXTINF:-1 tvg-id="real-madrid-tv" tvg-name="Real Madrid TV English" tvg-logo="/logos/real-madrid-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Real Madrid TV English [720p]
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
 #EXTINF:-1 tvg-id="ssport2-tr-sd" tvg-name="S Sport 2" tvg-logo="/logos/ssport2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",S Sport 2 [720p]
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-id="speed-sports-1" tvg-name="Speed Sports 1" tvg-logo="/logos/speed-sports-1.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Speed Sports 1 [720p]
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
+https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd/index.m3u8
 #EXTINF:-1 tvg-id="trtspor-tr-sd" tvg-name="TRT Spor" tvg-logo="/logos/trtspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor [720p]
 https://corestream.siteyaptim.live/trt-spor/index.m3u8
 #EXTINF:-1 tvg-id="trtsporyildiz-tr-sd" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="/logos/trtsporyildiz-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor Yildiz (1440p) [Geo-blocked] [720p]
