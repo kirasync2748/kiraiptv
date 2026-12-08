@@ -46,8 +46,6 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="nbc-sports-now" tvg-name="NBC Sports NOW" tvg-logo="/logos/nbc-sports-now.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NBC Sports NOW [1080p]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-#EXTINF:-1 tvg-id="nfl-network" tvg-name="NFL Network" tvg-logo="/logos/nfl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NFL Network [1080p]
-https://tvsen6.aynaott.com/nfl/index.m3u8
 #EXTINF:-1 tvg-id="nhl-network" tvg-name="NHL Network" tvg-logo="/logos/nhl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NHL Network [1080p]
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pga-tour" tvg-name="PGA Tour" tvg-logo="/logos/pga-tour.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PGA Tour [1080p]
@@ -102,6 +100,8 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="kabaddi-24x7" tvg-name="Kabaddi 24x7" tvg-logo="/logos/kabaddi-24x7.png" tvg-country="Sports" tvg-language="Hindi" group-title="Sports - More Sports",Kabaddi 24x7 [720p]
 https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="nfl-network" tvg-name="NFL Network" tvg-logo="/logos/nfl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NFL Network [720p]
+https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 tvg-id="onegolf-pk-sd" tvg-name="One Golf" tvg-logo="/logos/onegolf-pk-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",One Golf [720p]
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 #EXTINF:-1 tvg-id="pfl-mma" tvg-name="PFL MMA" tvg-logo="/logos/pfl-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PFL MMA [720p]
