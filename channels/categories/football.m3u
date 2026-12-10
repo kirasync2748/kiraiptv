@@ -80,8 +80,6 @@ https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm
 #EXTINF:-1 tvg-id="real-madrid-tv" tvg-name="Real Madrid TV English" tvg-logo="/logos/real-madrid-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Real Madrid TV English [1080p]
 http://90.163.85.113:8093/stream/26/index.m3u8
-#EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [1080p]
-http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="sky-sports-1" tvg-name="Sky Sports 1" tvg-logo="/logos/sky-sports-1.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Sky Sports 1 [1080p]
 http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [1080p]
@@ -134,6 +132,8 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="prima-sport-1" tvg-name="Prima Sport 1" tvg-logo="/logos/prima-sport-1.webp" tvg-country="Sports" tvg-language="Romanian" group-title="Sports - Football",Prima Sport 1 [720p]
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
+#EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [720p]
+http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="tigo-sports" tvg-name="Tigo Sports" tvg-logo="/logos/tigo-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Tigo Sports [720p]
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="usa-network" tvg-name="USA Network" tvg-logo="/logos/usa-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",USA Network [720p]
