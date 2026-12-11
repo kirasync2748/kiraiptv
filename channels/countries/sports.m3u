@@ -4,6 +4,8 @@
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="bein-sports-xtra" tvg-name="beIN Sports XTRA" tvg-logo="/logos/bein-sports-xtra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",beIN Sports XTRA [1080p]
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="/logos/cricket-gold.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Cricket Gold [1080p]
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-id="sky-sport-f1" tvg-name="Sky Sport F1" tvg-logo="/logos/sky-sport-f1.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - F1 & Moto",Sky Sport F1 [1080p]
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
 #EXTINF:-1 tvg-id="mtrspt-tv" tvg-name="MTRSPT Motorsport" tvg-logo="/logos/mtrspt-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",MTRSPT Motorsport [1080p]
@@ -14,8 +16,6 @@ https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-id="willow-tv" tvg-name="Willow Cricket" tvg-logo="/logos/willow-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Cricket [720p]
 https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
-#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="/logos/cricket-gold.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Cricket Gold [720p]
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044
 #EXTINF:-1 tvg-id="aspor-tr-sd" tvg-name="A Spor SD" tvg-logo="/logos/aspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",A Spor SD [1080p]
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="a-sports" tvg-name="A Sports HD" tvg-logo="/logos/a-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",A Sports HD [1080p]
@@ -71,7 +71,7 @@ https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playli
 #EXTINF:-1 tvg-id="fox" tvg-name="FOX" tvg-logo="/logos/fox.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FOX [1080p]
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="fox-deportes" tvg-name="FOX Deportes" tvg-logo="/logos/fox-deportes.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",FOX Deportes [1080p]
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="fuel-tv" tvg-name="FUEL TV" tvg-logo="/logos/fuel-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",FUEL TV [1080p]
 https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
 #EXTINF:-1 tvg-id="fight-network" tvg-name="Fight Network" tvg-logo="/logos/fight-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Fight Network [1080p]
@@ -146,6 +146,8 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 tvg-id="rugbypass-tv" tvg-name="RugbyPass TV" tvg-logo="/logos/rugbypass-tv.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",RugbyPass TV [1080p]
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [1080p]
+http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="sky-sports-1" tvg-name="Sky Sports 1" tvg-logo="/logos/sky-sports-1.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Sky Sports 1 [1080p]
 http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-id="sony-liv" tvg-name="Sony LIV" tvg-logo="/logos/sony-liv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Sony LIV [1080p]
@@ -254,8 +256,6 @@ https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
 #EXTINF:-1 tvg-id="ssport2-tr-sd" tvg-name="S Sport 2" tvg-logo="/logos/ssport2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",S Sport 2 [720p]
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
-#EXTINF:-1 tvg-id="setanta-sports-plus" tvg-name="Setanta Sports+" tvg-logo="/logos/setanta-sports-plus.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Setanta Sports+ [720p]
-http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="speed-sports-1" tvg-name="Speed Sports 1" tvg-logo="/logos/speed-sports-1.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - F1 & Moto",Speed Sports 1 [720p]
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]

@@ -16,10 +16,10 @@ http://116.90.120.149:8000/play/a122/index.m3u8
 http://116.90.120.149:8000/play/a120/index.m3u8
 #EXTINF:-1 tvg-id="sony-sports-ten-5" tvg-name="Sony Sports Ten 5" tvg-logo="/logos/sony-sports-ten-5.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 5 [720p]
 http://116.90.120.149:8000/play/a117/index.m3u8
+#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="/logos/cricket-gold.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Cricket Gold [1080p]
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-id="willow-tv" tvg-name="Willow Cricket" tvg-logo="/logos/willow-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Cricket [720p]
 https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
-#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="/logos/cricket-gold.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Cricket Gold [720p]
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044
 #EXTINF:-1 tvg-id="a-sports" tvg-name="A Sports HD" tvg-logo="/logos/a-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",A Sports HD [1080p]
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 tvg-id="m-sports" tvg-name="M Sports" tvg-logo="/logos/m-sports.png" tvg-country="Sports" tvg-language="Urdu" group-title="Sports - Cricket",M Sports [1080p]
