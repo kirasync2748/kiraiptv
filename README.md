@@ -70,6 +70,32 @@ bun run start          # serve the built app
 Node 26 and Python 3.15 are the versions the project targets; `.nvmrc` and `.python-version`
 pin them for version managers.
 
+## Deploy KiraIPTV
+
+Deploy your own KiraIPTV instance with one click.
+
+<p align="center">
+  <a href="https://vercel.com/new/clone?repository-url=https://github.com/kirasync2748/kiraiptv">
+    <img src="https://vercel.com/button" alt="Deploy with Vercel" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://app.netlify.com/start/deploy?repository=https://github.com/kirasync2748/kiraiptv">
+    <img src="https://www.netlify.com/img/deploy/button.svg" alt="Deploy to Netlify" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/kirasync2748/kiraiptv">
+    <img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>Vercel · Netlify · Cloudflare Workers</strong>
+</p>
+
+> [!NOTE]
+> Each platform may require additional configuration.
+> Cloudflare deployment uses OpenNext. Check deployment settings and build compatibility before deploying.
+
 ## Channel catalogue
 
 `channels/seed_sources.json` is the single source of truth. Each entry carries its display name,
