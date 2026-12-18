@@ -81,7 +81,7 @@ https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="world-of-freesports" tvg-name="World of Freesports" tvg-logo="/logos/world-of-freesports.png" tvg-country="Sports" tvg-language="German" group-title="Sports - More Sports",World of Freesports [1080p]
 https://amg01866-mainstreammedia-freesportsinc-sportstribal-b3zdo.amagi.tv/ts-eu-w1-n2/playlist/amg01866-mainstreammedia-freesportsinc-sportstribal/playlist.m3u8
 #EXTINF:-1 tvg-id="beinsports1turk-tr-sd" tvg-name="beIN Sports 1 Turk" tvg-logo="/logos/beinsports1turk-tr-sd.svg" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",beIN Sports 1 Turk [1080p]
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-id="bellator-mma" tvg-name="Bellator MMA" tvg-logo="/logos/bellator-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Bellator MMA [720p]
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 #EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [720p]

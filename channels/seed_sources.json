@@ -200,7 +200,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 920
+        "latencyMs": 770
       }
     ],
     "tags": [
@@ -265,8 +265,8 @@
         "label": "Backup Relay 720p",
         "quality": "720p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 1443
+        "status": "offline",
+        "latencyMs": null
       },
       {
         "url": "https://tvsen5.aynaott.com/RtvHD/index.m3u8",
@@ -366,7 +366,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1210,
+        "latencyMs": 1392,
         "proxyRecommended": true
       },
       {
@@ -375,7 +375,7 @@
         "quality": "480p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 3468
+        "latencyMs": 2832
       },
       {
         "url": "https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8",
@@ -503,7 +503,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2453
+        "latencyMs": 2824
       },
       {
         "url": "https://box.bbaria.net/DurontoTV/index.m3u8",
@@ -572,7 +572,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 877
+        "latencyMs": 583
       },
       {
         "url": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8",
@@ -608,7 +608,7 @@
         "quality": "480p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 855
+        "latencyMs": 577
       },
       {
         "url": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8",
@@ -644,7 +644,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 854
+        "latencyMs": 560
       },
       {
         "url": "https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8",
@@ -680,7 +680,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 772
+        "latencyMs": 415
       }
     ],
     "tags": [
@@ -708,7 +708,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 853
+        "latencyMs": 548
       }
     ],
     "tags": [
@@ -736,7 +736,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2590
+        "latencyMs": 1720
       },
       {
         "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
@@ -744,7 +744,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2407
+        "latencyMs": 1667
       }
     ],
     "tags": [
@@ -772,7 +772,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1392,
+        "latencyMs": 1523,
         "proxyRecommended": true
       }
     ],
@@ -858,7 +858,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 837
+        "latencyMs": 571
       }
     ],
     "tags": [
@@ -913,7 +913,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 283,
+        "latencyMs": 121,
         "proxyRecommended": true
       }
     ],
@@ -977,7 +977,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2495
+        "latencyMs": 2747
       }
     ],
     "featured": true,
@@ -1140,7 +1140,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2457
+        "latencyMs": 2738
       }
     ],
     "tags": [
@@ -1192,8 +1192,8 @@
         "label": "Primary 720p",
         "quality": "720p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null,
+        "status": "online",
+        "latencyMs": 2685,
         "proxyRecommended": true
       }
     ],
@@ -1222,7 +1222,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 409
+        "latencyMs": 263
       }
     ],
     "tags": [
@@ -1251,7 +1251,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 269
+        "latencyMs": 166
       },
       {
         "url": "http://103.16.24.4:8083/10.m3u8",
@@ -1295,8 +1295,8 @@
         "label": "Primary 1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 1497,
+        "status": "offline",
+        "latencyMs": null,
         "proxyRecommended": true
       }
     ],
@@ -1326,7 +1326,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1986
+        "latencyMs": 816
       },
       {
         "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8",
@@ -1334,7 +1334,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1383
+        "latencyMs": 602
       }
     ],
     "tags": [
@@ -1362,15 +1362,15 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2295
+        "latencyMs": 2002
       },
       {
         "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8?e=1784102630&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36c90e8e5a1cee8374378d93fb7c4971",
         "label": "Backup Mirror",
         "quality": "720p",
         "priority": 2,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 2743
       }
     ],
     "tags": [
@@ -1437,7 +1437,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 333
+        "latencyMs": 249
       }
     ],
     "tags": [
@@ -1592,7 +1592,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1783,
+        "latencyMs": 1752,
         "proxyRecommended": true
       },
       {
@@ -1632,7 +1632,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2269
+        "latencyMs": 1981
       },
       {
         "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
@@ -1640,7 +1640,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 721
+        "latencyMs": 971
       }
     ],
     "tags": [
@@ -1670,7 +1670,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3395
+        "latencyMs": 4329
       },
       {
         "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
@@ -1706,7 +1706,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2945
+        "latencyMs": 3208
       },
       {
         "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
@@ -1714,7 +1714,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2355
+        "latencyMs": 2272
       },
       {
         "url": "http://116.90.120.149:8000/play/a123/index.m3u8",
@@ -1752,7 +1752,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 224
+        "latencyMs": 183
       }
     ],
     "tags": [
@@ -1780,7 +1780,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1304
+        "latencyMs": 807
       }
     ],
     "tags": [
@@ -1808,7 +1808,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 441
+        "latencyMs": 1109
       },
       {
         "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
@@ -1816,7 +1816,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1249
+        "latencyMs": 864
       }
     ],
     "tags": [
@@ -1928,7 +1928,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2476
+        "latencyMs": 2110
       }
     ],
     "tags": [
@@ -1955,7 +1955,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 264,
+        "latencyMs": 72,
         "proxyRecommended": true
       }
     ],
@@ -2076,7 +2076,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2433
+        "latencyMs": 2699
       },
       {
         "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
@@ -2084,7 +2084,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "degraded",
-        "latencyMs": 921,
+        "latencyMs": 617,
         "proxyRecommended": true
       }
     ],
@@ -2112,7 +2112,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2777
+        "latencyMs": 3295
       }
     ],
     "tags": [
@@ -2139,7 +2139,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2760
+        "latencyMs": 2984
       }
     ],
     "tags": [
@@ -2154,7 +2154,7 @@
     "country": "Pakistan",
     "category": "Drama",
     "language": "Urdu",
-    "quality": "720p",
+    "quality": "480p",
     "featured": true,
     "brandColors": [
       "#7C3AED",
@@ -2162,20 +2162,20 @@
     ],
     "streams": [
       {
-        "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
-        "label": "Official 720p",
-        "quality": "720p",
-        "priority": 1,
-        "status": "online",
-        "latencyMs": 648
-      },
-      {
         "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8",
         "label": "Backup Mirror",
         "quality": "480p",
-        "priority": 2,
+        "priority": 1,
         "status": "online",
-        "latencyMs": 1676
+        "latencyMs": 1228
+      },
+      {
+        "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+        "label": "Official 720p",
+        "quality": "720p",
+        "priority": 2,
+        "status": "offline",
+        "latencyMs": null
       }
     ],
     "tags": [
@@ -2232,7 +2232,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2091
+        "latencyMs": 3308
       }
     ],
     "tags": [
@@ -2260,7 +2260,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2140
+        "latencyMs": 1487
       }
     ],
     "tags": [
@@ -2287,7 +2287,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1295
+        "latencyMs": 1223
       }
     ],
     "tags": [
@@ -2343,7 +2343,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 736
+        "latencyMs": 497
       }
     ],
     "tags": [
@@ -2370,7 +2370,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 389
+        "latencyMs": 602
       },
       {
         "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8",
@@ -2378,7 +2378,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 264
+        "latencyMs": 207
       }
     ],
     "tags": [
@@ -2405,7 +2405,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 951
+        "latencyMs": 547
       },
       {
         "url": "https://tvsen6.aynaott.com/cnn/index.m3u8",
@@ -2440,7 +2440,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 5594
+        "latencyMs": 6789
       },
       {
         "url": "http://nmk.ioapk.com:5050/4gtv-live146/index.m3u8",
@@ -2476,7 +2476,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2246
+        "latencyMs": 1937
       },
       {
         "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
@@ -2484,7 +2484,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 4063
+        "latencyMs": 4623
       }
     ],
     "tags": [
@@ -2511,7 +2511,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 563
+        "latencyMs": 412
       }
     ],
     "tags": [
@@ -2538,7 +2538,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 522
+        "latencyMs": 1134
       }
     ],
     "tags": [
@@ -2565,7 +2565,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 197
+        "latencyMs": 83
       },
       {
         "url": "http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8",
@@ -2573,7 +2573,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2829,
+        "latencyMs": 2172,
         "proxyRecommended": true
       }
     ],
@@ -2601,7 +2601,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1450
+        "latencyMs": 1332
       },
       {
         "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
@@ -2609,7 +2609,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1073
+        "latencyMs": 861
       },
       {
         "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
@@ -2617,7 +2617,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 3488
+        "latencyMs": 2718
       }
     ],
     "tags": [
@@ -2645,7 +2645,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1567
+        "latencyMs": 1226
       }
     ],
     "tags": [
@@ -2672,7 +2672,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1469,
+        "latencyMs": 1661,
         "proxyRecommended": true
       },
       {
@@ -2718,7 +2718,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 520
+        "latencyMs": 401
       },
       {
         "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8",
@@ -2726,7 +2726,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 250
+        "latencyMs": 133
       }
     ],
     "tags": [
@@ -2753,7 +2753,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 382
+        "latencyMs": 204
       }
     ],
     "tags": [
@@ -2780,7 +2780,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 249,
+        "latencyMs": 296,
         "proxyRecommended": true
       },
       {
@@ -2789,7 +2789,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2425
+        "latencyMs": 2716
       }
     ],
     "tags": [
@@ -2817,7 +2817,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1396
+        "latencyMs": 1084
       }
     ],
     "tags": [
@@ -2845,7 +2845,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1218
+        "latencyMs": 975
       },
       {
         "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
@@ -2853,7 +2853,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1010
+        "latencyMs": 1180
       },
       {
         "url": "https://lightningnow80-samsungau.amagi.tv/playlist.m3u8",
@@ -2861,7 +2861,7 @@
         "quality": "1080p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 1220
+        "latencyMs": 859
       }
     ],
     "tags": [
@@ -2889,7 +2889,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2415
+        "latencyMs": 2738
       }
     ],
     "tags": [
@@ -2931,27 +2931,27 @@
     "country": "International",
     "category": "News",
     "language": "English",
-    "quality": "720p",
+    "quality": "1080p",
     "brandColors": [
       "#B91C1C",
       "#210505"
     ],
     "streams": [
       {
-        "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
-        "label": "IPTV-Org 720p",
-        "quality": "720p",
-        "priority": 1,
-        "status": "online",
-        "latencyMs": 1073
-      },
-      {
         "url": "https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29",
         "label": "Primary 1080p",
         "quality": "1080p",
+        "priority": 1,
+        "status": "online",
+        "latencyMs": 2702
+      },
+      {
+        "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
+        "label": "IPTV-Org 720p",
+        "quality": "720p",
         "priority": 2,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 868
       }
     ],
     "tags": [
@@ -2978,31 +2978,31 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2418
-      },
-      {
-        "url": "https://stream.ottlive.co.in/abcnews/index.m3u8",
-        "label": "IPTV-Org 1080p",
-        "quality": "1080p",
-        "priority": 2,
-        "status": "online",
-        "latencyMs": 5418
+        "latencyMs": 2715
       },
       {
         "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
         "label": "IPTV-Org 720p",
         "quality": "720p",
-        "priority": 3,
+        "priority": 2,
         "status": "online",
-        "latencyMs": 551
+        "latencyMs": 351
       },
       {
         "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
         "label": "IPTV-Org 720p",
         "quality": "720p",
-        "priority": 4,
+        "priority": 3,
         "status": "online",
-        "latencyMs": 1211
+        "latencyMs": 692
+      },
+      {
+        "url": "https://stream.ottlive.co.in/abcnews/index.m3u8",
+        "label": "IPTV-Org 1080p",
+        "quality": "1080p",
+        "priority": 4,
+        "status": "offline",
+        "latencyMs": null
       }
     ],
     "tags": [
@@ -3029,7 +3029,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1311
+        "latencyMs": 803
       }
     ],
     "tags": [
@@ -3056,7 +3056,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 942
+        "latencyMs": 441
       }
     ],
     "tags": [
@@ -3084,7 +3084,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1148
+        "latencyMs": 977
       }
     ],
     "tags": [
@@ -3112,7 +3112,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3494
+        "latencyMs": 2754
       },
       {
         "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
@@ -3120,7 +3120,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 995
+        "latencyMs": 790
       },
       {
         "url": "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8",
@@ -3128,7 +3128,7 @@
         "quality": "1080p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 2867
+        "latencyMs": 2040
       }
     ],
     "tags": [
@@ -3156,7 +3156,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3496,
+        "latencyMs": 5368,
         "proxyRecommended": true
       }
     ],
@@ -3185,7 +3185,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 398
+        "latencyMs": 208
       },
       {
         "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
@@ -3193,7 +3193,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 463
+        "latencyMs": 436
       }
     ],
     "featured": true,
@@ -3222,7 +3222,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 429
+        "latencyMs": 365
       },
       {
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
@@ -3230,7 +3230,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1353
+        "latencyMs": 470
       }
     ],
     "featured": true,
@@ -3259,7 +3259,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 599,
+        "latencyMs": 460,
         "proxyRecommended": true
       },
       {
@@ -3268,7 +3268,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1124
+        "latencyMs": 827
       },
       {
         "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
@@ -3276,7 +3276,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 670,
+        "latencyMs": 545,
         "proxyRecommended": true
       }
     ],
@@ -3305,7 +3305,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 783
+        "latencyMs": 527
       }
     ],
     "tags": [
@@ -3333,7 +3333,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 409
+        "latencyMs": 241
       },
       {
         "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
@@ -3370,7 +3370,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 732,
+        "latencyMs": 534,
         "proxyRecommended": true
       },
       {
@@ -3408,7 +3408,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 735,
+        "latencyMs": 537,
         "proxyRecommended": true
       }
     ],
@@ -3467,7 +3467,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 963,
+        "latencyMs": 810,
         "proxyRecommended": true
       }
     ],
@@ -3525,7 +3525,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1479,
+        "latencyMs": 1662,
         "proxyRecommended": true
       }
     ],
@@ -3554,7 +3554,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 410
+        "latencyMs": 373
       },
       {
         "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044",
@@ -3562,7 +3562,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2417
+        "latencyMs": 2734
       }
     ],
     "featured": true,
@@ -3590,8 +3590,8 @@
         "label": "F1 Feed",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 1049
       }
     ],
     "featured": true,
@@ -3620,7 +3620,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 662
+        "latencyMs": 1089
       }
     ],
     "featured": true,
@@ -3649,7 +3649,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 396
+        "latencyMs": 259
       }
     ],
     "tags": [
@@ -3677,7 +3677,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 664
+        "latencyMs": 261
       }
     ],
     "tags": [
@@ -3705,7 +3705,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 540
+        "latencyMs": 352
       },
       {
         "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
@@ -3743,7 +3743,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 374
+        "latencyMs": 151
       }
     ],
     "tags": [
@@ -3771,7 +3771,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 737,
+        "latencyMs": 540,
         "proxyRecommended": true
       }
     ],
@@ -3800,7 +3800,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1324
+        "latencyMs": 790
       },
       {
         "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
@@ -3808,7 +3808,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 3954
+        "latencyMs": 2817
       }
     ],
     "tags": [
@@ -3836,7 +3836,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 880
+        "latencyMs": 282
       }
     ],
     "tags": [
@@ -3864,7 +3864,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 443
+        "latencyMs": 826
       }
     ],
     "tags": [
@@ -3892,7 +3892,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2526
+        "latencyMs": 1444
       },
       {
         "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
@@ -3928,7 +3928,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 330
+        "latencyMs": 470
       }
     ],
     "tags": [
@@ -3956,7 +3956,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 719
+        "latencyMs": 563
       },
       {
         "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8",
@@ -3964,7 +3964,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 2375
+        "latencyMs": 2613
       }
     ],
     "tags": [
@@ -3992,7 +3992,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3248
+        "latencyMs": 2191
       }
     ],
     "tags": [
@@ -4025,7 +4025,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 372
+        "latencyMs": 426
       }
     ],
     "logo": "/logos/one-piece.png"
@@ -4054,7 +4054,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 851
+        "latencyMs": 444
       }
     ],
     "logo": "/logos/anime-x-hidive.png"
@@ -4083,7 +4083,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 346
+        "latencyMs": 315
       }
     ],
     "logo": "/logos/naruto-shippuden.png"
@@ -4112,7 +4112,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 887
+        "latencyMs": 274
       }
     ],
     "logo": "/logos/crunchyroll.png"
@@ -4141,7 +4141,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 560
+        "latencyMs": 189
       }
     ],
     "logo": "/logos/max-anime.jpg"
@@ -4170,7 +4170,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 865
+        "latencyMs": 395
       }
     ],
     "logo": "/logos/yu-gi-oh.png"
@@ -4200,7 +4200,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 873
+        "latencyMs": 240
       }
     ]
   },
@@ -4228,7 +4228,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 974
+        "latencyMs": 242
       }
     ],
     "logo": "/logos/pluto-tv-anime-movies.png"
@@ -4257,7 +4257,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 286
+        "latencyMs": 366
       }
     ],
     "logo": "/logos/retrocrush.png"
@@ -4286,7 +4286,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 816
+        "latencyMs": 569
       }
     ],
     "logo": "/logos/babyfirst.png"
@@ -4315,7 +4315,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 4174
+        "latencyMs": 3047
       }
     ],
     "logo": "/logos/cartoon-network-asia.png"
@@ -4344,7 +4344,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 383
+        "latencyMs": 325
       }
     ],
     "logo": "/logos/baby-shark-tv.png"
@@ -4372,8 +4372,8 @@
         "label": "Primary 1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 1345,
+        "status": "offline",
+        "latencyMs": null,
         "proxyRecommended": true
       }
     ],
@@ -4403,7 +4403,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 715,
+        "latencyMs": 565,
         "proxyRecommended": true
       }
     ],
@@ -4433,7 +4433,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 571
+        "latencyMs": 443
       }
     ],
     "logo": "/logos/moonbug-kids.png"
@@ -4462,7 +4462,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1072
+        "latencyMs": 1396
       },
       {
         "url": "https://dash3.antik.sk/live/duck_tv/index.m3u8",
@@ -4470,7 +4470,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1072
+        "latencyMs": 953
       }
     ],
     "logo": "/logos/ducktv.png"
@@ -4499,7 +4499,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 890
+        "latencyMs": 715
       }
     ],
     "logo": "/logos/ducktv-plus.png"
@@ -4528,7 +4528,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1137
+        "latencyMs": 401
       }
     ],
     "logo": "/logos/nick-jr-club.png"
@@ -4553,7 +4553,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 832
+        "latencyMs": 314
       },
       {
         "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
@@ -4561,7 +4561,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 356
+        "latencyMs": 112
       },
       {
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
@@ -4569,7 +4569,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 1315
+        "latencyMs": 865
       }
     ],
     "tags": [
@@ -4635,7 +4635,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 5141
+        "latencyMs": 2399
       },
       {
         "url": "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
@@ -4723,7 +4723,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 433
+        "latencyMs": 368
       },
       {
         "url": "http://181.78.106.127:5000/play/a009/index.m3u8",
@@ -4731,7 +4731,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 357,
+        "latencyMs": 305,
         "proxyRecommended": true
       },
       {
@@ -4739,8 +4739,8 @@
         "label": "IPTV-Org 1080p",
         "quality": "1080p",
         "priority": 3,
-        "status": "offline",
-        "latencyMs": null,
+        "status": "online",
+        "latencyMs": 529,
         "proxyRecommended": true
       },
       {
@@ -4777,7 +4777,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 361,
+        "latencyMs": 324,
         "proxyRecommended": true
       },
       {
@@ -4786,7 +4786,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 942
+        "latencyMs": 850
       },
       {
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
@@ -4833,7 +4833,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 470
+        "latencyMs": 364
       },
       {
         "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8",
@@ -4841,7 +4841,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 332
+        "latencyMs": 211
       },
       {
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
@@ -4849,7 +4849,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 1120
+        "latencyMs": 283
       }
     ],
     "tags": [
@@ -4940,8 +4940,8 @@
         "label": "Mirror 2",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null,
+        "status": "online",
+        "latencyMs": 47,
         "proxyRecommended": true
       },
       {
@@ -4979,7 +4979,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 361,
+        "latencyMs": 382,
         "proxyRecommended": true
       },
       {
@@ -5063,32 +5063,32 @@
     "country": "Sports",
     "category": "Cricket",
     "language": "Bengali",
-    "quality": "1080p",
+    "quality": "720p",
     "brandColors": [
       "#D97706",
       "#261503"
     ],
     "streams": [
       {
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
-        "label": "1080p",
-        "quality": "1080p",
-        "priority": 1,
-        "status": "offline",
-        "latencyMs": null
-      },
-      {
         "url": "https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd/index.m3u8",
         "label": "Mirror 2",
         "quality": "720p",
-        "priority": 2,
-        "status": "offline",
-        "latencyMs": null
+        "priority": 1,
+        "status": "online",
+        "latencyMs": 2881
       },
       {
         "url": "https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd-1/index.m3u8",
         "label": "Mirror 3",
         "quality": "720p",
+        "priority": 2,
+        "status": "online",
+        "latencyMs": 2837
+      },
+      {
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
+        "label": "1080p",
+        "quality": "1080p",
         "priority": 3,
         "status": "offline",
         "latencyMs": null
@@ -5164,7 +5164,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 501
+        "latencyMs": 164
       }
     ],
     "tags": [
@@ -5191,7 +5191,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3156
+        "latencyMs": 2410
       }
     ],
     "tags": [
@@ -5219,7 +5219,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 364
+        "latencyMs": 306
       }
     ],
     "tags": [
@@ -5299,7 +5299,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 304
+        "latencyMs": 569
       }
     ],
     "tags": [
@@ -5356,7 +5356,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1786
+        "latencyMs": 1439
       },
       {
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8",
@@ -5364,7 +5364,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1653
+        "latencyMs": 1297
       },
       {
         "url": "http://90.183.52.46:4000/play/a06v/index.m3u8",
@@ -5372,7 +5372,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 767,
+        "latencyMs": 627,
         "proxyRecommended": true
       },
       {
@@ -5410,7 +5410,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1628
+        "latencyMs": 1305
       },
       {
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8",
@@ -5418,7 +5418,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1573
+        "latencyMs": 1201
       },
       {
         "url": "http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8",
@@ -5455,7 +5455,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 665,
+        "latencyMs": 550,
         "proxyRecommended": true
       },
       {
@@ -5520,7 +5520,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1051
+        "latencyMs": 920
       }
     ],
     "tags": [
@@ -5548,7 +5548,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1033,
+        "latencyMs": 804,
         "proxyRecommended": true
       }
     ],
@@ -5606,7 +5606,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 321
+        "latencyMs": 259
       }
     ],
     "tags": [
@@ -5720,7 +5720,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 578
+        "latencyMs": 253
       }
     ],
     "tags": [
@@ -5748,7 +5748,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 696
+        "latencyMs": 222
       }
     ],
     "tags": [
@@ -5776,7 +5776,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1036,
+        "latencyMs": 776,
         "proxyRecommended": true
       }
     ],
@@ -5833,7 +5833,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1155
+        "latencyMs": 230
       }
     ],
     "tags": [
@@ -5861,7 +5861,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1829
+        "latencyMs": 1339
       }
     ],
     "tags": [
@@ -5889,7 +5889,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3740
+        "latencyMs": 3543
       }
     ],
     "tags": [
@@ -5917,7 +5917,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 654,
+        "latencyMs": 504,
         "proxyRecommended": true
       }
     ],
@@ -5946,7 +5946,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 670,
+        "latencyMs": 549,
         "proxyRecommended": true
       }
     ],
@@ -5975,7 +5975,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 390
+        "latencyMs": 174
       }
     ],
     "tags": [
@@ -6030,8 +6030,8 @@
         "label": "Primary 1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 1973
       }
     ],
     "tags": [
@@ -6060,7 +6060,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1003,
+        "latencyMs": 878,
         "proxyRecommended": true
       },
       {
@@ -6069,7 +6069,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1017,
+        "latencyMs": 862,
         "proxyRecommended": true
       },
       {
@@ -6106,7 +6106,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 582
+        "latencyMs": 388
       }
     ],
     "tags": [
@@ -6134,7 +6134,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 987
+        "latencyMs": 317
       },
       {
         "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
@@ -6170,7 +6170,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 257,
+        "latencyMs": 292,
         "proxyRecommended": true
       }
     ],
@@ -6199,7 +6199,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 398
+        "latencyMs": 425
       }
     ],
     "tags": [
@@ -6227,7 +6227,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 531
+        "latencyMs": 273
       }
     ],
     "tags": [
@@ -6255,7 +6255,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 807
+        "latencyMs": 720
       }
     ],
     "tags": [
@@ -6283,7 +6283,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 394
+        "latencyMs": 383
       }
     ],
     "tags": [
@@ -6311,7 +6311,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 341
+        "latencyMs": 617
       }
     ],
     "tags": [
@@ -6339,7 +6339,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 905
+        "latencyMs": 742
       }
     ],
     "tags": [
@@ -6367,7 +6367,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 726,
+        "latencyMs": 529,
         "proxyRecommended": true
       }
     ],
@@ -6472,7 +6472,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 579
+        "latencyMs": 353
       },
       {
         "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
@@ -6480,7 +6480,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1079,
+        "latencyMs": 1038,
         "proxyRecommended": true
       }
     ],
@@ -6509,7 +6509,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 535,
+        "latencyMs": 475,
         "proxyRecommended": true
       },
       {
@@ -6518,7 +6518,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 562,
+        "latencyMs": 527,
         "proxyRecommended": true
       }
     ],
@@ -6547,7 +6547,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 612
+        "latencyMs": 269
       },
       {
         "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
@@ -6555,7 +6555,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 524,
+        "latencyMs": 520,
         "proxyRecommended": true
       }
     ],
@@ -6584,7 +6584,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 644
+        "latencyMs": 415
       }
     ],
     "tags": [
@@ -6612,7 +6612,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 495
+        "latencyMs": 665
       }
     ],
     "tags": [
@@ -6640,7 +6640,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 356
+        "latencyMs": 304
       }
     ],
     "tags": [
@@ -6668,7 +6668,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 428
+        "latencyMs": 268
       }
     ],
     "tags": [
@@ -6695,8 +6695,8 @@
         "label": "Primary 1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 2790
+        "status": "offline",
+        "latencyMs": null
       }
     ],
     "tags": [
@@ -6724,7 +6724,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3229
+        "latencyMs": 2826
       }
     ],
     "tags": [
@@ -6752,7 +6752,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1612
+        "latencyMs": 1282
       }
     ],
     "tags": [
@@ -6780,7 +6780,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1733
+        "latencyMs": 1404
       }
     ],
     "tags": [
@@ -6808,7 +6808,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 571
+        "latencyMs": 629
       }
     ],
     "tags": [
@@ -6836,7 +6836,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 539
+        "latencyMs": 270
       }
     ],
     "tags": [
@@ -6864,7 +6864,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1235
+        "latencyMs": 1037
       },
       {
         "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
@@ -6872,7 +6872,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 3221
+        "latencyMs": 1800
       }
     ],
     "tags": [
@@ -6900,7 +6900,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 515
+        "latencyMs": 177
       }
     ],
     "tags": [
@@ -6928,7 +6928,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 436
+        "latencyMs": 260
       }
     ],
     "tags": [
@@ -6956,7 +6956,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 842
+        "latencyMs": 398
       }
     ],
     "tags": [
@@ -6984,7 +6984,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 374
+        "latencyMs": 214
       },
       {
         "url": "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8",
@@ -6992,7 +6992,7 @@
         "quality": "720p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 384
+        "latencyMs": 167
       },
       {
         "url": "https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8",
@@ -7000,7 +7000,7 @@
         "quality": "720p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 305
+        "latencyMs": 212
       }
     ],
     "tags": [
@@ -7028,7 +7028,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 386
+        "latencyMs": 325
       },
       {
         "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
@@ -7036,7 +7036,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 3473
+        "latencyMs": 2753
       }
     ],
     "tags": [
@@ -7064,7 +7064,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 5658
+        "latencyMs": 4131
       }
     ],
     "tags": [
@@ -7093,7 +7093,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 487
+        "latencyMs": 443
       }
     ],
     "tags": [
@@ -7121,7 +7121,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 498
+        "latencyMs": 279
       }
     ],
     "tags": [
@@ -7148,7 +7148,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1396
+        "latencyMs": 521
       }
     ],
     "tags": [
@@ -7176,7 +7176,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1444
+        "latencyMs": 756
       },
       {
         "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
@@ -7184,7 +7184,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 538
+        "latencyMs": 323
       }
     ],
     "tags": [
@@ -7213,7 +7213,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 388
+        "latencyMs": 328
       }
     ],
     "tags": [
@@ -7332,7 +7332,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 4153
+        "latencyMs": 2580
       },
       {
         "url": "http://202.150.172.59/TVRISport/index.m3u8",
@@ -7397,7 +7397,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2098
+        "latencyMs": 753
       }
     ],
     "tags": [
@@ -7426,7 +7426,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 587
+        "latencyMs": 594
       }
     ],
     "tags": [
@@ -7453,7 +7453,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 591
+        "latencyMs": 348
       }
     ],
     "tags": [
@@ -7481,7 +7481,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1104
+        "latencyMs": 920
       },
       {
         "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8",
@@ -7489,7 +7489,7 @@
         "quality": "1080p",
         "priority": 2,
         "status": "online",
-        "latencyMs": 1296
+        "latencyMs": 988
       },
       {
         "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
@@ -7497,7 +7497,7 @@
         "quality": "1080p",
         "priority": 3,
         "status": "online",
-        "latencyMs": 655
+        "latencyMs": 398
       }
     ],
     "tags": [
@@ -7525,7 +7525,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 644,
+        "latencyMs": 496,
         "proxyRecommended": true
       }
     ],
@@ -7583,7 +7583,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1153
+        "latencyMs": 1094
       }
     ],
     "tags": [
@@ -7648,8 +7648,8 @@
         "label": "Primary 1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 2863
+        "status": "offline",
+        "latencyMs": null
       }
     ],
     "tags": [
@@ -7677,7 +7677,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2234
+        "latencyMs": 1718
       }
     ],
     "tags": [
@@ -7760,7 +7760,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 769
+        "latencyMs": 571
       }
     ],
     "tags": [
@@ -7868,7 +7868,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1333
+        "latencyMs": 568
       }
     ],
     "tags": [
@@ -7895,7 +7895,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3069
+        "latencyMs": 2475
       }
     ],
     "tags": [
@@ -7922,7 +7922,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1598
+        "latencyMs": 1201
       }
     ],
     "tags": [
@@ -7949,7 +7949,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 922,
+        "latencyMs": 678,
         "proxyRecommended": true
       }
     ],
@@ -7977,7 +7977,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 934,
+        "latencyMs": 661,
         "proxyRecommended": true
       }
     ],
@@ -8004,8 +8004,8 @@
         "label": "396p",
         "quality": "720p",
         "priority": 1,
-        "status": "online",
-        "latencyMs": 403
+        "status": "offline",
+        "latencyMs": null
       }
     ],
     "tags": [
@@ -8059,7 +8059,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 3235
+        "latencyMs": 3284
       }
     ],
     "tags": [
@@ -8086,7 +8086,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 854,
+        "latencyMs": 608,
         "proxyRecommended": true
       }
     ],
@@ -8114,7 +8114,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 871,
+        "latencyMs": 636,
         "proxyRecommended": true
       }
     ],
@@ -8142,7 +8142,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2684
+        "latencyMs": 3421
       }
     ],
     "tags": [
@@ -8169,7 +8169,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 405
+        "latencyMs": 233
       }
     ],
     "tags": [
@@ -8196,7 +8196,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1534
+        "latencyMs": 374
       }
     ],
     "tags": [
@@ -8224,7 +8224,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2064
+        "latencyMs": 1722
       }
     ],
     "tags": [
@@ -8278,7 +8278,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2359
+        "latencyMs": 2741
       }
     ],
     "tags": [
@@ -8305,7 +8305,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 2616
+        "latencyMs": 2600
       }
     ],
     "tags": [
@@ -8332,7 +8332,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 1128,
+        "latencyMs": 674,
         "proxyRecommended": true
       }
     ],
@@ -8386,8 +8386,8 @@
         "label": "1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 3651
       }
     ],
     "tags": [
@@ -8582,8 +8582,8 @@
         "label": "1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 7698
       }
     ],
     "tags": [
@@ -8606,10 +8606,19 @@
     ],
     "streams": [
       {
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+        "label": "IPTV-Org 1080p",
+        "quality": "1080p",
+        "priority": 1,
+        "status": "online",
+        "latencyMs": 623,
+        "proxyRecommended": true
+      },
+      {
         "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
         "label": "1080p",
         "quality": "1080p",
-        "priority": 1,
+        "priority": 2,
         "status": "offline",
         "latencyMs": null
       }
@@ -8639,7 +8648,7 @@
         "quality": "1080p",
         "priority": 1,
         "status": "online",
-        "latencyMs": 1647
+        "latencyMs": 1266
       }
     ],
     "tags": [
@@ -8695,7 +8704,7 @@
         "quality": "720p",
         "priority": 1,
         "status": "degraded",
-        "latencyMs": 585,
+        "latencyMs": 504,
         "proxyRecommended": true
       }
     ],
@@ -8750,8 +8759,8 @@
         "label": "720p",
         "quality": "720p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 1541
       }
     ],
     "tags": [
@@ -8833,8 +8842,8 @@
         "label": "1080p",
         "quality": "1080p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 2730
       }
     ],
     "tags": [
@@ -8889,8 +8898,8 @@
         "label": "Mirror 1",
         "quality": "720p",
         "priority": 1,
-        "status": "offline",
-        "latencyMs": null
+        "status": "online",
+        "latencyMs": 1584
       }
     ],
     "tags": [

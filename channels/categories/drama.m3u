@@ -68,8 +68,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 #EXTINF:-1 tvg-id="ary-digital" tvg-name="ARY Digital" tvg-logo="/logos/ary-digital.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Digital [1080p]
 http://116.90.120.149:8000/play/a0t1/index.m3u8
-#EXTINF:-1 tvg-id="hum-tv" tvg-name="Hum TV" tvg-logo="/logos/hum-tv.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",Hum TV [720p]
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="hum-tv" tvg-name="Hum TV" tvg-logo="/logos/hum-tv.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",Hum TV [480p]
+https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
 #EXTINF:-1 tvg-id="arymusik-pk-sd" tvg-name="ARY Musik" tvg-logo="/logos/arymusik-pk-sd.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Musik [1080p]
 https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
 #EXTINF:-1 tvg-id="arynews-pk-sd" tvg-name="ARY News" tvg-logo="/logos/arynews-pk-sd.jpg" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY News [720p]
