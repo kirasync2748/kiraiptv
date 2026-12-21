@@ -112,8 +112,6 @@ https://lamhas.net/bollywoodmasala/index.m3u8
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="epickids-in-digital" tvg-name="Epic Kids Digital" tvg-logo="/logos/epickids-in-digital.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Epic Kids Digital [1080p]
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
-#EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="/logos/goldmines-bollywood.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Bollywood [1080p]
-https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
 #EXTINF:-1 tvg-id="greengoldtv-in-india" tvg-name="Green Gold TV" tvg-logo="/logos/greengoldtv-in-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Green Gold TV [1080p]
 https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 #EXTINF:-1 tvg-id="mrbeananimated-uk-english" tvg-name="Mr Bean Animated" tvg-logo="/logos/mrbeananimated-uk-english.webp" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Mr Bean Animated [1080p]
@@ -124,8 +122,6 @@ https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-sa
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="sony-aath" tvg-name="Sony Aath" tvg-logo="/logos/sony-aath.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Sony Aath [1080p]
 http://27.124.71.27/Sony_Aath/index.m3u8
-#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [1080p]
-https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="sony-sports-ten-1" tvg-name="Sony Sports Ten 1" tvg-logo="/logos/sony-sports-ten-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 1 [1080p]
 http://116.90.120.149:8000/play/a11t/index.m3u8
 #EXTINF:-1 tvg-id="sony-sports-ten-2" tvg-name="Sony Sports Ten 2" tvg-logo="/logos/sony-sports-ten-2.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 2 [1080p]
@@ -160,6 +156,8 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
 http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
 #EXTINF:-1 tvg-id="goldmines-action" tvg-name="Goldmines Action" tvg-logo="/logos/goldmines-action.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Action [720p]
 https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="/logos/goldmines-bollywood.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Bollywood [720p]
+http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
 #EXTINF:-1 tvg-id="goldminesmovies-in-sd" tvg-name="Goldmines Movies" tvg-logo="/logos/goldminesmovies-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Movies [720p]
 http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
 #EXTINF:-1 tvg-id="khushboo-bangla" tvg-name="Khushboo Bangla" tvg-logo="/logos/khushboo-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Khushboo Bangla [720p]
@@ -170,6 +168,8 @@ https://fta.ektv.in/live/158/master.m3u8
 https://cdn.pishow.tv/ott/live/1143/master.m3u8
 #EXTINF:-1 tvg-id="shinchan-us-sd" tvg-name="Shin-chan" tvg-logo="/logos/shinchan-us-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Shin-chan [720p]
 https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
+#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [720p]
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="sony-sports-ten-5" tvg-name="Sony Sports Ten 5" tvg-logo="/logos/sony-sports-ten-5.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Sony Sports Ten 5 [720p]
 http://116.90.120.149:8000/play/a117/index.m3u8
 #EXTINF:-1 tvg-id="uniquetv-in-sd" tvg-name="Unique TV" tvg-logo="/logos/uniquetv-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Unique TV [720p]
@@ -336,6 +336,8 @@ https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
 #EXTINF:-1 tvg-id="espn-hd" tvg-name="ESPN" tvg-logo="/logos/espn-hd.jpg" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN [1080p]
 https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
+#EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [1080p]
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1 tvg-id="espn-ocho" tvg-name="ESPN8: The Ocho" tvg-logo="/logos/espn-ocho.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPN8: The Ocho [1080p]
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="eleven-sports-1" tvg-name="Eleven Sports 1" tvg-logo="/logos/eleven-sports-1.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eleven Sports 1 [1080p]
@@ -414,6 +416,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="nbc-sports-now" tvg-name="NBC Sports NOW" tvg-logo="/logos/nbc-sports-now.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NBC Sports NOW [1080p]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="nfl-network" tvg-name="NFL Network" tvg-logo="/logos/nfl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NFL Network [1080p]
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="nhl-network" tvg-name="NHL Network" tvg-logo="/logos/nhl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NHL Network [1080p]
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="orf-sport-plus" tvg-name="ORF Sport+" tvg-logo="/logos/orf-sport-plus.png" tvg-country="Sports" tvg-language="German" group-title="Sports - Football",ORF Sport+ [1080p]
@@ -448,6 +452,8 @@ https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="strongman-cl" tvg-name="Strongman Champions" tvg-logo="/logos/strongman-cl.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Strongman Champions [1080p]
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [1080p]
+https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
 #EXTINF:-1 tvg-id="tjktv-tr-sd" tvg-name="TJK TV" tvg-logo="/logos/tjktv-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV [1080p]
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-id="tjktv2-tr-sd" tvg-name="TJK TV 2 (1080p) [Not 24/7]" tvg-logo="/logos/tjktv2-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TJK TV 2 (1080p) [Not 24/7] [1080p]
@@ -508,8 +514,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
 #EXTINF:-1 tvg-id="bellator-mma" tvg-name="Bellator MMA" tvg-logo="/logos/bellator-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Bellator MMA [720p]
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="espn-2-hd" tvg-name="ESPN 2" tvg-logo="/logos/espn-2-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",ESPN 2 [720p]
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="espn-premium" tvg-name="ESPN Premium" tvg-logo="/logos/espn-premium.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",ESPN Premium [720p]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-id="espnu-hd" tvg-name="ESPNU HD" tvg-logo="/logos/espnu-hd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",ESPNU HD [720p]
@@ -530,8 +534,6 @@ https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="milan-tv" tvg-name="Milan TV" tvg-logo="/logos/milan-tv.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Milan TV [720p]
 http://team-tv.co:81/milan/index.m3u8
-#EXTINF:-1 tvg-id="nfl-network" tvg-name="NFL Network" tvg-logo="/logos/nfl-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",NFL Network [720p]
-https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 tvg-id="onegolf-pk-sd" tvg-name="One Golf" tvg-logo="/logos/onegolf-pk-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",One Golf [720p]
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 #EXTINF:-1 tvg-id="pfl-mma" tvg-name="PFL MMA" tvg-logo="/logos/pfl-mma.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",PFL MMA [720p]
@@ -548,8 +550,6 @@ https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/64
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="swerve-combat" tvg-name="Swerve Combat" tvg-logo="/logos/swerve-combat.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Swerve Combat [720p]
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports HD" tvg-logo="/logos/t-sports.png" tvg-country="Sports" tvg-language="Bengali" group-title="Sports - Cricket",T Sports HD [720p]
-https://iptvlive.ahmed-bd-org.workers.dev/t-sports-hd/index.m3u8
 #EXTINF:-1 tvg-id="trtspor-tr-sd" tvg-name="TRT Spor" tvg-logo="/logos/trtspor-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor [720p]
 https://corestream.siteyaptim.live/trt-spor/index.m3u8
 #EXTINF:-1 tvg-id="trtsporyildiz-tr-sd" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="/logos/trtsporyildiz-tr-sd.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",TRT Spor Yildiz (1440p) [Geo-blocked] [720p]
