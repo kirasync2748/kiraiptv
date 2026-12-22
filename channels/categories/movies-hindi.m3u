@@ -6,6 +6,8 @@ https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 https://jmp2.uk/stvp-IN4000600Q
 #EXTINF:-1 tvg-id="srktv-in-sd" tvg-name="SRK TV" tvg-logo="/logos/srktv-in-sd.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",SRK TV [1080p]
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [1080p]
+https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="colors-cineplex" tvg-name="Colors Cineplex" tvg-logo="/logos/colors-cineplex.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Cineplex [720p]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 #EXTINF:-1 tvg-id="colorscineplexbollywood-in-sd" tvg-name="Colors Cineplex Bollywood" tvg-logo="/logos/colorscineplexbollywood-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Colors Cineplex Bollywood [720p]
@@ -24,5 +26,3 @@ https://fta.ektv.in/live/584/master.m3u8
 http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
 #EXTINF:-1 tvg-id="goldminesmovies-in-sd" tvg-name="Goldmines Movies" tvg-logo="/logos/goldminesmovies-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Movies [720p]
 http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
-#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony Max" tvg-logo="/logos/sony-max.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Sony Max [720p]
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
