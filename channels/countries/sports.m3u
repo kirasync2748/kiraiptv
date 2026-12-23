@@ -200,8 +200,6 @@ https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="wwe-superstar-central" tvg-name="WWE Superstar Central" tvg-logo="/logos/wwe-superstar-central.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",WWE Superstar Central [1080p]
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="win-futbol" tvg-name="Win+ Fútbol" tvg-logo="/logos/win-futbol.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Win+ Fútbol [1080p]
-http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="womens-sports-network" tvg-name="Women's Sports Network" tvg-logo="/logos/womens-sports-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Women's Sports Network [1080p]
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 #EXTINF:-1 tvg-id="world-billiards" tvg-name="World Billiards TV" tvg-logo="/logos/world-billiards.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",World Billiards TV [1080p]
@@ -274,5 +272,7 @@ http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 https://tvsen6.aynaott.com/usa/index.m3u8?e=1784102617&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3859c38f5a35c0c3d95b5244f5e393d4
 #EXTINF:-1 tvg-id="willow-extra" tvg-name="Willow Extra" tvg-logo="/logos/willow-extra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Extra [720p]
 http://27.124.71.27/Willow_Extra/index.m3u8
+#EXTINF:-1 tvg-id="win-futbol" tvg-name="Win+ Fútbol" tvg-logo="/logos/win-futbol.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Win+ Fútbol [720p]
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="xfc-tv" tvg-name="XFC TV" tvg-logo="/logos/xfc-tv.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",XFC TV [720p]
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
