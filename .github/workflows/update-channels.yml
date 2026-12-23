@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: iptv-channel-collector
@@ -22,11 +22,28 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout kirasync2748-bot toolkit
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: kirasync2748/kirasync2748-bot
+          ref: main
+          path: _kirasync_bot
+          token: ${{ secrets.TOOLKIT_READ_TOKEN }}
+          persist-credentials: false
 
       - name: Set up Python 3.15.2
         uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.15.2"
+
+      - name: Install kirasync-bot
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install ./_kirasync_bot
+          rm -rf _kirasync_bot
 
       - name: Run collector unit tests
         run: |
@@ -63,14 +80,79 @@ jobs:
           print(f"Verified {data['totalChannels']} channels and {data['totalStreams']} stream links.")
           PY
 
-      - name: Commit and push refreshed catalogue
+      - name: Commit refreshed catalogue as kirasync2748[bot]
+        id: bot_commit
+        env:
+          KIRASYNC_APP_ID: ${{ secrets.KIRASYNC_APP_ID }}
+          KIRASYNC_PRIVATE_KEY: ${{ secrets.KIRASYNC_PRIVATE_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          TARGET_BRANCH: ${{ github.ref_name }}
         run: |
-          git config user.name "kiraiptv-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add channels/ public/logos
-          if git diff --staged --quiet; then
-            echo "No channel updates detected."
-          else
-            git commit -m "chore(channels): refresh playlists, mirrors & channel artwork"
-            git push
-          fi
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+          from kirasync_bot import EmptyCommitError, FileChange, GitHubApp
+
+          raw = subprocess.check_output(
+              ["git", "status", "--porcelain=v1", "-z", "--untracked-files=all", "--", "channels", "public/logos"]
+          )
+          if not raw:
+              print("No channel updates detected.")
+              raise SystemExit(0)
+
+          tokens = [t.decode("utf-8") for t in raw.split(b"\0") if t]
+          changes: list[FileChange] = []
+          i = 0
+          while i < len(tokens):
+              entry = tokens[i]
+              status = entry[:2]
+              path = entry[3:]
+              if "R" in status or "C" in status:
+                  old_path = tokens[i + 1]
+                  changes.append(FileChange.from_path(path, path))
+                  if "R" in status:
+                      changes.append(FileChange.delete(old_path))
+                  i += 2
+              elif "D" in status:
+                  changes.append(FileChange.delete(path))
+                  i += 1
+              else:
+                  changes.append(FileChange.from_path(path, path))
+                  i += 1
+
+          if not changes:
+              print("No channel updates detected.")
+              raise SystemExit(0)
+
+          with GitHubApp.from_env() as app:
+              try:
+                  result = app.commit(
+                      repository=os.environ["GITHUB_REPOSITORY"],
+                      branch=os.environ["TARGET_BRANCH"],
+                      message="chore(channels): refresh playlists, mirrors & channel artwork",
+                      changes=changes,
+                  )
+              except EmptyCommitError:
+                  print("Remote branch already has identical content.")
+                  raise SystemExit(0)
+
+              print(json.dumps(result.as_dict(), indent=2, sort_keys=True))
+              if not result.verified:
+                  raise SystemExit(3)
+
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+                  out.write(f"sha={result.sha}\n")
+          PY
+
+      - name: Verify bot commit signature
+        if: steps.bot_commit.outputs.sha != ''
+        env:
+          KIRASYNC_APP_ID: ${{ secrets.KIRASYNC_APP_ID }}
+          KIRASYNC_PRIVATE_KEY: ${{ secrets.KIRASYNC_PRIVATE_KEY }}
+        run: |
+          kirasync-bot verify \
+            --repo "${{ github.repository }}" \
+            --sha "${{ steps.bot_commit.outputs.sha }}" \
+            --require-bot
