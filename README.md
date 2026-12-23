@@ -96,6 +96,9 @@ Deploy your own KiraIPTV instance with one click.
 > Each platform may require additional configuration.
 > Cloudflare deployment uses OpenNext. Check deployment settings and build compatibility before deploying.
 
+> [!IMPORTANT]
+> Use `.github/workflows/update-channels2.yml` for automated catalogue updates. Keep `.github/workflows/update-channels.yml` disabled; it uses my private bot toolkit.
+
 ## Channel catalogue
 
 `channels/seed_sources.json` is the single source of truth. Each entry carries its display name,
