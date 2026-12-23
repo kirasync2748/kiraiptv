@@ -9,13 +9,13 @@
   <a href="https://github.com/kirasync2748/kiraiptv/actions/workflows/ci.yml">
     <img src="https://github.com/kirasync2748/kiraiptv/actions/workflows/ci.yml/badge.svg" alt="CI">
   </a>
-  <a href="https://kiraiptv.kirasync2748.workers.dev/">
+  <a href="https://github.com/kirasync2748/kiraiptv">
     <img src="https://img.shields.io/badge/Cloudflare-Worker-orange?logo=cloudflare" alt="Cloudflare Worker">
   </a>
-  <a href="https://kiraiptv.vercel.app/">
+  <a href="https://github.com/kirasync2748/kiraiptv">
     <img src="https://img.shields.io/badge/Deploy-Vercel-black?logo=vercel" alt="Vercel Deployment">
   </a>
-  <a href="https://kiraiptv.netlify.app/">
+  <a href="https://github.com/kirasync2748/kiraiptv">
     <img src="https://img.shields.io/badge/Deploy-Netlify-00C7B7?logo=netlify&logoColor=white" alt="Netlify Deployment">
   </a>
 </p>
