@@ -76,6 +76,8 @@ http://live.playmax.live/matribhumi/index.m3u8
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8?e=1784102571&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8b1f5c5cb085762a45bd961bb900f98a
 #EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="/logos/movie-bangla.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Movie Bangla [720p]
 http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [720p]
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
 #EXTINF:-1 tvg-id="nan-tv-bd" tvg-name="NAN TV" tvg-logo="/logos/nan-tv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - News",NAN TV [720p]
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="nexus-tv" tvg-name="Nexus TV" tvg-logo="/logos/nexus-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Nexus TV [720p]
@@ -86,8 +88,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 #EXTINF:-1 tvg-id="voktatv-bd-sd" tvg-name="Vokta TV" tvg-logo="/logos/voktatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Vokta TV [720p]
 https://vokta.raytahost.com/live/voktatv/index.m3u8
-#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [480p]
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="star-sports-1" tvg-name="Star Sports 1" tvg-logo="/logos/star-sports-1.png" tvg-country="India" tvg-language="English" group-title="India - Sports",Star Sports 1 [1080p]
 http://116.90.120.149:8000/play/a11x/index.m3u8
 #EXTINF:-1 tvg-id="zee-cinema" tvg-name="Zee Cinema" tvg-logo="/logos/zee-cinema.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Zee Cinema [1080p]
@@ -112,6 +112,8 @@ https://lamhas.net/bollywoodmasala/index.m3u8
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="epickids-in-digital" tvg-name="Epic Kids Digital" tvg-logo="/logos/epickids-in-digital.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Epic Kids Digital [1080p]
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="/logos/goldmines-bollywood.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Bollywood [1080p]
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
 #EXTINF:-1 tvg-id="greengoldtv-in-india" tvg-name="Green Gold TV" tvg-logo="/logos/greengoldtv-in-india.png" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Green Gold TV [1080p]
 https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 #EXTINF:-1 tvg-id="mrbeananimated-uk-english" tvg-name="Mr Bean Animated" tvg-logo="/logos/mrbeananimated-uk-english.webp" tvg-country="India" tvg-language="Hindi" group-title="India - Cartoon",Mr Bean Animated [1080p]
@@ -158,8 +160,6 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
 http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
 #EXTINF:-1 tvg-id="goldmines-action" tvg-name="Goldmines Action" tvg-logo="/logos/goldmines-action.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Action [720p]
 https://fta.ektv.in/live/584/master.m3u8
-#EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="/logos/goldmines-bollywood.jpg" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Bollywood [720p]
-http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
 #EXTINF:-1 tvg-id="goldminesmovies-in-sd" tvg-name="Goldmines Movies" tvg-logo="/logos/goldminesmovies-in-sd.png" tvg-country="India" tvg-language="Hindi" group-title="India - Movies Hindi",Goldmines Movies [720p]
 http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
 #EXTINF:-1 tvg-id="khushboo-bangla" tvg-name="Khushboo Bangla" tvg-logo="/logos/khushboo-bangla.png" tvg-country="India" tvg-language="Bengali" group-title="India - Drama West Bengal",Khushboo Bangla [720p]
@@ -239,7 +239,7 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="action-hollywood" tvg-name="Action Hollywood Movies" tvg-logo="/logos/action-hollywood.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Action Hollywood Movies [1080p]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News Live" tvg-logo="/logos/abc-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",ABC News Live [1080p]
-https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=52b8ba78cc6aa66f187f91e92fe8f52c
+https://stream.ottlive.co.in/abcnews/index.m3u8
 #EXTINF:-1 tvg-id="amc-thrillers" tvg-name="AMC Thrillers" tvg-logo="/logos/amc-thrillers.png" tvg-country="International" tvg-language="English" group-title="International - Movies",AMC Thrillers [1080p]
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="/logos/bloomberg-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Bloomberg TV [1080p]

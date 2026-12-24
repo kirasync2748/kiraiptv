@@ -5,7 +5,7 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="action-hollywood" tvg-name="Action Hollywood Movies" tvg-logo="/logos/action-hollywood.jpg" tvg-country="International" tvg-language="English" group-title="International - Movies",Action Hollywood Movies [1080p]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News Live" tvg-logo="/logos/abc-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",ABC News Live [1080p]
-https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=52b8ba78cc6aa66f187f91e92fe8f52c
+https://stream.ottlive.co.in/abcnews/index.m3u8
 #EXTINF:-1 tvg-id="amc-thrillers" tvg-name="AMC Thrillers" tvg-logo="/logos/amc-thrillers.png" tvg-country="International" tvg-language="English" group-title="International - Movies",AMC Thrillers [1080p]
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="/logos/bloomberg-tv.jpg" tvg-country="International" tvg-language="English" group-title="International - News",Bloomberg TV [1080p]
