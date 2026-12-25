@@ -3,6 +3,13 @@
 <h1>KiraIPTV</h1>
 
 <p>
+  <img src="https://raw.githubusercontent.com/kirasync2748/kiraiptv/refs/heads/main/public/images/kiraiptv.png"
+    alt="KiraIPTV Logo"
+    width="180"
+  />
+</p>
+
+<p>
   <a href="https://github.com/kirasync2748/kiraiptv/actions/workflows/update-channels.yml">
     <img src="https://github.com/kirasync2748/kiraiptv/actions/workflows/update-channels.yml/badge.svg" alt="IPTV Channel Collector">
   </a>
