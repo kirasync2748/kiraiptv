@@ -1,11 +1,9 @@
 <div align="center">
 
-<h1>KiraIPTV</h1>
-
 <p>
   <img src="https://raw.githubusercontent.com/kirasync2748/kiraiptv/refs/heads/main/public/images/kiraiptv.png"
     alt="KiraIPTV Logo"
-    width="180"
+    width="256"
   />
 </p>
 
