@@ -54,8 +54,6 @@ http://live.playmax.live/matribhumi/index.m3u8
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8?e=1784102571&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8b1f5c5cb085762a45bd961bb900f98a
 #EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="/logos/movie-bangla.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Movie Bangla [720p]
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [720p]
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
 #EXTINF:-1 tvg-id="nexus-tv" tvg-name="Nexus TV" tvg-logo="/logos/nexus-tv.jpg" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Nexus TV [720p]
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #EXTINF:-1 tvg-id="rupashibanglatv-bd-sd" tvg-name="Rupashi Bangla TV" tvg-logo="/logos/rupashibanglatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Rupashi Bangla TV [720p]
@@ -64,6 +62,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 #EXTINF:-1 tvg-id="voktatv-bd-sd" tvg-name="Vokta TV" tvg-logo="/logos/voktatv-bd-sd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",Vokta TV [720p]
 https://vokta.raytahost.com/live/voktatv/index.m3u8
+#EXTINF:-1 tvg-id="mytv-bd" tvg-name="My TV" tvg-logo="/logos/mytv-bd.png" tvg-country="Bangladesh" tvg-language="Bengali" group-title="Bangladesh - Drama",My TV [480p]
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="/logos/zee-tv.png" tvg-country="India" tvg-language="Hindi" group-title="India - Zee Channels",Zee TV [720p]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 #EXTINF:-1 tvg-id="ary-digital" tvg-name="ARY Digital" tvg-logo="/logos/ary-digital.png" tvg-country="Pakistan" tvg-language="Urdu" group-title="Pakistan - Drama",ARY Digital [1080p]

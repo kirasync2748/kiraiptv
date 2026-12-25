@@ -212,6 +212,8 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 #EXTINF:-1 tvg-id="ufc" tvg-name="UFC" tvg-logo="/logos/ufc.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",UFC [1080p]
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="usa-network" tvg-name="USA Network" tvg-logo="/logos/usa-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",USA Network [1080p]
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="unbeaten" tvg-name="Unbeaten" tvg-logo="/logos/unbeaten.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",Unbeaten [1080p]
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="wwe-superstar-central" tvg-name="WWE Superstar Central" tvg-logo="/logos/wwe-superstar-central.png" tvg-country="Sports" tvg-language="English" group-title="Sports - More Sports",WWE Superstar Central [1080p]
@@ -286,8 +288,6 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 http://121.91.61.106:8000/play/a04h/index.m3u8
 #EXTINF:-1 tvg-id="tigo-sports" tvg-name="Tigo Sports" tvg-logo="/logos/tigo-sports.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Tigo Sports [720p]
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="usa-network" tvg-name="USA Network" tvg-logo="/logos/usa-network.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",USA Network [720p]
-https://tvsen6.aynaott.com/usa/index.m3u8?e=1784102617&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3859c38f5a35c0c3d95b5244f5e393d4
 #EXTINF:-1 tvg-id="willow-extra" tvg-name="Willow Extra" tvg-logo="/logos/willow-extra.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Cricket",Willow Extra [720p]
 http://27.124.71.27/Willow_Extra/index.m3u8
 #EXTINF:-1 tvg-id="win-futbol" tvg-name="Win+ Fútbol" tvg-logo="/logos/win-futbol.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Win+ Fútbol [720p]
