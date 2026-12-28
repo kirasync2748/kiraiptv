@@ -33,6 +33,15 @@
   z-index: 20;
   width: 100%;
   display: block;
+
+  @media (orientation: landscape) and (max-height: 500px) {
+    position: relative;
+    top: auto;
+  }
+
+  &:has([data-expanded="fallback"]) {
+    z-index: 100;
+  }
 }
 
 .theaterStageStuck {
@@ -49,7 +58,11 @@
 
 // Mirrors the player stage: a 16:9 box capped by a height budget, centred.
 .stageSkeleton {
-  width: min(100%, calc(70vh * 16 / 9));
+  width: min(100%, calc(70svh * 16 / 9));
+  @media (orientation: landscape) and (max-height: 500px) {
+    width: min(100%, calc(88svh * 16 / 9));
+  }
+
   margin-inline: auto;
   aspect-ratio: 16 / 9;
   border-radius: $radius-lg;

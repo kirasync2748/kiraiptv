@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "KiraIPTV — Live HD Television",
     short_name: "KiraIPTV",
     description:
-      "Anonymous, zero-login live IPTV player with multi-link failover and KiraProxy relay for Bangladeshi, Indian, kids, drama and sports channels.",
+      "Live TV player with multiple sources and an optional relay for Bangladeshi, Indian, kids, drama and sports channels.",
     id: "/",
     start_url: "/",
     scope: "/",

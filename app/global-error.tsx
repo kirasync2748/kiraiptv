@@ -15,8 +15,8 @@ export default function GlobalError({ reset }: GlobalErrorProps) {
         <StatusPage
           code="500"
           label="Server Error"
-          title="Broadcast server encountered an unexpected error"
-          description="Our server-side broadcast index hit an unexpected interruption. Retry now or reload the Live TV guide."
+          title="The site encountered an unexpected error"
+          description="Try again, or return to Live TV and reload the page."
           variant="server-error"
           onRetry={reset}
           standalone

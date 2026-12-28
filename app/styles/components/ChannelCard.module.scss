@@ -183,3 +183,25 @@
     font-weight: 500;
   }
 }
+
+// Scroll-driven motion needs no scroll listener and leaves unsupported browsers unchanged.
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .card:not(:focus-within):not(.cardDragging) .selectButton {
+      animation: cardReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0.55;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

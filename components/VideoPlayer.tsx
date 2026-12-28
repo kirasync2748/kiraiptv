@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type Hls from "hls.js";
 import Image from "next/image";
-import { motion } from "motion/react";
+import type { PointerEvent as ReactPointerEvent } from "react";
 import {
   Check,
   ChevronDown,
@@ -28,6 +28,10 @@ import {
   resolveStreamPlaybackUrl,
   shouldPreferProxy,
 } from "@/lib/channel-logic";
+import { playerGestureLevel, playerGesturePoint } from "@/lib/player-gestures";
+import { playerShortcut } from "@/lib/player-shortcuts";
+import { togglePlayerMute } from "@/lib/player-volume";
+import type { GesturePoint } from "@/lib/player-gestures";
 import type { Channel, ChannelHealthStatus, ProxyMode } from "@/lib/types";
 import { ChannelIcon } from "./ChannelIcon";
 import styles from "@/app/styles/components/VideoPlayer.module.scss";
@@ -58,6 +62,16 @@ const CONTROLS_HIDE_DELAY = 5000;
 // Move on after five seconds when every source for a channel has failed.
 const AUTO_ADVANCE_DELAY = 5000;
 
+type FullscreenMode = "native" | "fallback";
+type GestureKind = "brightness" | "volume";
+type LockableOrientation = ScreenOrientation & {
+  lock?: (orientation: "landscape") => Promise<void>;
+};
+
+function isTouchLayout() {
+  return window.matchMedia("(pointer: coarse)").matches;
+}
+
 export function VideoPlayer({
   channel,
   healthStatus = "live",
@@ -71,6 +85,9 @@ export function VideoPlayer({
 }: VideoPlayerProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  const volumeSliderRef = useRef<HTMLInputElement | null>(null);
+  const lastAudibleVolumeRef = useRef(0.85);
+  const fullscreenButtonRef = useRef<HTMLButtonElement | null>(null);
   const hlsRef = useRef<Hls | null>(null);
   const streamMenuRef = useRef<HTMLDivElement | null>(null);
   const hideTimerRef = useRef<number | null>(null);
@@ -99,10 +116,27 @@ export function VideoPlayer({
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
   const [volume, setVolume] = useState(0.85);
-  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [fullscreenMode, setFullscreenMode] = useState<FullscreenMode | null>(null);
+  const [fillVideo, setFillVideo] = useState(false);
+  const [brightness, setBrightness] = useState(1);
+  const [gestureFeedback, setGestureFeedback] = useState<string | null>(null);
+  const gestureTimerRef = useRef<number | undefined>(undefined);
+  const orientationLockedRef = useRef(false);
+  const fullscreenPendingRef = useRef(false);
+  const gestureRef = useRef<{
+    id: number;
+    start: GesturePoint;
+    bounds: DOMRect;
+    rotated: boolean;
+    kind: GestureKind;
+    level: number;
+    active: boolean;
+  } | null>(null);
+  const isFullscreen = fullscreenMode !== null;
   const [qualityLevels, setQualityLevels] = useState<QualityLevelOption[]>([]);
   const [selectedLevel, setSelectedLevel] = useState<number>(-1);
   const [showQualityMenu, setShowQualityMenu] = useState(false);
+  const [showVolumeMenu, setShowVolumeMenu] = useState(false);
   const [showStreamMenu, setShowStreamMenu] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
   const [retryNonce, setRetryNonce] = useState(0);
@@ -140,13 +174,15 @@ export function VideoPlayer({
     setQualityLevels([]);
     setSelectedLevel(-1);
     setShowQualityMenu(false);
+    setShowVolumeMenu(false);
     setShowStreamMenu(false);
     setCopiedUrl(false);
     setAutoAdvanceIn(AUTO_ADVANCE_DELAY / 1000);
     setRetryNonce((nonce) => nonce + 1);
   }
 
-  const canAutoHide = phase === "playing" && !showStreamMenu && !showQualityMenu;
+  const canAutoHide =
+    phase === "playing" && isPlaying && !showStreamMenu && !showQualityMenu && !showVolumeMenu;
   const controlsVisible = !canAutoHide || !controlsIdle;
 
   const activeStream = channel.streams[streamIndex] ?? channel.streams[0];
@@ -231,6 +267,7 @@ export function VideoPlayer({
 
     let cancelled = false;
     let mediaRecoveries = 0;
+    let attemptedAutoplay = false;
 
     if (hlsRef.current) {
       hlsRef.current.destroy();
@@ -254,14 +291,13 @@ export function VideoPlayer({
       setControlsIdle(false);
       setPhase("playing");
       setStatusMessage(`Live · ${activeStreamLabelRef.current}`);
-      video
-        .play()
-        .then(() => {
-          if (!cancelled) setIsPlaying(true);
-        })
-        .catch(() => {
+      if (!attemptedAutoplay) {
+        attemptedAutoplay = true;
+        // A later canplay event must not undo a viewer's explicit pause.
+        void video.play().catch(() => {
           if (!cancelled) setIsPlaying(false);
         });
+      }
     };
 
     const handleVideoError = () => {
@@ -396,9 +432,7 @@ export function VideoPlayer({
   }, [armHideTimer]);
 
   const handlePointerDown = useCallback(() => {
-    if (!controlsVisible) {
-      suppressClickRef.current = true;
-    }
+    suppressClickRef.current = !controlsVisible;
     handlePlayerActivity();
   }, [controlsVisible, handlePlayerActivity]);
 
@@ -426,44 +460,138 @@ export function VideoPlayer({
   }, [togglePlayPause]);
 
   const toggleMute = useCallback(() => {
-    const video = videoRef.current;
-    const nextMuted = !isMuted;
-    setIsMuted(nextMuted);
-    if (video) {
-      video.muted = nextMuted;
-    }
-  }, [isMuted]);
+    const next = togglePlayerMute(videoRef.current, isMuted, volume, lastAudibleVolumeRef.current);
+    setIsMuted(next.muted);
+    setVolume(next.volume);
+  }, [isMuted, volume]);
 
-  const handleVolumeChange = (nextVal: number) => {
-    setVolume(nextVal);
-    if (nextVal > 0 && isMuted) setIsMuted(false);
-    if (nextVal === 0 && !isMuted) setIsMuted(true);
-    if (videoRef.current) {
-      videoRef.current.volume = nextVal;
-      videoRef.current.muted = nextVal === 0;
+  const handleVolumeChange = useCallback((nextVal: number) => {
+    const video = videoRef.current;
+    if (!video) return false;
+    try {
+      video.volume = Math.max(0, Math.min(1, nextVal));
+      if (Math.abs(video.volume - nextVal) > 0.01) return false;
+      video.muted = nextVal === 0;
+      if (video.volume > 0) lastAudibleVolumeRef.current = video.volume;
+      setVolume(video.volume);
+      setIsMuted(video.muted);
+      return true;
+    } catch {
+      // Some mobile browsers reserve volume control for hardware buttons.
+      return false;
+    }
+  }, []);
+
+  const showGestureFeedback = (message: string) => {
+    setGestureFeedback(message);
+    window.clearTimeout(gestureTimerRef.current);
+    gestureTimerRef.current = window.setTimeout(() => setGestureFeedback(null), 1000);
+  };
+
+  const startGesture = (event: ReactPointerEvent<HTMLVideoElement>) => {
+    if (!isFullscreen || phase !== "playing" || event.pointerType !== "touch" || !event.isPrimary) {
+      return;
+    }
+    const bounds = event.currentTarget.getBoundingClientRect();
+    const rotated = window.matchMedia("(pointer: coarse) and (orientation: portrait)").matches;
+    const start = playerGesturePoint(event.clientX, event.clientY, bounds, rotated);
+    const kind = start.x < 0.5 ? "brightness" : "volume";
+    gestureRef.current = {
+      id: event.pointerId,
+      bounds,
+      rotated,
+      start,
+      kind,
+      level: kind === "brightness" ? brightness : isMuted ? 0 : volume,
+      active: false,
+    };
+  };
+
+  const moveGesture = (event: ReactPointerEvent<HTMLVideoElement>) => {
+    const gesture = gestureRef.current;
+    if (!gesture || event.pointerId !== gesture.id) return;
+    const { bounds, rotated, start, kind } = gesture;
+    const point = playerGesturePoint(event.clientX, event.clientY, bounds, rotated);
+    const dx = Math.abs(point.x - start.x) * (rotated ? bounds.height : bounds.width);
+    const dy = Math.abs(point.y - start.y) * (rotated ? bounds.width : bounds.height);
+
+    if (!gesture.active) {
+      if (Math.max(dx, dy) < 12) return;
+      suppressClickRef.current = true;
+      if (dx >= dy) {
+        gestureRef.current = null;
+        return;
+      }
+      gesture.active = true;
+    }
+
+    const level = playerGestureLevel(gesture.level, start.y, point.y);
+    if (kind === "brightness") {
+      setBrightness(level);
+      showGestureFeedback(`Video brightness ${Math.round(level * 100)}%`);
+    } else if (handleVolumeChange(level)) {
+      showGestureFeedback(`Volume ${Math.round(level * 100)}%`);
+    } else {
+      showGestureFeedback("Use your device volume buttons");
     }
   };
 
+  const endGesture = (event: ReactPointerEvent<HTMLVideoElement>) => {
+    if (gestureRef.current?.id === event.pointerId) gestureRef.current = null;
+  };
+
+  const releaseOrientation = useCallback(() => {
+    if (!orientationLockedRef.current) return;
+    orientationLockedRef.current = false;
+    screen.orientation?.unlock?.();
+  }, []);
+
   const toggleFullscreen = useCallback(async () => {
     const el = containerRef.current;
-    if (!el) return;
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen?.();
-        return;
-      }
-      if (el.requestFullscreen) {
-        await el.requestFullscreen();
-        return;
-      }
-      // iPhone Safari only offers fullscreen for the video element itself.
-      const video = videoRef.current as
-        (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
-      video?.webkitEnterFullscreen?.();
-    } catch {
-      // The browser or an embedding frame can refuse fullscreen; playback continues.
+    if (!el || fullscreenPendingRef.current) return;
+
+    if (fullscreenMode === "fallback") {
+      setFullscreenMode(null);
+      return;
     }
-  }, []);
+
+    fullscreenPendingRef.current = true;
+    try {
+      if (document.fullscreenElement === el) {
+        await document.exitFullscreen();
+        return;
+      }
+
+      if (!document.fullscreenEnabled || !el.requestFullscreen) {
+        setFullscreenMode("fallback");
+        return;
+      }
+      try {
+        await el.requestFullscreen();
+      } catch {
+        setFullscreenMode("fallback");
+        return;
+      }
+      if (document.fullscreenElement !== el) return;
+      setFullscreenMode("native");
+
+      const orientation: LockableOrientation | undefined = screen.orientation;
+      if (isTouchLayout() && orientation?.lock) {
+        // The surface rotates itself in portrait if the browser denies locking.
+        void orientation
+          .lock("landscape")
+          .then(() => {
+            orientationLockedRef.current = true;
+            if (document.fullscreenElement !== el) releaseOrientation();
+          })
+          .catch(() => {});
+      }
+    } catch {
+      // A rejected exit leaves the browser's fullscreen state unchanged.
+    } finally {
+      fullscreenPendingRef.current = false;
+    }
+  }, [fullscreenMode, releaseOrientation]);
 
   const togglePiP = async () => {
     const video = videoRef.current;
@@ -480,53 +608,126 @@ export function VideoPlayer({
   };
 
   useEffect(() => {
+    const el = containerRef.current;
     const onFsChange = () => {
-      setIsFullscreen(Boolean(document.fullscreenElement));
+      if (el && document.fullscreenElement === el) {
+        setFullscreenMode("native");
+      } else {
+        setFullscreenMode((mode) => (mode === "native" ? null : mode));
+        releaseOrientation();
+      }
     };
-    const onWebkitBegin = () => setIsFullscreen(true);
-    const onWebkitEnd = () => setIsFullscreen(false);
-    const video = videoRef.current;
-
     document.addEventListener("fullscreenchange", onFsChange);
-    video?.addEventListener("webkitbeginfullscreen", onWebkitBegin);
-    video?.addEventListener("webkitendfullscreen", onWebkitEnd);
-
     return () => {
       document.removeEventListener("fullscreenchange", onFsChange);
-      video?.removeEventListener("webkitbeginfullscreen", onWebkitBegin);
-      video?.removeEventListener("webkitendfullscreen", onWebkitEnd);
+      releaseOrientation();
+      window.clearTimeout(gestureTimerRef.current);
     };
-  }, []);
+  }, [releaseOrientation]);
+
+  useEffect(() => {
+    if (fullscreenMode !== "fallback") return;
+    const previousFocus = document.activeElement;
+    fullscreenButtonRef.current?.focus({ preventScroll: true });
+    const trapTab = (event: KeyboardEvent) => {
+      if (event.key !== "Tab") return;
+      const items = Array.from(
+        containerRef.current?.querySelectorAll<HTMLElement>(
+          "button:not(:disabled), input:not(:disabled)"
+        ) ?? []
+      ).filter((item) => item.getClientRects().length > 0);
+      const activeIndex = items.findIndex((item) => item === document.activeElement);
+      if (
+        activeIndex === -1 ||
+        (event.shiftKey ? activeIndex === 0 : activeIndex === items.length - 1)
+      ) {
+        event.preventDefault();
+        (event.shiftKey ? items.at(-1) : items[0])?.focus();
+      }
+    };
+    document.addEventListener("keydown", trapTab);
+    return () => {
+      document.removeEventListener("keydown", trapTab);
+      if (previousFocus instanceof HTMLElement) previousFocus.focus({ preventScroll: true });
+    };
+  }, [fullscreenMode]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null;
-      if (
-        target &&
-        (["INPUT", "TEXTAREA", "SELECT", "BUTTON"].includes(target.tagName) ||
-          target.isContentEditable)
-      ) {
-        return;
-      }
+      // Dismiss the open control first; Escape should not also exit fullscreen.
+      if (e.key === "Escape" && (showQualityMenu || showVolumeMenu || showStreamMenu)) return;
+      const target = e.target instanceof HTMLElement ? e.target : null;
+      const inPlayer = Boolean(target && containerRef.current?.contains(target));
+      const action = playerShortcut(e.key, {
+        inPlayer,
+        editable: Boolean(
+          target &&
+          (["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName) || target.isContentEditable)
+        ),
+        menu: Boolean(target?.closest('[role="menu"]') || (inPlayer && showQualityMenu)),
+        button: Boolean(target?.closest("button")),
+        link: Boolean(target?.closest("a")),
+        otherDialog: Boolean(target?.closest('[role="dialog"], dialog') && !inPlayer),
+        fallbackFullscreen: fullscreenMode === "fallback",
+        modified: e.defaultPrevented || e.ctrlKey || e.altKey || e.metaKey || e.isComposing,
+        repeat: e.repeat,
+      });
+      if (!action) return;
+      e.preventDefault();
+      handlePlayerActivity();
 
-      if (e.key === " " || e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        handlePlayerActivity();
-        togglePlayPause();
-      } else if (e.key.toLowerCase() === "m") {
-        handlePlayerActivity();
-        toggleMute();
-      } else if (e.key.toLowerCase() === "f") {
-        handlePlayerActivity();
-        void toggleFullscreen();
-      } else if (e.key.toLowerCase() === "t") {
-        handlePlayerActivity();
-        onToggleTheater();
+      switch (action) {
+        case "exit":
+        case "fullscreen":
+          void toggleFullscreen();
+          break;
+        case "play":
+          togglePlayPause();
+          break;
+        case "mute":
+          toggleMute();
+          break;
+        case "theater":
+          onToggleTheater();
+          break;
+        case "previous":
+          onPrevChannel();
+          break;
+        case "next":
+          onNextChannel();
+          break;
+        case "volumeUp":
+        case "volumeDown": {
+          const change = action === "volumeUp" ? 0.1 : -0.1;
+          const next =
+            Math.round(Math.max(0, Math.min(1, (isMuted ? 0 : volume) + change)) * 100) / 100;
+          if (handleVolumeChange(next)) {
+            showGestureFeedback(`Volume ${Math.round(next * 100)}%`);
+          } else {
+            showGestureFeedback("Use your device volume buttons");
+          }
+          break;
+        }
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [togglePlayPause, toggleMute, toggleFullscreen, onToggleTheater, handlePlayerActivity]);
+  }, [
+    togglePlayPause,
+    toggleMute,
+    toggleFullscreen,
+    onToggleTheater,
+    handlePlayerActivity,
+    fullscreenMode,
+    handleVolumeChange,
+    isMuted,
+    volume,
+    onPrevChannel,
+    onNextChannel,
+    showQualityMenu,
+    showVolumeMenu,
+    showStreamMenu,
+  ]);
 
   // Scrolling collapses the description bar, so an open source menu closes
   // with it instead of floating over the channel grid.
@@ -555,6 +756,25 @@ export function VideoPlayer({
       document.removeEventListener("keydown", onKey);
     };
   }, [showStreamMenu]);
+
+  // Keep the touch volume slider open while adjusting it and close it on dismissal.
+  useEffect(() => {
+    if (!showVolumeMenu) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (!(event.target instanceof Element) || !event.target.closest("[data-volume-wrap]")) {
+        setShowVolumeMenu(false);
+      }
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setShowVolumeMenu(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [showVolumeMenu]);
 
   // Close the quality menu on outside click, Escape, or a page scroll.
   useEffect(() => {
@@ -659,10 +879,7 @@ export function VideoPlayer({
     proxyMode === "proxy" ? "Proxy On" : proxyMode === "direct" ? "Proxy Off" : "Proxy Auto";
 
   return (
-    <motion.section
-      initial={{ opacity: 0.85, y: 4 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+    <section
       className={`${styles.playerSection} ${theaterMode ? styles.sectionTheater : ""} ${
         pinned ? styles.sectionPinned : ""
       }`}
@@ -674,160 +891,216 @@ export function VideoPlayer({
           !controlsVisible && phase === "playing" ? styles.cursorHidden : ""
         }`}
         data-testid="video-player-stage"
+        tabIndex={0}
+        role="group"
+        aria-label="Video player. Use arrow keys to change channel or volume."
+        data-expanded={fullscreenMode ?? undefined}
         data-phase={phase}
         data-proxy={useProxy ? "on" : "off"}
-        onPointerMove={handlePlayerActivity}
-        onPointerDown={handlePointerDown}
       >
-        <video
-          ref={videoRef}
-          className={styles.video}
-          playsInline
-          onClick={handleVideoClick}
-          aria-label={`Playing ${channel.name}`}
-        />
+        <div
+          className={styles.surface}
+          role={fullscreenMode === "fallback" ? "dialog" : undefined}
+          aria-modal={fullscreenMode === "fallback" ? true : undefined}
+          aria-label={fullscreenMode === "fallback" ? "Fullscreen video player" : undefined}
+          onPointerMove={(event) => {
+            if (event.pointerType !== "touch") handlePlayerActivity();
+          }}
+          onPointerDownCapture={handlePointerDown}
+          onFocus={handlePlayerActivity}
+        >
+          <video
+            ref={videoRef}
+            className={`${styles.video} ${isFullscreen && fillVideo ? styles.videoFill : ""}`}
+            style={
+              brightness === 1 ? undefined : { filter: `brightness(${0.2 + brightness * 0.8})` }
+            }
+            onPointerDown={startGesture}
+            onPointerMove={moveGesture}
+            onPointerUp={endGesture}
+            onPointerCancel={endGesture}
+            onLostPointerCapture={endGesture}
+            playsInline
+            onPlay={() => setIsPlaying(true)}
+            onPause={() => setIsPlaying(false)}
+            onClick={handleVideoClick}
+            aria-label={`Playing ${channel.name}`}
+          />
 
-        {phase !== "playing" && (
-          <div className={styles.stateOverlay}>
-            <Image
-              src="/images/broadcast_standby_backdrop.jpg"
-              alt="Broadcast studio standby"
-              fill
-              sizes="(max-width: 960px) 100vw, 70vw"
-              priority
-              referrerPolicy="no-referrer"
-              className={styles.backdropImg}
-            />
-            <div className={styles.backdropScrim} />
-
-            <div
-              className={`${styles.stateCard} ${phase === "offline" ? styles.stateCardOffline : ""}`}
-            >
-              {phase !== "offline" && (
-                <>
-                  <ChannelIcon
-                    callsign={channel.callsign}
-                    name={channel.name}
-                    brandColors={channel.brandColors}
-                    logo={channel.logo}
-                    category={channel.category}
-                    size="lg"
-                    statusDot={healthStatus}
-                  />
-                  <h2 className={styles.stateTitle}>{channel.name}</h2>
-
-                  <div className={styles.stateMeta}>
-                    <span>{channel.category}</span>
-                    <span className={styles.metaDivider} aria-hidden="true" />
-                    <span>{channel.country}</span>
-                    <span className={styles.metaDivider} aria-hidden="true" />
-                    <span>{channel.quality}</span>
-                  </div>
-                </>
-              )}
+          {phase !== "playing" && (
+            <div className={styles.stateOverlay}>
+              <Image
+                src="/images/broadcast_standby_backdrop.jpg"
+                alt="Broadcast studio standby"
+                fill
+                sizes="(max-width: 960px) 100vw, 70vw"
+                priority
+                referrerPolicy="no-referrer"
+                className={styles.backdropImg}
+              />
+              <div className={styles.backdropScrim} />
 
               <div
-                className={`${styles.stateStatus} ${phase === "offline" ? styles.stateStatusOffline : ""}`}
-                role="status"
-                aria-live="polite"
+                className={`${styles.stateCard} ${phase === "offline" ? styles.stateCardOffline : ""}`}
               >
                 {phase !== "offline" && (
-                  <RefreshCw size={16} className={styles.spinIcon} aria-hidden="true" />
+                  <>
+                    <ChannelIcon
+                      callsign={channel.callsign}
+                      name={channel.name}
+                      brandColors={channel.brandColors}
+                      logo={channel.logo}
+                      category={channel.category}
+                      size="lg"
+                      statusDot={healthStatus}
+                    />
+                    <h2 className={styles.stateTitle}>{channel.name}</h2>
+
+                    <div className={styles.stateMeta}>
+                      <span>{channel.category}</span>
+                      <span className={styles.metaDivider} aria-hidden="true" />
+                      <span>{channel.country}</span>
+                      <span className={styles.metaDivider} aria-hidden="true" />
+                      <span>{channel.quality}</span>
+                    </div>
+                  </>
                 )}
-                <span>{phase === "offline" ? offlineMessage : statusMessage}</span>
+
+                <div
+                  className={`${styles.stateStatus} ${phase === "offline" ? styles.stateStatusOffline : ""}`}
+                  role="status"
+                  aria-live="polite"
+                >
+                  {phase !== "offline" && (
+                    <RefreshCw size={16} className={styles.spinIcon} aria-hidden="true" />
+                  )}
+                  <span>{phase === "offline" ? offlineMessage : statusMessage}</span>
+                </div>
               </div>
             </div>
-          </div>
-        )}
+          )}
 
-        {phase === "playing" || phase === "failover" ? (
-          <div className={`${styles.osdTop} ${!controlsVisible ? styles.osdHidden : ""}`}>
-            <div className={styles.osdChannel}>
-              <span
-                className={`${styles.liveBadge} ${
-                  phase === "failover" ? styles.liveBadgeWarn : ""
-                }`}
-              >
-                <span className={styles.liveDot} aria-hidden="true" />
-                {phase === "playing" ? "LIVE" : "SWITCHING"}
-              </span>
-              <span className={styles.osdName}>{channel.name}</span>
-              <span className={styles.osdDivider} aria-hidden="true">
-                ·
-              </span>
-              <span className={styles.osdMeta}>{activeStream?.quality ?? channel.quality}</span>
-            </div>
-            {phase === "failover" && (
-              <div className={styles.failoverNotice} role="status">
-                {statusMessage}
+          {phase === "playing" || phase === "failover" ? (
+            <div className={`${styles.osdTop} ${!controlsVisible ? styles.osdHidden : ""}`}>
+              <div className={styles.osdChannel}>
+                <span
+                  className={`${styles.liveBadge} ${
+                    phase === "failover" ? styles.liveBadgeWarn : ""
+                  }`}
+                >
+                  <span className={styles.liveDot} aria-hidden="true" />
+                  {phase === "playing" ? "LIVE" : "SWITCHING"}
+                </span>
+                <span className={styles.osdName}>{channel.name}</span>
+                <span className={styles.osdDivider} aria-hidden="true">
+                  ·
+                </span>
+                <span className={styles.osdMeta}>{activeStream?.quality ?? channel.quality}</span>
               </div>
-            )}
-          </div>
-        ) : null}
+              {phase === "failover" && (
+                <div className={styles.failoverNotice} role="status">
+                  {statusMessage}
+                </div>
+              )}
+            </div>
+          ) : null}
 
-        {phase === "playing" && (
+          {gestureFeedback && (
+            <div className={styles.gestureFeedback} role="status">
+              {gestureFeedback}
+            </div>
+          )}
+
           <div className={`${styles.controls} ${!controlsVisible ? styles.controlsHidden : ""}`}>
-            <div className={styles.controlsLeft}>
-              <button
-                type="button"
-                onClick={togglePlayPause}
-                className={styles.iconBtn}
-                aria-label={isPlaying ? "Pause stream" : "Play stream"}
-              >
-                {isPlaying ? <Pause size={18} /> : <Play size={18} />}
-              </button>
-
-              <button
-                type="button"
-                onClick={onPrevChannel}
-                className={styles.iconBtn}
-                aria-label="Previous channel"
-              >
-                <ChevronLeft size={18} />
-              </button>
-
-              <button
-                type="button"
-                onClick={onNextChannel}
-                className={styles.iconBtn}
-                aria-label="Next channel"
-              >
-                <ChevronRight size={18} />
-              </button>
-
-              <div className={styles.volumeGroup}>
+            {phase === "playing" ? (
+              <div className={styles.controlsLeft}>
                 <button
                   type="button"
-                  onClick={toggleMute}
+                  onClick={togglePlayPause}
                   className={styles.iconBtn}
-                  aria-label={isMuted ? "Unmute" : "Mute"}
+                  aria-label={isPlaying ? "Pause stream" : "Play stream"}
                 >
-                  {isMuted || volume === 0 ? <VolumeX size={18} /> : <Volume2 size={18} />}
+                  {isPlaying ? <Pause size={18} /> : <Play size={18} />}
                 </button>
-                <input
-                  type="range"
-                  min={0}
-                  max={1}
-                  step={0.05}
-                  value={isMuted ? 0 : volume}
-                  onChange={(e) => handleVolumeChange(parseFloat(e.target.value))}
-                  className={styles.volumeSlider}
-                  aria-label="Volume"
-                />
-              </div>
 
-              <span className={styles.liveLabel}>
-                {phase === "playing" ? "LIVE" : phase === "failover" ? "SWITCHING" : "STANDBY"}
-              </span>
-            </div>
+                <button
+                  type="button"
+                  onClick={onPrevChannel}
+                  className={styles.iconBtn}
+                  aria-label="Previous channel"
+                >
+                  <ChevronLeft size={18} />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onNextChannel}
+                  className={styles.iconBtn}
+                  aria-label="Next channel"
+                >
+                  <ChevronRight size={18} />
+                </button>
+
+                <div className={styles.volumeGroup} data-volume-wrap>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      toggleMute();
+                      if (
+                        volumeSliderRef.current &&
+                        window.getComputedStyle(volumeSliderRef.current).display === "none"
+                      ) {
+                        setShowVolumeMenu(true);
+                      }
+                    }}
+                    className={styles.iconBtn}
+                    aria-label={isMuted ? "Unmute" : "Mute"}
+                    aria-expanded={showVolumeMenu || undefined}
+                    title="Mute or unmute; adjust volume with the slider"
+                  >
+                    {isMuted || volume === 0 ? <VolumeX size={18} /> : <Volume2 size={18} />}
+                  </button>
+                  {showVolumeMenu && (
+                    <label className={styles.volumePopover}>
+                      <span>Volume</span>
+                      <input
+                        type="range"
+                        min={0}
+                        max={1}
+                        step={0.05}
+                        value={isMuted ? 0 : volume}
+                        onChange={(e) => {
+                          if (!handleVolumeChange(parseFloat(e.target.value))) {
+                            showGestureFeedback("Use your device volume buttons");
+                          }
+                        }}
+                      />
+                    </label>
+                  )}
+                  <input
+                    type="range"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={isMuted ? 0 : volume}
+                    onChange={(e) => handleVolumeChange(parseFloat(e.target.value))}
+                    className={styles.volumeSlider}
+                    ref={volumeSliderRef}
+                    aria-label="Volume"
+                  />
+                </div>
+              </div>
+            ) : (
+              <div />
+            )}
 
             <div className={styles.controlsRight}>
-              {qualityLevels.length > 0 && (
+              {phase === "playing" && qualityLevels.length > 0 && (
                 <div className={styles.qualityWrap} data-quality-wrap>
                   <button
                     type="button"
                     onClick={() => setShowQualityMenu((v) => !v)}
-                    className={styles.textBtn}
+                    className={`${styles.textBtn} ${styles.qualityBtn}`}
                     aria-haspopup="menu"
                     aria-expanded={showQualityMenu}
                     aria-label="Select video resolution"
@@ -842,14 +1115,16 @@ export function VideoPlayer({
                 </div>
               )}
 
-              <button
-                type="button"
-                onClick={togglePiP}
-                className={styles.iconBtn}
-                aria-label="Picture in Picture"
-              >
-                <PictureInPicture2 size={17} />
-              </button>
+              {phase === "playing" && (
+                <button
+                  type="button"
+                  onClick={togglePiP}
+                  className={`${styles.iconBtn} ${styles.pipBtn}`}
+                  aria-label="Picture in Picture"
+                >
+                  <PictureInPicture2 size={17} />
+                </button>
+              )}
 
               <button
                 type="button"
@@ -860,9 +1135,22 @@ export function VideoPlayer({
                 <RectangleHorizontal size={18} />
               </button>
 
+              {isFullscreen && (
+                <button
+                  type="button"
+                  className={styles.textBtn}
+                  aria-label="Fill screen by cropping video"
+                  aria-pressed={fillVideo}
+                  onClick={() => setFillVideo((value) => !value)}
+                >
+                  {fillVideo ? "Fill" : "Fit"}
+                </button>
+              )}
+
               <button
                 type="button"
                 onClick={toggleFullscreen}
+                ref={fullscreenButtonRef}
                 className={styles.iconBtn}
                 aria-label={isFullscreen ? "Exit fullscreen" : "Fullscreen"}
               >
@@ -870,36 +1158,36 @@ export function VideoPlayer({
               </button>
             </div>
           </div>
-        )}
 
-        {showQualityMenu && qualityLevels.length > 0 && (
-          <div
-            className={styles.qualityMenu}
-            role="menu"
-            aria-label="Video resolution"
-            data-quality-wrap
-          >
-            <button
-              type="button"
-              role="menuitem"
-              onClick={() => handleSelectQuality(-1)}
-              className={`${styles.qualityOption} ${selectedLevel === -1 ? styles.qualityActive : ""}`}
+          {showQualityMenu && qualityLevels.length > 0 && (
+            <div
+              className={styles.qualityMenu}
+              role="menu"
+              aria-label="Video resolution"
+              data-quality-wrap
             >
-              Auto
-            </button>
-            {qualityLevels.map((lvl) => (
               <button
-                key={lvl.index}
                 type="button"
                 role="menuitem"
-                onClick={() => handleSelectQuality(lvl.index)}
-                className={`${styles.qualityOption} ${selectedLevel === lvl.index ? styles.qualityActive : ""}`}
+                onClick={() => handleSelectQuality(-1)}
+                className={`${styles.qualityOption} ${selectedLevel === -1 ? styles.qualityActive : ""}`}
               >
-                {lvl.label}
+                Auto
               </button>
-            ))}
-          </div>
-        )}
+              {qualityLevels.map((lvl) => (
+                <button
+                  key={lvl.index}
+                  type="button"
+                  role="menuitem"
+                  onClick={() => handleSelectQuality(lvl.index)}
+                  className={`${styles.qualityOption} ${selectedLevel === lvl.index ? styles.qualityActive : ""}`}
+                >
+                  {lvl.label}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
 
       <div className={`${styles.metaBar} ${pinned ? styles.metaBarCompact : ""}`}>
@@ -925,7 +1213,10 @@ export function VideoPlayer({
           </div>
         </div>
 
-        <div className={styles.streamControls} ref={streamMenuRef}>
+        <div
+          className={`${styles.streamControls} ${pinned ? styles.streamControlsCompact : ""}`}
+          ref={streamMenuRef}
+        >
           <div className={styles.streamGroup}>
             <button
               type="button"
@@ -975,13 +1266,13 @@ export function VideoPlayer({
             )}
           </div>
 
-          <div className={styles.quickActions}>
+          <div className={`${styles.quickActions} ${pinned ? styles.quickActionsCompact : ""}`}>
             <button
               type="button"
               onClick={handleCycleProxyMode}
               className={`${styles.actionBtn} ${useProxy ? styles.actionBtnProxy : ""}`}
               data-testid="proxy-mode-toggle"
-              aria-label="Switch proxy mode"
+              aria-label={`Switch proxy mode, currently ${proxyStateLabel}`}
               title="Switch between Auto proxy failover, forced KiraProxy relay, or direct stream"
             >
               <Shield size={14} aria-hidden="true" />
@@ -1006,6 +1297,6 @@ export function VideoPlayer({
           </div>
         </div>
       </div>
-    </motion.section>
+    </section>
   );
 }

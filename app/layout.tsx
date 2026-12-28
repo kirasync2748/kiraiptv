@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import { JetBrains_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import { ServiceWorkerRegistrar } from "@/components/ServiceWorkerRegistrar";
+import { pageMetadata } from "@/lib/site-metadata";
 import "./styles/globals.scss";
 
 const outfit = Outfit({
@@ -22,48 +23,30 @@ const jetbrains = JetBrains_Mono({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-mono",
+  preload: false,
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://kiraiptv.vercel.app";
+const homeTitle = "KiraIPTV — Live TV, Sports & International Channels";
+const homeDescription =
+  "Browse and watch live TV channels from Bangladesh, India, and around the world. Switch between available sources and download the master M3U playlist.";
 
-export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: {
-    default: "KiraIPTV — Live Bangladeshi, Indian, Kids Anime, Drama & Sports Streaming",
-    template: "%s · KiraIPTV",
-  },
-  description:
-    "Watch Bangladeshi 1080p/720p TV, Indian Zee & Star networks, West Bengal channels, Kids cartoons & anime, Pakistani & Turkish dramas, and live sports with KiraProxy relay and multi-link failover.",
-  applicationName: "KiraIPTV",
-  manifest: "/manifest.webmanifest",
-  appleWebApp: {
-    capable: true,
-    title: "KiraIPTV",
-    statusBarStyle: "black-translucent",
-  },
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    title: "KiraIPTV — Live HD Television & Multi-Source Streaming",
-    description:
-      "Anonymous, zero-login live IPTV player featuring Bangladeshi 1080p/720p streams, Indian networks, Kids cartoon & anime, dramas, and sports with KiraProxy relay.",
-    type: "website",
-    siteName: "KiraIPTV",
-    url: "/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "KiraIPTV — Live HD Television & Multi-Source Streaming",
-    description:
-      "Stream Bangladeshi 1080p/720p TV, Kids cartoon & anime, Star Sports, Zee & Star networks, and global news with instant KiraProxy failover.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    ...(await pageMetadata("/", homeTitle, homeDescription)),
+    title: {
+      default: homeTitle,
+      template: "%s · KiraIPTV",
+    },
+    applicationName: "KiraIPTV",
+    manifest: "/manifest.webmanifest",
+    appleWebApp: {
+      capable: true,
+      title: "KiraIPTV",
+      statusBarStyle: "black-translucent",
+    },
+  };
+}
 
 export const viewport: Viewport = {
   width: "device-width",

@@ -42,7 +42,7 @@ export function Header({ onSelectHome, activeUsers }: HeaderProps) {
               className={styles.viewerCount}
               data-testid="active-users-count"
               aria-live="polite"
-              title="Real-time anonymous active viewers"
+              title="Approximate active viewers on this server"
             >
               <span className={styles.livePulse} aria-hidden="true" />
               <Users size={13} aria-hidden="true" />

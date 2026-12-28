@@ -19,9 +19,9 @@ export default function RouteError({ error, reset }: ErrorBoundaryProps) {
       <Header />
       <StatusPage
         code="500"
-        label="Playback Interrupted"
-        title="Something went wrong loading this view"
-        description="A temporary rendering or stream catalog error interrupted playback. Retry below or return to the main live broadcast guide."
+        label="Page Unavailable"
+        title="Something went wrong loading this page"
+        description="Try again, or return to Live TV and continue browsing."
         variant="error"
         onRetry={reset}
       />

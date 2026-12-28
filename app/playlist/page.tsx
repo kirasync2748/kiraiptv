@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import { ArrowLeft, Clock3, Globe2, ListVideo, Radio, Tv } from "lucide-react";
 import { Footer } from "@/components/Footer";
@@ -8,14 +8,13 @@ import { loadPlaylistStats } from "@/lib/channels-server";
 import { PLAYLIST_FILE_NAME, PLAYLIST_NAME, PLAYLIST_RAW_URL } from "@/lib/site-links";
 import styles from "@/app/styles/pages/PlaylistPage.module.scss";
 
-export const metadata: Metadata = {
-  title: "Master Playlist — M3U Copy & Download",
-  description:
-    "Copy or download the KiraIPTV master M3U playlist: every curated channel and its mirrors in one file for VLC, TiviMate, IPTV Smarters and other players.",
-  alternates: {
-    canonical: "/playlist",
-  },
-};
+export function generateMetadata() {
+  return pageMetadata(
+    "/playlist",
+    "Master Playlist — M3U Copy & Download",
+    "Copy or download the KiraIPTV master M3U playlist, with one source per channel for VLC, TiviMate, IPTV Smarters and other players."
+  );
+}
 
 const STEPS = [
   {
@@ -31,7 +30,7 @@ const STEPS = [
   {
     title: "Paste and play",
     detail:
-      "Drop the address in, let the player read the list, and every channel appears with its backup mirrors.",
+      "Paste the address or import the file. Each listed channel has one source in the playlist.",
   },
 ];
 
@@ -67,8 +66,8 @@ export default async function PlaylistPage() {
             {PLAYLIST_NAME}
           </h1>
           <p className={styles.heroLead}>
-            The whole catalogue in a single M3U file — every channel and its backup mirrors, ready
-            for VLC, TiviMate, IPTV Smarters or any player that accepts a playlist URL.
+            A single M3U file with one source per channel, ready for VLC, TiviMate, IPTV Smarters or
+            any player that accepts a playlist URL. The web player can try additional sources.
           </p>
 
           <div className={styles.chips}>
@@ -78,7 +77,7 @@ export default async function PlaylistPage() {
             </span>
             <span className={styles.chip}>
               <Radio size={13} aria-hidden="true" />
-              {stats.totalStreams} mirrors
+              {stats.totalStreams} catalogue sources
             </span>
             <span className={styles.chip}>
               <Globe2 size={13} aria-hidden="true" />
@@ -98,7 +97,10 @@ export default async function PlaylistPage() {
             </span>
             <div>
               <h2 id="playlist-link-title">Direct M3U link</h2>
-              <p>This address always serves the latest published playlist.</p>
+              <p>
+                This link points to the original project’s playlist. Counts above reflect the newest
+                available catalogue snapshot and may differ from the file.
+              </p>
             </div>
           </div>
 
@@ -123,9 +125,10 @@ export default async function PlaylistPage() {
         </section>
 
         <p className={styles.note}>
-          The collector rebuilds this playlist after every channel refresh, so re-importing the link
-          keeps your player current. Every channel, logo and stream link belongs to its respective
-          public source — read the <Link href="/about">full disclaimer</Link>.
+          Re-import the link to pick up the original project’s latest published playlist. External
+          players receive one source per channel; automatic mirror switching is a web player
+          feature. Channel names, logos and stream links belong to their respective sources — read
+          the <Link href="/about">full disclaimer</Link>.
         </p>
 
         <div className={styles.footerActions}>

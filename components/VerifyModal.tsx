@@ -94,7 +94,7 @@ export function VerifyModal({
               Live Stream Verifier
             </h2>
             <p className={styles.subtitle} id="verify-modal-description">
-              Checking HLS manifests across {channels.length} channels with KiraProxy auto-routing.
+              The server checks sources for {channels.length} channels until one responds.
             </p>
           </div>
           <button
@@ -117,11 +117,11 @@ export function VerifyModal({
             </span>
           </div>
           <div className={styles.statBox}>
-            <span className={styles.statLabel}>Direct Live</span>
+            <span className={styles.statLabel}>Responded</span>
             <span className={`${styles.statValue} ${styles.statOnline}`}>{counts.online}</span>
           </div>
           <div className={styles.statBox}>
-            <span className={styles.statLabel}>Proxy Ready</span>
+            <span className={styles.statLabel}>Proxy Suggested</span>
             <span className={`${styles.statValue} ${styles.statProxy}`}>{counts.proxy}</span>
           </div>
           <div className={styles.statBox}>

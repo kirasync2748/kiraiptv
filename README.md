@@ -25,32 +25,39 @@
   </a>
 </p>
 
-<p><strong>Live HD television in the browser — anonymous, zero-login, and built for flaky streams.</strong></p>
+<p><strong>Live television in your browser, with multiple sources and no account required.</strong></p>
 
 <p>
-  KiraIPTV indexes publicly available IPTV links and plays them in a single, fast player with
-  multi-mirror failover and an automatic proxy relay. The catalogue, its artwork and its health
-  data are refreshed by a scheduled collector, so the player always opens on working mirrors.
+  KiraIPTV brings publicly available IPTV links together in a browser player. It can try alternate
+  sources and use a relay when needed. Catalogue and health information reflect the most recent
+  published refresh; individual streams can become unavailable or be restricted by their providers.
 </p>
 
 </div>
 
 ## What it does
 
-- **One player, many mirrors.** Every channel keeps up to four stream sources. When the primary
-  link stalls, the player fails over to the next mirror automatically, and the proxy relay is
-  engaged only when a direct connection is blocked.
-- **Anonymous by design.** No accounts, no cookies for identity, no server-side sessions. Active
-  viewers are counted from an in-memory heartbeat.
+- **One player, many sources.** The web player can try alternate sources when a stream fails.
+  Auto mode may start through the relay for HTTP or recommended sources, or retry through it after
+  a direct failure.
+
+- **No account required.** A random tab identifier supports an approximate active-viewer count
+  kept in server instance memory. A deployment may also use analytics; stream providers receive
+  connection information when contacted.
+
 - **A curated catalogue.** Channels are grouped by country and shelf (news, drama, movies, music,
   kids & anime, sport), and reorderable by drag, long-press or arrow keys.
-- **Health you can see.** A verification pass probes every mirror and reports which channels are
-  fully online, partly online or offline.
+
+- **Health you can check.** The server checks sources until one responds for each channel. The
+  result is a snapshot and can differ from playback on your device.
+
 - **Local artwork.** Channel logos are stored once in `public/logos` and served from the app itself,
   so the grid never depends on a third-party image host at render time.
 - **Installable.** A web manifest, icons and a service worker give the player an app-like shell.
-- **Playlist export.** The footer links to `/playlist`, where the generated `master.m3u` can be
-  copied as a URL or downloaded for VLC, TiviMate and other IPTV players.
+
+- **Playlist export.** The footer links to `/playlist`, where the original project's published
+  `master.m3u` can be copied or downloaded. It contains one source per channel; the web player can
+  try additional sources.
 
 ## Stack
 
@@ -72,8 +79,9 @@ bun run build          # optimized build
 bun run start          # serve the built app
 ```
 
-Node 26 and Python 3.15 are the versions the project targets; `.nvmrc` and `.python-version`
-pin them for version managers.
+The version files select the project's target runtimes: Node 26 and Python 3.15. Site metadata,
+the sitemap and robots file use the request origin automatically. Set `NEXT_PUBLIC_SITE_URL` only
+when a deployment needs a single canonical origin across multiple domains.
 
 ## Deploy KiraIPTV
 
@@ -102,7 +110,9 @@ Deploy your own KiraIPTV instance with one click.
 > Cloudflare deployment uses OpenNext. Check deployment settings and build compatibility before deploying.
 
 > [!IMPORTANT]
-> Use `.github/workflows/update-channels2.yml` for automated catalogue updates. Keep `.github/workflows/update-channels.yml` disabled; it uses my private bot toolkit.
+> Both collector workflows currently use manual dispatch. Configure a schedule and repository write
+> permissions before enabling automated updates with `.github/workflows/update-channels2.yml`.
+> The other workflow requires a private bot toolkit and its associated secrets.
 
 ## Channel catalogue
 
@@ -150,10 +160,10 @@ in `public/logos/<channel-id>.<ext>`.
 python3 channels/check_links.py --workers 8 --timeout 7.0
 ```
 
-The checker probes every mirror in parallel, records its status and latency in the seed, and
-rewrites each channel's stream order so working links come first. `--dry-run` reports the result
-without touching any file. The verification pass inside the app uses the same endpoints for its
-health badges.
+The command-line checker probes mirrors concurrently, records status and latency, and ranks each
+channel's sources. `--dry-run` reports results without writing files. The website's separate
+server-side verifier checks sources until one responds per channel; neither check guarantees
+playback from a visitor's network.
 
 ### Tests
 
@@ -189,6 +199,6 @@ generated files.
 
 ## Disclaimer
 
-KiraIPTV only collects and organizes IPTV links that are already publicly available on the open web.
-It does not host, upload, stream, re-broadcast, control, or suggest any channel or media content. All
-channel names, logos and stream links belong to their respective owners.
+KiraIPTV indexes publicly available links to third-party streams. It does not host or control the
+channels; the optional relay fetches and forwards stream data. Channel names, logos and links belong
+to their respective owners.

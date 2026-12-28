@@ -22,18 +22,12 @@ export const ChannelCard = memo(function ChannelCard({
   isDropTarget = false,
   onSelect,
 }: ChannelCardProps) {
-  const totalMirrors = channel.streams.length;
-  const onlineMirrors = channel.streams.filter((stream) => stream.status === "online").length;
   const statusLabel =
     healthStatus === "offline"
-      ? "Offline — no mirror responds"
+      ? "No source is currently known to work"
       : healthStatus === "probe"
-        ? onlineMirrors > 0 && totalMirrors > 1
-          ? `Partly online — ${onlineMirrors} of ${totalMirrors} mirrors answer`
-          : "Partly online — one mirror answering"
-        : totalMirrors > 1
-          ? `Online — all ${totalMirrors} mirrors answer`
-          : "Online";
+        ? "Sources may need checking or a relay"
+        : "A source is marked available";
 
   return (
     <article

@@ -22,12 +22,12 @@ interface ChannelIconProps {
 const DEFAULT_LOGO = "/icon.svg";
 
 const STATUS_LABEL_MAP: Record<ChannelHealthStatus, string> = {
-  live: "Online — mirrors responding",
-  probe: "Partly online — not every mirror responds",
-  offline: "Offline — no mirror responds",
+  live: "A source is marked available",
+  probe: "Sources may need checking or a relay",
+  offline: "No source is currently known to work",
 };
 
-// Full bars = every source answers, one bar = a source is down, off = all down.
+// Status is based on saved health data or the latest verification result.
 const STATUS_ICON_MAP: Record<ChannelHealthStatus, typeof Wifi> = {
   live: Wifi,
   probe: WifiLow,

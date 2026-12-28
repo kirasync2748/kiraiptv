@@ -6,7 +6,7 @@
   // follows the budget instead of letterboxing a full-width strip, and on a
   // phone the width is simply the screen. Theater and pinned modes change the
   // budget only.
-  --stage-max-height: 70vh;
+  --stage-max-height: 70svh;
   width: min(100%, calc(var(--stage-max-height) * 16 / 9));
   margin-inline: auto;
   display: flex;
@@ -20,14 +20,22 @@
 }
 
 .sectionTheater {
-  --stage-max-height: 80vh;
+  --stage-max-height: 80svh;
 }
 
 .sectionPinned {
-  --stage-max-height: 46vh;
+  --stage-max-height: 56svh;
 }
 
-.cursorHidden {
+// Short landscape windows have no pinned dock, so the player can use more space.
+@media (orientation: landscape) and (max-height: 500px) {
+  .playerSection {
+    --stage-max-height: 88svh;
+  }
+}
+
+.cursorHidden,
+.cursorHidden .video {
   cursor: none;
 }
 
@@ -44,6 +52,16 @@
     inset 0 0 0 1px rgba(255, 180, 200, 0.09),
     0 26px 70px -46px rgba(255, 77, 141, 0.55);
 
+  @include respond-max($bp-mobile) {
+    border-radius: $radius-md;
+  }
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  container-type: inline-size;
+
   // Live current running along the top of the stage.
   &::after {
     content: "";
@@ -59,31 +77,47 @@
     opacity: 0.65;
     pointer-events: none;
   }
-
-  @include respond-max($bp-mobile) {
-    border-radius: $radius-md;
-  }
 }
 
-// Fullscreen: the stage fills the screen edge to edge, and the video keeps its
-// own shape inside it (object-fit: contain), so no device shows a page-sized
-// frame with the picture letterboxed inside it.
-@mixin fullscreen-stage {
+.viewport:fullscreen {
   width: 100%;
   height: 100%;
   max-height: none;
   aspect-ratio: auto;
   border: 0;
   border-radius: 0;
-  background-color: #000;
+  background: #000;
 }
 
-.viewport:fullscreen {
-  @include fullscreen-stage;
+.viewport[data-expanded] .surface {
+  background: #000;
+
+  &::after {
+    display: none;
+  }
+
+  @media (pointer: coarse) and (orientation: portrait) {
+    // Keep the player landscape even where the browser denies orientation lock.
+    inset: 50% auto auto 50%;
+    width: 100dvh;
+    height: 100dvw;
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
 }
 
-.viewport:-webkit-full-screen {
-  @include fullscreen-stage;
+.viewport[data-expanded="fallback"] {
+  // Keep the original stage in the document so exiting preserves scroll position.
+  overflow: visible;
+
+  .surface {
+    position: fixed;
+  }
+}
+
+:global(html):has(.viewport[data-expanded="fallback"]),
+:global(body):has(.viewport[data-expanded="fallback"]) {
+  overflow: hidden;
+  overscroll-behavior: none;
 }
 
 .video {
@@ -92,6 +126,30 @@
   object-fit: contain;
   display: block;
   cursor: pointer;
+}
+
+.videoFill {
+  object-fit: cover;
+}
+
+.viewport[data-expanded] .video {
+  touch-action: none;
+}
+
+.gestureFeedback {
+  position: absolute;
+  z-index: 12;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px 16px;
+  max-width: 85%;
+  width: max-content;
+  border-radius: $radius-pill;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.8);
+  font-size: 0.85rem;
+  text-align: center;
+  pointer-events: none;
 }
 
 .stateOverlay {
@@ -417,7 +475,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 38px 14px 12px;
+  padding: 26px 14px 12px;
   background: linear-gradient(
     0deg,
     rgba(7, 4, 5, 0.95) 0%,
@@ -438,6 +496,12 @@
   opacity: 0;
   transform: translateY(10px);
   pointer-events: none;
+
+  &:has(:focus-visible) {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
 }
 
 .controlsLeft,
@@ -496,6 +560,7 @@
 }
 
 .volumeGroup {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -513,6 +578,33 @@
   }
 }
 
+.volumePopover {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-md;
+  background: rgba(21, 18, 17, 0.97);
+  color: $text-primary;
+  font-size: 0.75rem;
+  box-shadow: $shadow-lifted;
+
+  input {
+    width: 110px;
+    accent-color: $accent;
+  }
+}
+
+@media (pointer: coarse) {
+  .volumeGroup .volumeSlider {
+    display: none;
+  }
+}
+
 .volumeSlider {
   width: 74px;
   accent-color: $accent;
@@ -524,20 +616,69 @@
   }
 }
 
-.liveLabel {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-left: 8px;
-  font-family: $font-mono;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  color: $text-primary;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+// The sticky player can be much narrower than the browser window.
+@container (max-width: 560px) {
+  .controls {
+    gap: 4px;
+    padding-inline: 6px;
+  }
 
-  @include respond-max($bp-mobile) {
+  .controlsLeft,
+  .controlsRight {
+    gap: 0;
+  }
+
+  .volumeGroup .volumeSlider,
+  .theaterBtn {
     display: none;
+  }
+}
+
+@container (max-width: 390px) {
+  .qualityBtn span {
+    display: none;
+  }
+
+  .controlsRight .textBtn {
+    padding-inline: 7px;
+    gap: 3px;
+  }
+}
+
+@container (max-width: 299px) {
+  .controls {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .controlsLeft {
+    margin-inline-end: auto;
+  }
+}
+
+@media (pointer: coarse) {
+  .iconBtn {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.viewport[data-expanded] {
+  .controls {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+    padding-left: max(6px, env(safe-area-inset-left));
+    padding-right: max(6px, env(safe-area-inset-right));
+  }
+
+  .theaterBtn,
+  .pipBtn {
+    display: none;
+  }
+
+  .osdTop {
+    padding-top: max(10px, env(safe-area-inset-top));
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
   }
 }
 
@@ -650,6 +791,7 @@
 // Now-playing bar under the stage
 .metaBar {
   position: relative;
+  container-type: inline-size;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -721,7 +863,12 @@
 
   .streamControls {
     width: auto;
+    min-width: 0;
     flex: 0 0 auto;
+    flex-wrap: nowrap;
+  }
+
+  .quickActions {
     flex-wrap: nowrap;
   }
 
@@ -732,6 +879,22 @@
     .channelTitle {
       font-size: 0.78rem;
     }
+  }
+}
+
+// Compact action labels collapse to icons when there is not enough room.
+@container (max-width: 340px) {
+  .quickActionsCompact .actionBtn span {
+    display: none;
+  }
+
+  .quickActionsCompact .actionBtn {
+    min-width: 34px;
+    justify-content: center;
+  }
+
+  .streamControlsCompact .streamTrigger {
+    padding-inline: 8px;
   }
 }
 
@@ -823,6 +986,7 @@
 .quickActions {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 6px;
 }
 

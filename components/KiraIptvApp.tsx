@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import type {
   CSSProperties,
   KeyboardEvent as ReactKeyboardEvent,
@@ -15,10 +16,13 @@ import { ChannelCard } from "./ChannelCard";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { ResetOrderDialog } from "./ResetOrderDialog";
-import { VerifyModal } from "./VerifyModal";
 import { VideoPlayer } from "./VideoPlayer";
 import { InstallPrompt } from "./InstallPrompt";
 import styles from "@/app/styles/components/KiraIptvApp.module.scss";
+
+const VerifyModal = dynamic(() => import("./VerifyModal").then((module) => module.VerifyModal), {
+  ssr: false,
+});
 
 interface KiraIptvAppProps {
   initialCatalog: ChannelCatalog;
@@ -36,6 +40,7 @@ export function KiraIptvApp({ initialCatalog, initialChannelId }: KiraIptvAppPro
   const [playerNonce, setPlayerNonce] = useState(0);
   const [theaterMode, setTheaterMode] = useState(false);
 
+  const [hasOpenedVerify, setHasOpenedVerify] = useState(false);
   const [isVerifyModalOpen, setIsVerifyModalOpen] = useState(false);
   const [isResetOrderDialogOpen, setIsResetOrderDialogOpen] = useState(false);
   const [isVerifying, setIsVerifying] = useState(false);
@@ -124,13 +129,14 @@ export function KiraIptvApp({ initialCatalog, initialChannelId }: KiraIptvAppPro
   useEffect(() => {
     let frame = 0;
 
+    const shortLandscape = window.matchMedia("(orientation: landscape) and (max-height: 500px)");
     const update = () => {
       frame = 0;
-      const y = window.scrollY;
       const stage = stageRef.current;
 
       if (stage) {
-        const stuck = stage.getBoundingClientRect().top <= headerOffset + 1;
+        const stuck =
+          !shortLandscape.matches && stage.getBoundingClientRect().top <= headerOffset + 1;
         if (stuck !== isStuckRef.current) {
           isStuckRef.current = stuck;
           setIsStuck(stuck);
@@ -326,6 +332,7 @@ export function KiraIptvApp({ initialCatalog, initialChannelId }: KiraIptvAppPro
   }, [channels.length]);
 
   const handleOpenVerify = useCallback(() => {
+    setHasOpenedVerify(true);
     setIsVerifyModalOpen(true);
     if (Object.keys(verificationMap).length === 0 && !isVerifying) {
       void handleStartVerify();
@@ -554,7 +561,8 @@ export function KiraIptvApp({ initialCatalog, initialChannelId }: KiraIptvAppPro
                   )}
                 </div>
                 <p className={styles.directoryHint}>
-                  Tap a channel to switch instantly. Drag a card to reorder your lineup.
+                  Select a channel to switch. To reorder, drag a card or touch and hold before
+                  dragging.
                 </p>
               </div>
             </div>
@@ -602,18 +610,20 @@ export function KiraIptvApp({ initialCatalog, initialChannelId }: KiraIptvAppPro
 
         <InstallPrompt />
 
-        <VerifyModal
-          isOpen={isVerifyModalOpen}
-          onClose={() => setIsVerifyModalOpen(false)}
-          channels={channels}
-          results={verificationMap}
-          isRunning={isVerifying}
-          progress={verifyProgress}
-          onStartVerify={handleStartVerify}
-          onWatchChannel={(channel, forceProxy) => {
-            handleSelectChannel(channel, forceProxy);
-          }}
-        />
+        {hasOpenedVerify && (
+          <VerifyModal
+            isOpen={isVerifyModalOpen}
+            onClose={() => setIsVerifyModalOpen(false)}
+            channels={channels}
+            results={verificationMap}
+            isRunning={isVerifying}
+            progress={verifyProgress}
+            onStartVerify={handleStartVerify}
+            onWatchChannel={(channel, forceProxy) => {
+              handleSelectChannel(channel, forceProxy);
+            }}
+          />
+        )}
       </div>
     </MotionConfig>
   );

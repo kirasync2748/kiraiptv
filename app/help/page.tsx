@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -27,14 +27,13 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import styles from "@/app/styles/pages/HelpPage.module.scss";
 
-export const metadata: Metadata = {
-  title: "Help & Player Guide",
-  description:
-    "Learn how to use KiraIPTV: player controls, keyboard shortcuts, stream sources, proxy failover, channel reordering, and troubleshooting tips.",
-  alternates: {
-    canonical: "/help",
-  },
-};
+export function generateMetadata() {
+  return pageMetadata(
+    "/help",
+    "Help & Player Guide",
+    "Learn how to use KiraIPTV: player controls, keyboard shortcuts, stream sources, proxy failover, channel reordering, and troubleshooting tips."
+  );
+}
 
 const contents = [
   { id: "quick-start", label: "Quick start" },
@@ -57,14 +56,16 @@ const controls = [
   {
     icon: ChevronLeft,
     name: "Previous / Next channel",
-    detail: "Jumps to the channel before or after the one on air, in your current order.",
-    keys: [],
+    detail:
+      "Switches to the previous or next channel in your saved order. Focus the player to use the arrow keys.",
+    keys: ["←", "→"],
   },
   {
     icon: Volume2,
     name: "Volume",
-    detail: "Mute with the speaker button, or drag the wide volume slider beside it.",
-    keys: ["M"],
+    detail:
+      "Tap the speaker to mute or unmute. When the slider is hidden, tapping also opens it. You can focus the player and use the up and down arrows; some phones require their volume buttons.",
+    keys: ["M", "↑", "↓"],
   },
   {
     icon: List,
@@ -75,13 +76,15 @@ const controls = [
   {
     icon: Shield,
     name: "Proxy Auto / On / Off",
-    detail: "Cycles how the stream is fetched. Auto tries direct first, then the relay.",
+    detail:
+      "Cycles between Auto, Proxy On and Proxy Off. Auto chooses a route based on the source and may retry through the relay.",
     keys: [],
   },
   {
     icon: Settings2,
     name: "Quality",
-    detail: "Appears when a stream offers several resolutions. Auto adapts to your connection.",
+    detail:
+      "Appears when the player receives quality levels from a stream. Auto lets the player select a level.",
     keys: [],
   },
   {
@@ -93,19 +96,29 @@ const controls = [
   {
     icon: Maximize,
     name: "Fullscreen",
-    detail: "Fills the screen with the stream. Press the same button or Esc to leave.",
+    detail:
+      "Opens fullscreen when the browser allows it, with a page-filling fallback otherwise. On touch devices, the player tries to use landscape. Fit shows the whole picture; Fill crops the edges. Use the fullscreen button or Esc to leave.",
     keys: ["F"],
+  },
+  {
+    icon: Volume2,
+    name: "Fullscreen touch gestures",
+    detail:
+      "In fullscreen, swipe up or down on the left half to adjust the video image brightness, or on the right half to adjust volume. Brightness does not change the device setting. Some browsers require the device volume buttons.",
+    keys: [],
   },
   {
     icon: PictureInPicture2,
     name: "Picture in Picture",
-    detail: "Pops the stream into a floating window while you browse other tabs.",
+    detail:
+      "Opens the stream in a floating window when picture-in-picture is supported by the browser and device.",
     keys: [],
   },
   {
     icon: Copy,
     name: "Copy M3U8",
-    detail: "Copies the active stream link so you can open it in another player.",
+    detail:
+      "Copies the active source address for use in a compatible player. The source may still be restricted or unavailable.",
     keys: [],
   },
 ];
@@ -115,6 +128,8 @@ const shortcuts = [
   { keys: ["M"], label: "Mute or unmute" },
   { keys: ["F"], label: "Fullscreen" },
   { keys: ["T"], label: "Theater mode" },
+  { keys: ["↑", "↓"], label: "Volume (focus the player)" },
+  { keys: ["←", "→"], label: "Previous / next channel (focus the player)" },
 ];
 
 export default function HelpPage() {
@@ -187,7 +202,10 @@ export default function HelpPage() {
                 </span>
                 <div>
                   <h2 id="quick-start-title">Start watching in three steps</h2>
-                  <p>The whole flow stays on one page, so nothing interrupts the stream.</p>
+                  <p>
+                    Choose a channel, start playback, and let the player try other sources if
+                    needed.
+                  </p>
                 </div>
               </header>
 
@@ -199,8 +217,8 @@ export default function HelpPage() {
                   <div>
                     <h3>Choose a channel</h3>
                     <p>
-                      Scroll to <strong>All Channels</strong> and tap any tile. The player at the
-                      top switches instantly and keeps the page where you are.
+                      On the Live TV page, scroll to <strong>All Channels</strong> and select a
+                      tile. The player starts connecting to that channel without moving the page.
                     </p>
                   </div>
                 </li>
@@ -223,9 +241,8 @@ export default function HelpPage() {
                   <div>
                     <h3>Let the player recover for you</h3>
                     <p>
-                      If a mirror stalls, the player retries through the relay, then moves to the
-                      next mirror, and finally offers the next channel. You can also pick a source
-                      yourself.
+                      If a source fails, the player may retry through the relay, try another source,
+                      and eventually move to the next channel. You can also pick a source yourself.
                     </p>
                   </div>
                 </li>
@@ -244,8 +261,9 @@ export default function HelpPage() {
                 <div>
                   <h2 id="player-controls-title">Player controls</h2>
                   <p>
-                    Controls fade away after five seconds of playback. Move the pointer or tap the
-                    video once to bring them back.
+                    During playback, controls fade after five seconds of inactivity when no menu is
+                    open. Move the pointer, focus a control, or tap the video to show them again.
+                    Controls remain visible when playback is paused.
                   </p>
                 </div>
               </header>
@@ -279,8 +297,8 @@ export default function HelpPage() {
               <p className={styles.note}>
                 <Pause size={15} aria-hidden="true" />
                 <span>
-                  Pausing stops the picture but the stream keeps running live, so play resumes at
-                  the current moment rather than where you paused.
+                  The broadcast continues while paused. When you resume, playback may be behind the
+                  live edge or jump forward, depending on the stream and browser.
                 </span>
               </p>
             </section>
@@ -292,7 +310,12 @@ export default function HelpPage() {
                 </span>
                 <div>
                   <h2 id="shortcuts-title">Keyboard shortcuts</h2>
-                  <p>Shortcuts work anywhere on the page except inside a text input.</p>
+                  <p>
+                    These shortcuts work on the Live TV page. Focus the player or one of its buttons
+                    to use the arrow keys; on channel cards, arrow keys reorder your lineup.
+                    Shortcuts do not take over text fields, sliders, links, menus, or other dialogs.
+                    Space activates a focused button instead of toggling the video.
+                  </p>
                 </div>
               </header>
 
@@ -328,8 +351,9 @@ export default function HelpPage() {
                     Source menu
                   </h3>
                   <p>
-                    The <strong>Source</strong> button lists every mirror for the current channel. A
-                    mirror marked <em>failed</em> stopped responding on this network.
+                    The <strong>Source</strong> button lists the current channel’s sources. A source
+                    marked <em>failed</em> did not play during the current attempt; that result can
+                    change with the source, device, or network.
                   </p>
                 </div>
 
@@ -339,9 +363,10 @@ export default function HelpPage() {
                     KiraProxy relay
                   </h3>
                   <p>
-                    Some links are plain HTTP or block direct playback. The relay fetches the
-                    playlist for you. <strong>Auto</strong> tries direct first, <strong>On</strong>{" "}
-                    always relays, and <strong>Off</strong> stays direct.
+                    The relay fetches stream data for the player. <strong>Auto</strong> may start
+                    with the relay for HTTP links or sources marked as needing it, and can retry
+                    through it after a direct failure. <strong>On</strong> forces the relay;{" "}
+                    <strong>Off</strong> stays direct.
                   </p>
                 </div>
               </div>
@@ -353,8 +378,8 @@ export default function HelpPage() {
                     1
                   </span>
                   <div>
-                    <strong>Direct playback</strong>
-                    <p>The player connects to the mirror as-is.</p>
+                    <strong>Initial connection</strong>
+                    <p>Auto selects a direct connection or the relay based on the source.</p>
                   </div>
                 </li>
                 <li>
@@ -363,7 +388,7 @@ export default function HelpPage() {
                   </span>
                   <div>
                     <strong>Relay retry</strong>
-                    <p>The same mirror is retried through KiraProxy when Auto or On is active.</p>
+                    <p>Auto may retry a failed direct source through KiraProxy.</p>
                   </div>
                 </li>
                 <li>
@@ -372,7 +397,7 @@ export default function HelpPage() {
                   </span>
                   <div>
                     <strong>Next mirror</strong>
-                    <p>The player moves to the next working source automatically.</p>
+                    <p>The player tries the next source automatically.</p>
                   </div>
                 </li>
                 <li>
@@ -453,7 +478,10 @@ export default function HelpPage() {
                 </span>
                 <div>
                   <h2 id="verify-title">Check stream health</h2>
-                  <p>The Verify button in the footer probes every channel at once.</p>
+                  <p>
+                    On the Live TV page, select Verify channels in the footer to check the catalogue
+                    from the server.
+                  </p>
                 </div>
               </header>
 
@@ -461,24 +489,27 @@ export default function HelpPage() {
                 <div className={styles.verifyCard}>
                   <ShieldCheck size={16} aria-hidden="true" />
                   <strong>Live</strong>
-                  <p>The manifest and first segment answered directly.</p>
+                  <p>The server received a manifest and its first listed resource.</p>
                 </div>
                 <div className={styles.verifyCard}>
                   <Shield size={16} aria-hidden="true" />
                   <strong>Proxy</strong>
-                  <p>The stream works, but needs the relay on this network.</p>
+                  <p>A source answered and its settings suggest using the relay.</p>
                 </div>
                 <div className={styles.verifyCard}>
                   <WifiOff size={16} aria-hidden="true" />
                   <strong>Offline</strong>
-                  <p>No mirror answered in time.</p>
+                  <p>No source passed the server check.</p>
                 </div>
               </div>
 
               <p className={styles.paragraph}>
-                Open the results to filter by status and jump straight to a working channel with the{" "}
-                <strong>Watch</strong> or <strong>Proxy</strong> button. Checks run in parallel, so
-                a full pass takes seconds rather than minutes.
+                The check starts when you open it without existing results. Select{" "}
+                <strong>Re-verify All</strong> to run it again. Filter the results and use{" "}
+                <strong>Watch</strong> or <strong>Proxy</strong> to try a channel. The server checks
+                several channels in parallel and stops at the first source that passes its check;
+                playback starts from the channel’s first source and can try alternatives. A server
+                result does not guarantee playback on your device, and completion time can vary.
               </p>
             </section>
 
@@ -510,26 +541,45 @@ export default function HelpPage() {
                 <details>
                   <summary>The player stays on “Connecting…”</summary>
                   <p>
-                    A mirror that has not answered within a few seconds is skipped automatically. To
-                    speed it up, open <strong>Source</strong> and choose a different mirror, or
-                    press the <strong>Shield</strong> button to force the relay.
+                    The player may retry a slow or failed source through the relay or move to
+                    another source. You can open <strong>Source</strong> and choose another, or
+                    cycle the <strong>Proxy</strong> button to <strong>Proxy On</strong> to force
+                    the relay.
                   </p>
                 </details>
 
                 <details>
                   <summary>Why does the player say “Proxy”?</summary>
                   <p>
-                    The source is plain HTTP or refuses direct playback. The relay fetches the
-                    stream for you, which is normal and needs no account.
+                    The player selected the relay because of its settings, the source address, or a
+                    failed direct attempt. The relay fetches the stream and needs no account.
                   </p>
                 </details>
 
                 <details>
                   <summary>A channel is marked offline</summary>
                   <p>
-                    Every mirror for that channel failed on your network. Run{" "}
-                    <strong>Verify</strong> to see what is working right now, or keep browsing — the
-                    player moves on to the next channel by itself.
+                    The saved status or latest server check did not find a working source. Run{" "}
+                    <strong>Verify</strong> for a fresh check, try the channel, or keep browsing. A
+                    server check can differ from playback on your network.
+                  </p>
+                </details>
+
+                <details>
+                  <summary>I cannot hear the channel or change its volume</summary>
+                  <p>
+                    If muted, tap the speaker to unmute. If the slider is hidden, that tap also
+                    reveals it. Check the device volume and any connected headphones. Some mobile
+                    browsers require the device’s physical volume buttons.
+                  </p>
+                </details>
+
+                <details>
+                  <summary>Fullscreen or picture-in-picture is not working</summary>
+                  <p>
+                    Browser and device support varies. Fullscreen may use a page-filling fallback
+                    with browser bars still visible, and picture-in-picture may be unavailable. Try
+                    another supported browser or use the regular player.
                   </p>
                 </details>
 
@@ -552,9 +602,10 @@ export default function HelpPage() {
                 <details>
                   <summary>Can I keep KiraIPTV on my home screen?</summary>
                   <p>
-                    Yes. Use your browser&apos;s <strong>Add to Home Screen</strong> or{" "}
-                    <strong>Install app</strong> option. The site is a progressive web app and
-                    remembers the last page for offline viewing of the shell.
+                    If your browser offers it, use <strong>Add to Home Screen</strong> or{" "}
+                    <strong>Install app</strong>. In Safari on iPhone or iPad, look in the Share
+                    menu. Previously visited pages may be available offline; live streams need a
+                    connection.
                   </p>
                 </details>
               </div>
@@ -572,9 +623,11 @@ export default function HelpPage() {
               </header>
 
               <p className={styles.paragraph}>
-                There are no accounts, profiles, or passwords. A random tab identifier is kept in
-                session storage only to count active viewers, and your channel order is stored in
-                this browser. Nothing personal is sent to the stream sources.
+                No account is needed. A random tab identifier in session storage helps estimate
+                active viewers, and your channel order is stored in this browser. When you play a
+                stream directly, its provider can see connection information such as your IP
+                address. A relay contacts the provider on your behalf; deployments may also use
+                analytics.
               </p>
               <p className={styles.paragraph}>
                 Channels, logos, and stream links belong to their respective public sources. Read
