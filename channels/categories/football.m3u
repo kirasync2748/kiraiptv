@@ -48,8 +48,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="fox" tvg-name="FOX" tvg-logo="/logos/fox.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",FOX [1080p]
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 tvg-id="fox-deportes" tvg-name="FOX Deportes" tvg-logo="/logos/fox-deportes.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",FOX Deportes [1080p]
-http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="fox-sports-americas" tvg-name="Fox Sports Americas" tvg-logo="/logos/fox-sports-americas.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",Fox Sports Americas [1080p]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 tvg-id="fubo-sports" tvg-name="Fubo Sports Network" tvg-logo="/logos/fubo-sports.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Fubo Sports Network [1080p]
@@ -128,6 +126,8 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-id="eurosport-4k" tvg-name="Eurosport 4K" tvg-logo="/logos/eurosport-4k.png" tvg-country="Sports" tvg-language="English" group-title="Sports - Football",Eurosport 4K [720p]
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="fox-deportes" tvg-name="FOX Deportes" tvg-logo="/logos/fox-deportes.png" tvg-country="Sports" tvg-language="Spanish" group-title="Sports - Football",FOX Deportes [720p]
+https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-id="match-premier" tvg-name="Match! Premier" tvg-logo="/logos/match-premier.png" tvg-country="Sports" tvg-language="Russian" group-title="Sports - Football",Match! Premier [720p]
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="milan-tv" tvg-name="Milan TV" tvg-logo="/logos/milan-tv.png" tvg-country="Sports" tvg-language="Italian" group-title="Sports - Football",Milan TV [720p]
