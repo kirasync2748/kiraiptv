@@ -23,7 +23,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="deluxe-music" tvg-name="Deluxe Music" tvg-logo="/logos/deluxe-music.png" tvg-country="International" tvg-language="English" group-title="International - Songs",Deluxe Music [1080p]
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-id="france-24-en" tvg-name="France 24 English" tvg-logo="/logos/france-24-en.png" tvg-country="International" tvg-language="English" group-title="International - News",France 24 English [1080p]
-https://france24.lls.pbs.org/index.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=96
 #EXTINF:-1 tvg-id="mtv-biggest-pop" tvg-name="MTV Biggest Pop" tvg-logo="/logos/mtv-biggest-pop.png" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Biggest Pop [1080p]
 https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 #EXTINF:-1 tvg-id="mtv-live-hd" tvg-name="MTV Live HD" tvg-logo="/logos/mtv-live-hd.jpg" tvg-country="International" tvg-language="English" group-title="International - Songs",MTV Live HD [1080p]

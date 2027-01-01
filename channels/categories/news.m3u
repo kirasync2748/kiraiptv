@@ -37,7 +37,7 @@ https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="/logos/dw-news.jpg" tvg-country="International" tvg-language="English" group-title="International - News",DW News [1080p]
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="france-24-en" tvg-name="France 24 English" tvg-logo="/logos/france-24-en.png" tvg-country="International" tvg-language="English" group-title="International - News",France 24 English [1080p]
-https://france24.lls.pbs.org/index.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=96
 #EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="/logos/nhk-world.png" tvg-country="International" tvg-language="English" group-title="International - News",NHK World-Japan [1080p]
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="reuters-tv" tvg-name="Reuters TV" tvg-logo="/logos/reuters-tv.png" tvg-country="International" tvg-language="English" group-title="International - News",Reuters TV [1080p]
