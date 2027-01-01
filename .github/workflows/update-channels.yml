@@ -32,7 +32,8 @@ jobs:
           repository: kirasync2748/kirasync2748-bot
           ref: main
           path: _kirasync_bot
-          token: ${{ secrets.TOOLKIT_READ_TOKEN }}
+          # Only needed while kirasync2748/kirasync2748-bot is private:
+          # token: ${{ secrets.TOOLKIT_READ_TOKEN }}
           persist-credentials: false
 
       - name: Set up Python 3.15.2
